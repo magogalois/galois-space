@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galois Space</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="assets/talk.css?v=2">
+<style>
+  .wrap { max-width: 920px; margin: 0 auto; padding: 72px 16px 120px; }
+  .wrap h1 { font-family: var(--serif); font-size: clamp(34px, 6vw, 52px); margin: 6px 0 8px; line-height: 1.2; }
+  .lead { color: var(--muted); margin: 0 0 48px; }
+  .list { display: grid; gap: 16px; }
+  .talk { display: block; text-decoration: none; color: var(--ink); background: var(--paper); border: 1px solid var(--line);
+    border-radius: 16px; padding: 22px 24px; transition: border-color .15s, transform .15s; }
+  .talk:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .talk h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 1.45em; }
+  .talk .sub { color: var(--muted); margin: 0 0 10px; }
+  .talk .meta { font-size: 13px; color: var(--muted); }
+  .empty { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero" style="border:0;padding:0;margin:0">
+    <div class="kicker">Galois Space</div>
+    <h1>발표 자료</h1>
+    <p class="lead">세미나와 발표를 준비하며 정리한 자료들</p>
+  </div>
+  <div class="list" id="list"><p class="empty">불러오는 중…</p></div>
+</div>
+<script>
+fetch("talks.json", { cache: "no-cache" }).then((r) => r.json()).then((talks) => {
+  const list = document.getElementById("list");
+  list.innerHTML = talks.length ? "" : '<p class="empty">아직 등록된 자료가 없습니다.</p>';
+  for (const t of talks) {
+    const a = document.createElement("a");
+    a.className = "talk"; a.href = `talks/${encodeURIComponent(t.slug)}/`;
+    const h = document.createElement("h2"); h.textContent = t.title;
+    const s = document.createElement("p"); s.className = "sub"; s.textContent = t.subtitle;
+    const m = document.createElement("div"); m.className = "meta";
+    m.textContent = `${new Date(t.imported).toLocaleDateString("ko-KR")} · 질문 ${t.questions}개`;
+    a.append(h, s, m); list.appendChild(a);
+  }
+});
+</script>
+</body>
+</html>

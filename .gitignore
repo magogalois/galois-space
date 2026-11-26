@@ -1,0 +1,4 @@
+# Downloaded/generated images are re-created by tools/import_chatgpt_share.py (or added by hand)
+site/talks/*/img/
+site/talks/*/generated/
+__pycache__/

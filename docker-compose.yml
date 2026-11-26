@@ -1,0 +1,10 @@
+services:
+  web:
+    image: nginx:1.27-alpine
+    container_name: galois-space
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8073:80"
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
