@@ -1,0 +1,931 @@
+{
+ "title": "세상을 바꾼 과학이론 세미나",
+ "source": "https://chatgpt.com/share/6b08bc5e-60e8-83e8-9930-a86d546f703f",
+ "imported": "2026-11-27T08:43:29",
+ "messages": [
+  {
+   "role": "user",
+   "text": "최근 내가 만든 '세상을 바꾼 과학이론' 의 내용을 바탕으로 발표 자료를 만들려고 합니다.\n일단 발료할 수 있도록 내용을 정리해 주세요.",
+   "images": {},
+   "time": 1795568034.669
+  },
+  {
+   "role": "assistant",
+   "text": "# 세상을 바꾼 과학이론\n*Scientific Theories That Changed the World*\n\n### 자연의 발견에서 인공지능의 탄생까지\n*From Understanding Nature to Creating Intelligence*\n\n최근 이야기한 '세상을 바꾼 과학이론'의 내용을 바탕으로, 단순히 역사적인 과학이론을 나열하는 것이 아니라 **인류가 세상을 이해하는 방식이 어떻게 변화해 왔으며, 그것이 현대 인공지능 기술로 어떻게 이어지는가**를 중심으로 발표 내용을 구성해 보았습니다.\n\n특히 오일러 공식, 복소수, 푸리에 변환, 생명과학, Transformer, 그리고 미래의 AI 아키텍처까지 하나의 흐름으로 연결하고자 합니다.\n\n발표 시간은 40~50분, 청중은 AI 엔지니어 및 과학기술에 관심 있는 일반인으로 가정하였습니다.\n\n---\n\n# Part 1. 세상을 이해하는 방식의 변화\n\n## 1. 과학이론은 어떻게 세상을 바꾸는가?\n\n인류의 역사를 바꾼 것은 새로운 도구와 기술만이 아니다. 그 이면에는 언제나 세상을 바라보는 새로운 관점과 이론이 존재했다.\n\n- 지동설은 인간을 우주의 중심에서 벗어나게 했다.\n- 뉴턴 역학은 자연현상을 수학으로 설명할 수 있게 했다.\n- 진화론은 생명을 바라보는 관점을 바꾸었다.\n- 양자역학은 물질에 대한 기존의 상식을 무너뜨렸다.\n- 정보이론은 정보를 수학적으로 다룰 수 있게 했다.\n- 인공지능은 지능 자체를 계산의 대상으로 만들었다.\n\n**과학의 혁명은 새로운 사실의 발견을 넘어, 세계를 이해하는 방식의 변화이다.**\n\n## 2. 세상을 바꾼 15가지 과학이론\n\n<box gap={3}>\n  {#each [{era:\"16~17세기\",name:\"과학혁명\",items:[[\"1543\",\"지동설\",\"코페르니쿠스\"],[\"1687\",\"만유인력과 고전역학\",\"뉴턴\"]]},{era:\"18~19세기\",name:\"물질과 에너지, 생명의 이해\",items:[[\"1789\",\"질량보존 법칙\",\"라부아지에\"],[\"1803\",\"근대 원자론\",\"돌턴\"],[\"19세기\",\"열역학\",\"카르노 · 클라우지우스\"],[\"1838~1839\",\"세포설\",\"슐라이덴 · 슈반\"],[\"1859\",\"진화론\",\"다윈\"],[\"1860년대\",\"전자기장 이론\",\"맥스웰\"],[\"19세기 후반\",\"세균설\",\"파스퇴르 · 코흐\"]]},{era:\"20세기\",name:\"현대 과학의 탄생\",items:[[\"1905~1915\",\"상대성이론\",\"아인슈타인\"],[\"1900~1920년대\",\"양자역학\",\"플랑크 · 하이젠베르크 · 슈뢰딩거\"],[\"1927 이후\",\"빅뱅 이론\",\"르메트르\"],[\"1948\",\"정보이론\",\"섀넌\"],[\"1953\",\"DNA 이중나선 구조\",\"왓슨 · 크릭 · 프랭클린 · 윌킨스\"],[\"1960년대\",\"판구조론\",\"현대 지구과학\"]]}] as group}\n    <row align=\"center\">\n      <badge>{group.era}</badge>\n      **{group.name}**\n    </row>\n    <box border={{left:{size:2,color:\"#8b9bb4\"}}} padding={{left:3}}>\n      {#each group.items as item}\n        <row align=\"start\">\n          <box width=\"100px\"><caption>{item[0]}</caption></box>\n          <box flex={1} gap=0>\n            **{item[1]}**\n            <caption>{item[2]}</caption>\n          </box>\n        </row>\n      {/each}\n    </box>\n  {/each}\n</box>\n\n이 이론들의 공통점은 복잡한 자연현상 속에서 보편적인 원리를 발견했다는 것이다.\n\n| 과학이론 | 세계관의 변화 |\n|---|---|\n| 고전역학 | 자연은 수학적 법칙을 따른다. |\n| 열역학 | 에너지의 변화에는 방향성이 있다. |\n| 진화론 | 생명은 변화하고 적응한다. |\n| 상대성이론 | 시간과 공간은 절대적이지 않다. |\n| 양자역학 | 자연의 근본에는 양자적 확률과 중첩이 존재한다. |\n| 정보이론 | 정보는 정량화할 수 있다. |\n\n---\n\n# Part 2. 세상을 설명하는 수학적 언어\n\n## 3. 오일러 공식 — 가장 아름다운 수학적 연결\n\n*Euler's Formula, 1748*\n\n\\[\n\\boxed{e^{i\\theta}=\\cos\\theta+i\\sin\\theta}\n\\]\n\n특히 \\(\\theta=\\pi\\)일 때,\n\n\\[\n\\boxed{e^{i\\pi}+1=0}\n\\]\n\n오일러 항등식은 수학의 다섯 가지 중요한 상수를 하나의 식으로 연결한다.\n\n| 상수 | 의미 |\n|---|---|\n| \\(0\\) | 덧셈의 항등원 |\n| \\(1\\) | 곱셈의 항등원 |\n| \\(e\\) | 자연로그의 밑, 지수적 변화 |\n| \\(i\\) | 허수 단위 |\n| \\(\\pi\\) | 원과 주기성 |\n\n{@body const [theta,setTheta]=DIL.useState(45)}\n<card gap={2}>\n  <title>복소평면에서의 오일러 공식</title>\n  <svg viewBox=\"0 0 340 270\" width=\"100%\">\n    {#each [-1,-0.5,0.5,1] as v}\n      <line x1={170+v*94} y1=\"22\" x2={170+v*94} y2=\"248\" stroke=\"currentColor\" opacity=\".07\"/>\n      <line x1=\"40\" y1={135+v*94} x2=\"300\" y2={135+v*94} stroke=\"currentColor\" opacity=\".07\"/>\n    {/each}\n    <circle cx=\"170\" cy=\"135\" r=\"94\" fill=\"none\" stroke=\"currentColor\" opacity=\".35\" strokeDasharray=\"4 4\"/>\n    <path d=\"M28 135 H310 M170 252 V15\" stroke=\"currentColor\" opacity=\".6\"/>\n    <text x=\"305\" y=\"126\" fontSize=\"12\" fill=\"currentColor\">Re</text>\n    <text x=\"180\" y=\"20\" fontSize=\"12\" fill=\"currentColor\">Im</text>\n    <text x=\"269\" y=\"150\" fontSize=\"11\" fill=\"currentColor\">1</text>\n    <text x=\"58\" y=\"150\" fontSize=\"11\" fill=\"currentColor\">−1</text>\n    <text x=\"180\" y=\"43\" fontSize=\"11\" fill=\"currentColor\">i</text>\n    <text x=\"180\" y=\"235\" fontSize=\"11\" fill=\"currentColor\">−i</text>\n    <path d={`M 198 135 A 28 28 0 ${theta>180?1:0} 0 ${170+28*Math.cos(theta*Math.PI/180)} ${135-28*Math.sin(theta*Math.PI/180)}`} stroke=\"#d97706\" strokeWidth=\"2\" fill=\"none\"/>\n    <path d={`M170 135 H${170+94*Math.cos(theta*Math.PI/180)} V${135-94*Math.sin(theta*Math.PI/180)}`} fill=\"none\" stroke=\"#0d9488\" strokeWidth=\"2\" strokeDasharray=\"4 3\"/>\n    <line x1=\"170\" y1=\"135\" x2={170+94*Math.cos(theta*Math.PI/180)} y2={135-94*Math.sin(theta*Math.PI/180)} stroke=\"#6366f1\" strokeWidth=\"3\"/>\n    <circle cx={170+94*Math.cos(theta*Math.PI/180)} cy={135-94*Math.sin(theta*Math.PI/180)} r=\"5\" fill=\"#6366f1\"/>\n    <text x=\"182\" y=\"158\" fontSize=\"11\" fill=\"#d97706\">θ</text>\n  </svg>\n  <row align=\"center\">\n    <label>회전 각도 θ</label>\n    <spacer/>\n    <title size=\"lg\" color=\"default\">{theta}°</title>\n  </row>\n  <slider min={0} max={360} step={5} value={theta} onChange={setTheta} marks={[{\"value\":0,\"label\":\"0°\"},{\"value\":90,\"label\":\"90°\"},{\"value\":180,\"label\":\"180°\"},{\"value\":270,\"label\":\"270°\"},{\"value\":360,\"label\":\"360°\"}]}/>\n  <grid columns={2}>\n    <grid-item>\n      <caption>실수부 · cos θ</caption>\n      <title size=\"xl\">{Math.cos(theta*Math.PI/180).toFixed(3)}</title>\n    </grid-item>\n    <grid-item>\n      <caption>허수부 · sin θ</caption>\n      <title size=\"xl\">{Math.sin(theta*Math.PI/180).toFixed(3)}</title>\n    </grid-item>\n  </grid>\n</card>\n\n오일러 공식의 본질은 지수함수와 삼각함수, 그리고 복소평면의 회전이 서로 연결되어 있다는 것이다.\n\n이 공식은 전자기학, 양자역학, 통신공학, 음성 신호처리뿐 아니라 현대 AI의 위치 표현에도 활용된다.\n\n## 4. 푸리에 변환 — 복잡한 세계를 단순한 파동으로\n\n*Fourier Transform*\n\n\\[\nX(f)=\\int_{-\\infty}^{\\infty}x(t)e^{-i2\\pi ft}\\,dt\n\\]\n\n푸리에 변환은 복잡한 신호를 여러 주파수 성분으로 분해한다.\n\n<card gap={2}>\n  <svg viewBox=\"0 0 340 320\" width=\"100%\">\n    {#each [{y:44,label:\"복잡한 신호\",freq:0,color:\"#6366f1\"},{y:137,label:\"저주파 성분\",freq:2,color:\"#0d9488\"},{y:208,label:\"고주파 성분\",freq:7,color:\"#d97706\"}] as wave}\n      <text x=\"12\" y={wave.y-25} fontSize=\"12\" fill=\"currentColor\">{wave.label}</text>\n      <line x1=\"12\" y1={wave.y} x2=\"328\" y2={wave.y} stroke=\"currentColor\" opacity=\".15\"/>\n      <path d={Array.from({length:317},(_,x)=>`${x===0?\"M\":\"L\"}${x+12},${wave.y-(wave.freq===0?17*Math.sin(x/316*Math.PI*4)+9*Math.sin(x/316*Math.PI*14):wave.freq===2?17*Math.sin(x/316*Math.PI*4):9*Math.sin(x/316*Math.PI*14))}`).join(\" \")} fill=\"none\" stroke={wave.color} strokeWidth=\"1.8\"/>\n    {/each}\n    <path d=\"M170 73 V93 M165 88 L170 94 L175 88\" stroke=\"currentColor\" fill=\"none\" opacity=\".6\"/>\n    <text x=\"182\" y=\"87\" fontSize=\"10\" fill=\"currentColor\">분해</text>\n    <text x=\"12\" y=\"249\" fontSize=\"12\" fill=\"currentColor\">주파수 스펙트럼</text>\n    <path d=\"M30 260 V302 H326\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/>\n    <rect x=\"103\" y=\"263\" width=\"13\" height=\"39\" fill=\"#0d9488\" rx=\"2\"/>\n    <rect x=\"253\" y=\"281\" width=\"13\" height=\"21\" fill=\"#d97706\" rx=\"2\"/>\n    <text x=\"103\" y=\"316\" fontSize=\"10\" fill=\"currentColor\">f₁</text>\n    <text x=\"253\" y=\"316\" fontSize=\"10\" fill=\"currentColor\">f₂</text>\n  </svg>\n  <caption>두 주파수 성분이 합쳐진 신호를 분해하는 개념도</caption>\n</card>\n\n푸리에 변환의 핵심은 복잡한 현상을 다른 표현 공간에서 바라보면 그 구조가 명확해질 수 있다는 것이다.\n\n오늘날 이 원리는 다음과 같은 기술의 기반이 된다.\n\n- 음성인식(ASR)과 음성합성(TTS)\n- 이미지 및 영상 처리\n- MRI 의료 영상\n- 통신 및 무선 신호처리\n- 주파수 기반 신경망\n\n## 5. 복소수와 음성 신호\n\n<AsyncImageGroup query={[\"audio signal complex Fourier spectrum real imaginary magnitude phase scientific visualization\",\"human speech audio spectrogram time frequency harmonic formant analysis\"]} aspectRatio=\"16:9\" layout=\"bento\"/>\n\n음성 신호를 복소수 공간으로 변환하면 진폭과 위상 정보를 함께 표현할 수 있다.\n\n\\[\nX(f)=A(f)e^{i\\phi(f)}\n\\]\n\n- \\(A(f)\\): Magnitude, 주파수 성분의 크기\n- \\(\\phi(f)\\): Phase, 주파수 성분의 위상\n\n음성은 단순한 파형이 아니라 다양한 주파수와 위상 정보가 결합된 복합적인 신호이다.\n\n현대 음성 AI에서는 FFT, STFT, Mel Spectrogram 등의 표현을 이용해 음성의 구조를 분석하고 학습한다. 모델에 따라서는 위상이나 복소 스펙트럼을 직접 활용하기도 한다.\n\n**복소수는 존재하지 않는 수가 아니라, 자연의 진동과 회전을 표현하는 강력한 수학적 언어이다.**\n\n---\n\n# Part 3. 생명과 정보의 연결\n\n## 6. 유전자와 복소수의 관계\n\n<row align=\"start\">\n  <AsyncImage query=\"DNA double helix molecular scientific illustration dark background\" aspectRatio=\"3:4\" maxWidth=\"116px\"/>\n  <box flex={1}>\n    **DNA — 생명의 정보 표현**\n\n    DNA는 A, T, G, C라는 네 가지 염기를 통해 유전정보를 저장한다. 이러한 염기서열을 수학적 신호로 변환하면 새로운 분석이 가능해진다.\n  </box>\n</row>\n\n예를 들어 DNA 염기를 다음과 같이 복소평면에 매핑할 수 있다.\n\n<card gap={2}>\n  <svg viewBox=\"0 0 320 235\" width=\"100%\">\n    <circle cx=\"160\" cy=\"115\" r=\"80\" fill=\"none\" stroke=\"currentColor\" opacity=\".2\" strokeDasharray=\"4 4\"/>\n    <path d=\"M30 115 H290 M160 15 V215\" stroke=\"currentColor\" opacity=\".5\"/>\n    {#each [{x:240,y:115,t:\"A = 1\",c:\"#0d9488\",dx:12,dy:-10},{x:80,y:115,t:\"T = −1\",c:\"#d97706\",dx:-53,dy:-10},{x:160,y:35,t:\"G = i\",c:\"#6366f1\",dx:12,dy:0},{x:160,y:195,t:\"C = −i\",c:\"#db2777\",dx:12,dy:5}] as p}\n      <line x1=\"160\" y1=\"115\" x2={p.x} y2={p.y} stroke={p.c} strokeWidth=\"2.5\"/>\n      <circle cx={p.x} cy={p.y} r=\"5\" fill={p.c}/>\n      <text x={p.x+p.dx} y={p.y+p.dy} fill={p.c} fontSize=\"12\" fontWeight=\"bold\">{p.t}</text>\n    {/each}\n    <text x=\"278\" y=\"135\" fontSize=\"11\" fill=\"currentColor\">Re</text>\n    <text x=\"169\" y=\"16\" fontSize=\"11\" fill=\"currentColor\">Im</text>\n  </svg>\n  <caption>DNA 염기서열의 복소수 인코딩 예시. 상보적 염기를 서로 반대 방향으로 표현한다.</caption>\n</card>\n\n이러한 표현에 푸리에 변환 등의 신호처리 기법을 적용하면 다음과 같은 분석이 가능하다.\n\n- 유전자 서열의 주기성 분석\n- 단백질 코딩 영역의 특징 탐색\n- 반복되는 유전자 패턴 분석\n- 유전자 서열의 수치적 표현\n\nDNA 자체가 복소수로 구성되어 있다는 의미는 아니다. 복소수는 생명정보의 구조를 분석하기 위한 여러 수학적 표현 방법 중 하나이다.\n\n음성과 유전자는 전혀 다른 대상이지만, 모두 정보의 관점에서 수학적으로 분석할 수 있다는 공통점이 있다.\n\n## 7. 정보이론 — 정보의 수학적 정의\n\n*Claude Shannon, 1948*\n\n\\[\nH(X)=-\\sum_x p(x)\\log_2p(x)\n\\]\n\n섀넌은 정보의 불확실성을 엔트로피라는 개념을 통해 정량화하였다.\n\n<card gap={3}>\n  <title>확률과 정보 엔트로피</title>\n  {#each [{p:50,h:1},{p:80,h:0.722},{p:99,h:0.081},{p:100,h:0}] as d}\n    <box gap={1}>\n      <row>\n        <text size=\"sm\">확률 {d.p}% / {100-d.p}%</text>\n        <spacer/>\n        **{d.h.toFixed(3)} bit**\n      </row>\n      <box height={10} radius=\"sm\" background=\"surface-tertiary\" clip>\n        <box height={10} width={`${d.h*100}%`} background=\"#647db5\" radius=\"sm\"/>\n      </box>\n    </box>\n  {/each}\n  <caption>두 가지 사건의 확률이 균등할수록 불확실성이 커진다.</caption>\n</card>\n\n정보이론은 통신, 데이터 압축, 확률 모델링, 머신러닝에 큰 영향을 미쳤다.\n\n현대 AI에서 사용하는 Cross Entropy Loss, KL Divergence, Perplexity 역시 정보이론과 밀접하게 연결되어 있다.\n\n**물질과 에너지뿐 아니라 정보도 수학적으로 이해할 수 있게 되었다.**\n\n---\n\n# Part 4. 인공지능을 탄생시킨 과학이론\n\n## 8. 인공지능의 수학적 계보\n\n인공지능은 어느 날 갑자기 등장한 기술이 아니다. 수백 년 동안 축적된 수학, 통계학, 신경과학, 정보과학이 결합된 결과이다.\n\n<box gap={0}>\n  {#each [{year:\"1763\",name:\"Bayesian Theory\",desc:\"불확실성에 대한 확률적 추론\"},{year:\"1822\",name:\"Fourier Analysis\",desc:\"신호의 분해와 표현\"},{year:\"1936\",name:\"Turing Machine\",desc:\"계산 가능성의 수학적 정의\"},{year:\"1943\",name:\"Artificial Neuron\",desc:\"생물학적 뉴런의 수학적 모델링\"},{year:\"1948\",name:\"Information Theory\",desc:\"정보의 정량화\"},{year:\"1957\",name:\"Perceptron\",desc:\"학습 가능한 인공신경망\"},{year:\"1986\",name:\"Backpropagation\",desc:\"다층 신경망 학습의 대중화\"},{year:\"1997\",name:\"LSTM\",desc:\"장기적인 시계열 정보의 학습\"},{year:\"2012\",name:\"Deep Learning Revolution\",desc:\"대규모 데이터와 GPU 기반 학습\"},{year:\"2017\",name:\"Transformer\",desc:\"Attention 기반의 정보 관계 학습\"},{year:\"2020년대\",name:\"Generative & Multimodal AI\",desc:\"언어·이미지·음성의 생성과 통합\"}] as item,i}\n    <row align=\"stretch\" gap={3}>\n      <box width=\"76px\" align=\"end\" padding={{top:1}}>\n        <text weight=\"medium\" color=\"secondary\">{item.year}</text>\n      </box>\n      <box width=\"14px\" align=\"center\" gap={0}>\n        <box height=\"8px\"/>\n        <box size=\"10px\" radius=\"full\" background={i===9?\"#6366f1\":\"#8b9bb4\"}/>\n        {#if i!==10}<box width=\"2px\" flex={1} background=\"#8b9bb4\"/>{/if}\n      </box>\n      <box flex={1} padding={{bottom:4}}>\n        **{item.name}**\n        <caption>{item.desc}</caption>\n      </box>\n    </row>\n  {/each}\n</box>\n\n## 9. Transformer — 관계를 학습하는 인공지능\n\n*Attention Is All You Need, 2017*\n\n\\[\n\\operatorname{Attention}(Q,K,V)=\n\\operatorname{softmax}\\left(\n\\frac{QK^T}{\\sqrt{d_k}}\n\\right)V\n\\]\n\nTransformer의 핵심은 입력 데이터 사이의 관계를 학습하는 것이다.\n\n<card gap={2}>\n  <svg viewBox=\"0 0 340 245\" width=\"100%\">\n    <text x=\"170\" y=\"18\" textAnchor=\"middle\" fill=\"currentColor\" fontSize=\"12\" fontWeight=\"bold\">Self-Attention</text>\n    {#each [0,1,2,3] as i}\n      {#each [0,1,2,3] as j}\n        <path d={`M${46+i*82} 177 C${46+i*82} 105 ${46+j*82} 105 ${46+j*82} 62`} fill=\"none\" stroke=\"#818cf8\" strokeWidth={[[2,1,1,3],[1,3,2,1],[1,2,3,1],[3,1,1,2]][i][j]} opacity={[[.4,.13,.13,.8],[.13,.7,.4,.13],[.13,.5,.7,.13],[.8,.13,.13,.4]][i][j]}/>\n      {/each}\n    {/each}\n    {#each [\"The\",\"bird\",\"can\",\"fly\"] as word,i}\n      <rect x={12+i*82} y=\"177\" width=\"68\" height=\"32\" rx=\"6\" fill=\"#64748b\" fillOpacity=\".15\" stroke=\"#64748b\"/>\n      <text x={46+i*82} y=\"197\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">{word}</text>\n      <rect x={12+i*82} y=\"33\" width=\"68\" height=\"29\" rx=\"6\" fill=\"#6366f1\" fillOpacity=\".15\" stroke=\"#818cf8\"/>\n      <text x={46+i*82} y=\"51\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">{word}′</text>\n    {/each}\n    <text x=\"170\" y=\"233\" fontSize=\"11\" fill=\"currentColor\" textAnchor=\"middle\">Input tokens</text>\n  </svg>\n  <caption>각 토큰이 다른 토큰과의 관계를 반영하여 새로운 표현을 만드는 과정. 연결 강도는 설명을 위한 예시이다.</caption>\n</card>\n\n기존의 RNN은 순차적으로 정보를 처리하는 구조를 중심으로 발전했다. Transformer는 Attention을 통해 입력 요소 간의 관계를 직접 계산하고, 학습 과정의 병렬화를 용이하게 만들었다.\n\n이러한 변화는 대규모 언어모델뿐 아니라 이미지, 음성, 영상, 멀티모달 AI의 발전을 가속했다.\n\n## 10. Transformer와 오일러 공식의 연결\n\n*Rotary Position Embedding — RoPE*\n\nTransformer의 위치 정보를 표현하는 대표적인 방법 중 하나인 RoPE는 벡터의 회전을 이용한다.\n\n\\[\nz_m=(x_1+ix_2)e^{im\\theta}\n\\]\n\n이를 실수 행렬로 표현하면 다음과 같다.\n\n\\[\nR(m\\theta)=\n\\begin{bmatrix}\n\\cos m\\theta & -\\sin m\\theta\\\\\n\\sin m\\theta & \\cos m\\theta\n\\end{bmatrix}\n\\]\n\n<card gap={2}>\n  <svg viewBox=\"0 0 340 200\" width=\"100%\">\n    {#each [0,1,2,3] as i}\n      <circle cx={47+i*82} cy=\"88\" r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".2\"/>\n      <path d={`M${9+i*82} 88 H${85+i*82} M${47+i*82} 50 V126`} stroke=\"currentColor\" opacity=\".25\"/>\n      <line x1={47+i*82} y1=\"88\" x2={47+i*82+30*Math.cos(i*Math.PI/4)} y2={88-30*Math.sin(i*Math.PI/4)} stroke=\"#6366f1\" strokeWidth=\"3\"/>\n      <circle cx={47+i*82+30*Math.cos(i*Math.PI/4)} cy={88-30*Math.sin(i*Math.PI/4)} r=\"4\" fill=\"#6366f1\"/>\n      <text x={47+i*82} y=\"147\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">Position {i}</text>\n      <text x={47+i*82} y=\"165\" fontSize=\"11\" textAnchor=\"middle\" fill=\"#818cf8\">{i*45}°</text>\n    {/each}\n  </svg>\n  <caption>토큰의 위치에 따라 벡터를 회전시키는 RoPE의 단순화된 개념도</caption>\n</card>\n\n18세기에 정립된 오일러 공식이 21세기 인공지능의 위치 표현 원리와 연결된다.\n\n발표에서 강조할 만한 부분이다.\n\n> 수백 년 전에 발견된 순수수학의 원리가 오늘날 인공지능의 핵심 기술에 활용되고 있다. 수학적 발견의 가치는 발견 당시의 응용 가능성만으로 판단할 수 없다.\n\n---\n\n# Part 5. Transformer 이후의 세계\n\n## 11. Transformer를 넘어서는 새로운 이론\n\nTransformer는 강력하지만 계산 복잡도, 메모리 사용량, 장기 문맥 처리, 실시간 처리 등의 문제를 가지고 있다.\n\n이를 해결하기 위해 다양한 수학적 접근이 연구되고 있다.\n\n<box gap={3}>\n  <row align=\"start\">\n    <AsyncImage query=\"Mamba selective state space model architecture diagram SSM\" aspectRatio=\"4:3\" maxWidth=\"120px\" fit=\"contain\"/>\n    <box flex={1} gap={1}>\n      **State Space Model (SSM)**\n\n      제어이론과 동적 시스템을 기반으로 시계열 정보를 처리한다.\n\n      <caption>S4 · Mamba · Mamba-2</caption>\n    </box>\n  </row>\n  <divider/>\n  <row align=\"start\">\n    <AsyncImage query=\"linear attention kernel feature map neural network architecture scientific diagram\" aspectRatio=\"4:3\" maxWidth=\"120px\" fit=\"contain\"/>\n    <box flex={1} gap={1}>\n      **Linear Attention**\n\n      커널 및 행렬 연산의 재구성을 통해 Attention의 계산량을 줄인다.\n\n      <caption>Performer · Linear Transformer</caption>\n    </box>\n  </row>\n  <divider/>\n  <row align=\"start\">\n    <AsyncImage query=\"neural ordinary differential equation continuous hidden state trajectory visualization\" aspectRatio=\"4:3\" maxWidth=\"120px\" fit=\"contain\"/>\n    <box flex={1} gap={1}>\n      **Neural Differential Equation**\n\n      신경망의 상태 변화를 연속적인 미분방정식으로 표현한다.\n\n      <caption>Neural ODE · Continuous-time models</caption>\n    </box>\n  </row>\n  <divider/>\n  <row align=\"start\">\n    <AsyncImage query=\"flow matching generative model probability distribution transport vector field diagram\" aspectRatio=\"4:3\" maxWidth=\"120px\" fit=\"contain\"/>\n    <box flex={1} gap={1}>\n      **Diffusion & Flow Matching**\n\n      확률분포와 연속적인 변환 과정을 학습하여 데이터를 생성한다.\n\n      <caption>Diffusion Models · Rectified Flow · Flow Matching</caption>\n    </box>\n  </row>\n  <divider/>\n  <row align=\"start\">\n    <AsyncImage query=\"hybrid transformer mamba attention state space neural network architecture diagram\" aspectRatio=\"4:3\" maxWidth=\"120px\" fit=\"contain\"/>\n    <box flex={1} gap={1}>\n      **Hybrid Architecture**\n\n      Attention, SSM, Convolution 등 서로 다른 연산 구조의 장점을 결합한다.\n\n      <caption>Jamba · Hybrid sequence models</caption>\n    </box>\n  </row>\n</box>\n\n## 12. State Space Model — 상태와 시간의 수학\n\nSSM은 현재의 상태와 입력을 이용하여 다음 상태와 출력을 표현한다.\n\n\\[\n\\frac{dh(t)}{dt}=Ah(t)+Bx(t)\n\\]\n\n\\[\ny(t)=Ch(t)+Dx(t)\n\\]\n\n이산 시간에서는 다음과 같이 표현할 수 있다.\n\n\\[\nh_t=\\bar{A}h_{t-1}+\\bar{B}x_t\n\\]\n\n<card gap={2}>\n  <svg viewBox=\"0 0 340 210\" width=\"100%\">\n    <defs>\n      <marker id=\"ssmarrow\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#8b9bb4\"/></marker>\n    </defs>\n    {#each [0,1,2,3] as i}\n      <rect x={10+i*84} y=\"86\" width=\"62\" height=\"40\" rx=\"7\" fill=\"#6366f1\" fillOpacity=\".14\" stroke=\"#818cf8\"/>\n      <text x={41+i*84} y=\"111\" fontSize=\"14\" textAnchor=\"middle\" fill=\"currentColor\">h{i+1}</text>\n      <text x={41+i*84} y=\"190\" fontSize=\"13\" textAnchor=\"middle\" fill=\"currentColor\">x{i+1}</text>\n      <text x={41+i*84} y=\"30\" fontSize=\"13\" textAnchor=\"middle\" fill=\"currentColor\">y{i+1}</text>\n      <path d={`M${41+i*84} 170 V130 M${41+i*84} 82 V42`} stroke=\"#8b9bb4\" strokeWidth=\"1.5\" markerEnd=\"url(#ssmarrow)\"/>\n      {#if i<3}<path d={`M${74+i*84} 106 H${90+i*84}`} stroke=\"#8b9bb4\" strokeWidth=\"1.5\" markerEnd=\"url(#ssmarrow)\"/>{/if}\n    {/each}\n    <text x=\"170\" y=\"151\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\" opacity=\".65\">Input</text>\n    <text x=\"170\" y=\"65\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\" opacity=\".65\">Output</text>\n  </svg>\n  <caption>이전 상태를 다음 상태로 전달하는 순차적 상태 공간 모델</caption>\n</card>\n\n| 구분 | Transformer | SSM |\n|---|---|---|\n| 핵심 원리 | Attention | State transition |\n| 수학적 기반 | 행렬 연산, 확률 | 미분방정식, 제어이론 |\n| 문맥 표현 | 토큰 간 관계 | 내부 상태 |\n| 표준 시퀀스 연산량 | \\(O(N^2)\\) | 고정 상태 크기에서 \\(O(N)\\) |\n| 강점 | 직접적인 문맥 참조 | 긴 시퀀스의 효율적 처리 |\n| 음성 AI | 문맥 관계 학습 | 연속 신호 및 스트리밍 처리 |\n\nTransformer 이후의 발전은 단순히 더 큰 모델을 만드는 방향뿐 아니라, 정보를 더 효율적으로 표현하고 처리하는 수학적 구조를 발견하는 방향으로도 진행되고 있다.\n\n다만 아직 Transformer를 완전히 대체하는 하나의 보편적인 이론이 확립된 것은 아니다.\n\n---\n\n# Part 6. 과학이론과 음성 인공지능\n\n## 13. 인간의 음성을 수학적으로 이해하기\n\n*Mathematics of Human Voice*\n\n<AsyncImageGroup query={[\"source filter model human speech production glottal excitation vocal tract filter diagram\",\"speech waveform spectrogram fundamental frequency harmonics formants scientific diagram\"]} aspectRatio=\"16:9\" layout=\"bento\"/>\n\n인간의 음성은 물리학, 생물학, 신호처리, 정보이론이 결합된 현상이다.\n\n대표적인 음성 생성 이론인 Source-Filter Theory에서는 음성을 다음과 같이 표현한다.\n\n\\[\ns(t)=e(t)*h(t)\n\\]\n\n주파수 영역에서는,\n\n\\[\nS(f)=E(f)H(f)\n\\]\n\n- \\(e(t)\\): 성대의 진동에 의한 음원\n- \\(h(t)\\): 성도의 전달 특성\n- \\(s(t)\\): 생성된 음성 신호\n\n인간의 음성에는 언어정보뿐 아니라 화자의 특성, 감정, 운율, 발화 의도 등 다양한 정보가 포함된다.\n\n## 14. Chimera Vocal Synth와 음성합성의 수학\n\n최근 논의한 Chimera Vocal Synth를 계기로 음성합성 기술에 활용될 수 있는 수학적 이론들을 살펴본다.\n\n| 수학적 이론 | 음성합성에서의 역할 |\n|---|---|\n| 오일러 공식 | 진동과 위상 표현 |\n| 푸리에 변환 | 주파수 성분 분석 |\n| 조화함수 및 배음 모델 | 유성음과 음색 표현 |\n| Source-Filter Theory | 음성의 물리적 생성 구조 |\n| 미분방정식 | 연속적인 신호와 상태 변화 |\n| 확률분포 | 음성의 다양성과 불확실성 |\n| Flow Matching | 음성 데이터의 생성 과정 |\n| Latent Space | 음색, 감정, 발화 특성의 표현 |\n\n조화함수 기반의 음성 표현을 예로 들면,\n\n\\[\ns(t)=\\sum_{k=1}^{K}\nA_k(t)\\cos\\left(\n2\\pi k\\int_0^t f_0(\\tau)d\\tau+\\phi_k\n\\right)\n\\]\n\n이는 여러 배음의 진폭과 위상, 시간에 따른 기본주파수 변화를 결합하여 유성음의 구조를 표현하는 방법이다.\n\n여기에 신경망과 확률적 생성 모델을 결합하면 보다 복잡하고 자연스러운 음성의 특징을 모델링할 수 있다.\n\n단, 위 내용은 음성합성에 적용되는 일반적인 수학적 원리이며, Chimera Vocal Synth의 실제 내부 구현에 이 이론들이 모두 사용되었다고 확인한 것은 아니다. 해당 기술의 구체적인 논문이나 소스코드를 확인한 후 발표 내용을 보완할 필요가 있다.\n\n## 15. 감정을 표현하는 인공지능\n\n*Emotional Intelligence in Speech AI*\n\n음성 AI는 단순히 문자를 음성으로 변환하는 것을 넘어 인간의 감정과 의도를 표현하는 방향으로 발전하고 있다.\n\n이를 설명하기 위한 하나의 수학적 접근은 잠재 공간에서의 벡터 연산이다.\n\n\\[\nz'_s=z_s+\\alpha v_e\n\\]\n\n- \\(z_s\\): 기존 음성의 잠재 표현\n- \\(v_e\\): 특정 감정의 방향 벡터\n- \\(\\alpha\\): 감정의 변화 강도\n- \\(z'_s\\): 감정이 반영된 새로운 잠재 표현\n\n{@body const [emotion,setEmotion]=DIL.useState(0.7)}\n<card gap={2}>\n  <svg viewBox=\"0 0 340 240\" width=\"100%\">\n    <defs>\n      <marker id=\"emarrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#818cf8\"/></marker>\n    </defs>\n    <ellipse cx=\"93\" cy=\"159\" rx=\"57\" ry=\"39\" fill=\"#64748b\" opacity=\".1\"/>\n    <ellipse cx=\"260\" cy=\"49\" rx=\"53\" ry=\"34\" fill=\"#d97706\" opacity=\".1\"/>\n    {#each Array.from({length:24},(_,i)=>({x:93+Math.sin(i*2.3)*45*(.5+(i%4)/8),y:159+Math.cos(i*1.9)*30})) as p}\n      <circle cx={p.x} cy={p.y} r=\"2.5\" fill=\"#64748b\" opacity=\".4\"/>\n    {/each}\n    {#each Array.from({length:24},(_,i)=>({x:260+Math.sin(i*2.3)*40*(.5+(i%4)/8),y:49+Math.cos(i*1.9)*24})) as p}\n      <circle cx={p.x} cy={p.y} r=\"2.5\" fill=\"#d97706\" opacity=\".45\"/>\n    {/each}\n    <text x=\"93\" y=\"213\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">Neutral speech</text>\n    <text x=\"260\" y=\"12\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">Emotional speech</text>\n    <path d=\"M93 159 L260 49\" stroke=\"#818cf8\" strokeDasharray=\"5 4\" opacity=\".5\"/>\n    <path d={`M93 159 L${93+167*emotion} ${159-110*emotion}`} stroke=\"#818cf8\" strokeWidth=\"3\" markerEnd=\"url(#emarrow)\"/>\n    <circle cx=\"93\" cy=\"159\" r=\"5\" fill=\"#64748b\"/>\n    <circle cx={93+167*emotion} cy={159-110*emotion} r=\"6\" fill=\"#6366f1\"/>\n    <text x={93+167*emotion+10} y={159-110*emotion+19} fill=\"#818cf8\" fontSize=\"13\">z′</text>\n    <text x=\"80\" y=\"149\" fill=\"currentColor\" fontSize=\"12\">z</text>\n  </svg>\n  <row align=\"center\">\n    <label>감정 변화 강도 α</label>\n    <spacer/>\n    <title size=\"lg\">{emotion.toFixed(2)}</title>\n  </row>\n  <slider min={0} max={1} step={0.05} value={emotion} onChange={setEmotion} marks={[{\"value\":0,\"label\":\"Neutral\"},{\"value\":1,\"label\":\"Emotional\"}]}/>\n  <math value={`z'_s=z_s+${emotion.toFixed(2)}v_e`}/>\n  <caption>잠재 공간에서 감정 방향으로 이동하는 개념적 모델. 실제 음성 모델의 측정 결과는 아니다.</caption>\n</card>\n\n이러한 접근은 감정 음성합성, 화자 특성 제어, Emotional Speech-to-Speech 모델 연구로 연결될 수 있다.\n\n실제 모델에서는 감정과 화자 특성, 발화 내용이 완전히 분리되지 않을 수 있으므로 이를 분리하고 제어하는 것 역시 중요한 연구 과제이다.\n\n## 16. Speech-to-Speech — 인간과 인공지능의 새로운 인터페이스\n\n<card gap={3}>\n  <title>기존 Cascade Voice AI</title>\n  <svg viewBox=\"0 0 340 115\" width=\"100%\">\n    {#each [{x:2,w:55,t:\"Speech\"},{x:76,w:51,t:\"ASR\"},{x:146,w:51,t:\"LLM\"},{x:216,w:51,t:\"TTS\"},{x:286,w:52,t:\"Speech\"}] as n,i}\n      <rect x={n.x} y=\"32\" width={n.w} height=\"42\" rx=\"6\" fill={i===0||i===4?\"#64748b\":\"#6366f1\"} fillOpacity=\".13\" stroke={i===0||i===4?\"#64748b\":\"#818cf8\"}/>\n      <text x={n.x+n.w/2} y=\"57\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">{n.t}</text>\n      {#if i<4}<path d={`M${n.x+n.w+2} 53 h14 m-5 -4 l5 4 -5 4`} fill=\"none\" stroke=\"currentColor\" opacity=\".6\"/>{/if}\n    {/each}\n    <text x=\"137\" y=\"94\" textAnchor=\"middle\" fontSize=\"10\" fill=\"currentColor\" opacity=\".6\">Text</text>\n    <text x=\"207\" y=\"94\" textAnchor=\"middle\" fontSize=\"10\" fill=\"currentColor\" opacity=\".6\">Text</text>\n  </svg>\n  <divider/>\n  <title>Speech-to-Speech / Full-Duplex AI</title>\n  <svg viewBox=\"0 0 340 165\" width=\"100%\">\n    <rect x=\"111\" y=\"20\" width=\"118\" height=\"125\" rx=\"12\" fill=\"#6366f1\" fillOpacity=\".12\" stroke=\"#818cf8\"/>\n    <text x=\"170\" y=\"65\" fontSize=\"13\" textAnchor=\"middle\" fontWeight=\"bold\" fill=\"currentColor\">Speech AI</text>\n    <text x=\"170\" y=\"85\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">Understanding</text>\n    <text x=\"170\" y=\"101\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">Reasoning</text>\n    <text x=\"170\" y=\"117\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">Generation</text>\n    {#each [0,1] as i}\n      <path d={Array.from({length:83},(_,x)=>`${x===0?\"M\":\"L\"}${x+(i===0?8:249)},${62+Math.sin(x*.5)*Math.sin(x*.09)*19}`).join(\" \")} fill=\"none\" stroke=\"#0d9488\" strokeWidth=\"1.8\"/>\n    {/each}\n    <path d=\"M12 94 H101 m-6 -5 l6 5 -6 5 M328 94 H239 m6 -5 l-6 5 6 5\" fill=\"none\" stroke=\"#0d9488\" strokeWidth=\"1.8\"/>\n    <text x=\"52\" y=\"122\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">Speech input</text>\n    <text x=\"288\" y=\"122\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">Speech output</text>\n  </svg>\n  <caption>음성 입력과 출력을 통합적으로 처리하는 모델의 개념적 비교. Full-duplex는 동시 입력과 출력이 가능한 대화 방식을 의미한다.</caption>\n</card>\n\n미래의 음성 AI는 다음과 같은 방향으로 발전할 것으로 예상된다.\n\n- 실시간 양방향 대화\n- 감정과 운율에 대한 이해\n- 자연스러운 발화 중단과 대화 참여\n- 언어와 비언어 정보의 통합\n- 지속적인 문맥 및 상태 유지\n\n이를 위해서는 신호처리, 확률이론, 동적 시스템, 신경망, 정보이론 등 다양한 분야의 수학적 원리가 필요하다.\n\n---\n\n# Part 7. 결론\n\n## 17. 다음 세상을 바꿀 과학이론은 무엇인가?\n\n<box border radius=\"lg\" padding={3} gap={1}>\n  <svg viewBox=\"0 0 320 440\" width=\"100%\">\n    {#each [{t:\"Nature\",s:\"자연의 관찰\",c:\"#64748b\"},{t:\"Mathematics\",s:\"자연의 수학적 표현\",c:\"#64748b\"},{t:\"Physics\",s:\"물질과 에너지의 이해\",c:\"#0d9488\"},{t:\"Information\",s:\"정보의 정량화\",c:\"#0d9488\"},{t:\"Computation\",s:\"정보의 계산과 처리\",c:\"#6366f1\"},{t:\"Intelligence\",s:\"지능의 학습과 생성\",c:\"#6366f1\"},{t:\"Beyond Intelligence?\",s:\"다음 과학적 패러다임\",c:\"#d97706\"}] as n,i}\n      <rect x=\"40\" y={5+i*63} width=\"240\" height=\"48\" rx=\"7\" fill={n.c} fillOpacity=\".1\" stroke={n.c} strokeOpacity=\".6\"/>\n      <text x=\"160\" y={24+i*63} textAnchor=\"middle\" fontSize=\"14\" fontWeight=\"bold\" fill=\"currentColor\">{n.t}</text>\n      <text x=\"160\" y={40+i*63} textAnchor=\"middle\" fontSize=\"11\" fill=\"currentColor\" opacity=\".7\">{n.s}</text>\n      {#if i<6}<path d={`M160 ${54+i*63} v12 m-4 -4 l4 4 4 -4`} fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/>{/if}\n    {/each}\n  </svg>\n  <caption textAlign=\"center\">자연의 관찰에서 인공지능까지 이어지는 개념적 발전 흐름</caption>\n</box>\n\n지금까지 인류는 자연을 관찰하고, 그 속에서 수학적 원리를 발견하고, 이를 통해 새로운 기술을 만들어 왔다.\n\n앞으로의 중요한 연구 질문은 다음과 같다.\n\n| 연구 분야 | 근본적인 질문 |\n|---|---|\n| 지능의 수학 | 지능을 설명하는 보편적인 수학적 원리가 존재하는가? |\n| 연속시간 AI | 인간처럼 연속적인 시간 속에서 사고할 수 있는가? |\n| World Model | 인공지능은 세계의 인과관계를 이해할 수 있는가? |\n| 생명과 지능 | 생물학적 지능과 인공적인 지능은 어떤 원리를 공유하는가? |\n| 감정과 인지 | 감정과 인지의 상호작용을 수학적으로 표현할 수 있는가? |\n| 에너지 효율 | 인간의 뇌처럼 적은 에너지로 복잡한 지능을 구현할 수 있는가? |\n\n다음 세상을 바꿀 이론은 새로운 AI 아키텍처일 수도 있지만, 정보와 지능에 대한 근본적으로 새로운 수학적 이론일 수도 있다.\n\n## 18. 발표 마무리 메시지\n\n> 인류는 자연을 이해하기 위해 수학을 발전시켰고, 수학을 통해 물질과 에너지, 생명과 정보를 이해하게 되었다.\n>\n> 그리고 이제 우리는 수학을 통해 지능 자체를 이해하고 구현하려 하고 있다.\n>\n> 오일러가 발견한 하나의 아름다운 공식이 수백 년 후 인공지능 기술에 활용되듯, 오늘 우리가 연구하는 수학적 원리가 미래의 세상을 바꾸는 새로운 이론이 될지도 모른다.\n>\n> **세상을 바꾸는 것은 기술 그 자체만이 아니라, 세상을 바라보는 새로운 방식이다.**\n\n---\n\n# 전체 발표 구성 및 시간 배분\n\n<card gap={3}>\n  <row align=\"center\">\n    <box flex={1} gap={0}>\n      <caption>예상 발표 시간</caption>\n      <title size=\"2xl\" tabularNums={true}>45분</title>\n    </box>\n    <box flex={1} gap={0}>\n      <caption>핵심 발표 주제</caption>\n      <title size=\"2xl\">7 Parts</title>\n    </box>\n    <box flex={1} gap={0}>\n      <caption>권장 슬라이드</caption>\n      <title size=\"2xl\">25~30장</title>\n    </box>\n  </row>\n  <box direction=\"row\" height={16} radius=\"md\" clip gap={1}>\n    {#each [{n:5,c:\"#94a3b8\"},{n:8,c:\"#64748b\"},{n:5,c:\"#0d9488\"},{n:8,c:\"#6366f1\"},{n:7,c:\"#818cf8\"},{n:9,c:\"#b08a50\"},{n:3,c:\"#d97706\"}] as p}\n      <box background={p.c} flex={p.n}/>\n    {/each}\n  </box>\n  {#each [{t:\"과학이론의 역사\",n:5,c:\"#94a3b8\"},{t:\"오일러 공식과 푸리에 변환\",n:8,c:\"#64748b\"},{t:\"생명과 정보이론\",n:5,c:\"#0d9488\"},{t:\"인공지능과 Transformer\",n:8,c:\"#6366f1\"},{t:\"Post-Transformer\",n:7,c:\"#818cf8\"},{t:\"음성 인공지능과 미래 기술\",n:9,c:\"#b08a50\"},{t:\"결론\",n:3,c:\"#d97706\"}] as p}\n    <row align=\"center\">\n      <box size=\"10px\" radius=\"sm\" background={p.c}/>\n      <box flex={1}><text size=\"sm\">{p.t}</text></box>\n      <text color=\"secondary\" tabularNums={true}>{p.n}분</text>\n    </row>\n  {/each}\n</card>\n\n## 발표 제목 추천\n\n| 방향 | 제목 |\n|---|---|\n| 과학사 중심 | 세상을 바꾼 과학이론 |\n| 수학 중심 | 세상을 움직이는 수학 |\n| AI 기술 중심 | 오일러에서 인공지능까지 |\n| 미래지향적 | 다음 세상을 바꿀 이론 |\n| 철학적 접근 | 자연에서 지능으로 |\n| 영문 제목 | From Euler to Artificial Intelligence |\n| 영문 제목 | The Mathematics Behind Intelligence |\n\n이번 세미나에는 다음 제목이 가장 잘 어울린다고 생각합니다.\n\n**세상을 바꾼 과학이론 — 오일러에서 인공지능까지**\n\n*Scientific Theories That Changed the World — From Euler to Artificial Intelligence*\n\n과학사에 대한 교양적인 이야기로 시작하여 수학적 원리를 설명하고, 마지막에는 현재 연구하고 계신 음성 인공지능과 미래 AI 아키텍처로 연결할 수 있기 때문입니다.\n\n이번 정리는 이전 대화에서 확인된 과학이론 목록과 오일러 공식 관련 내용을 기반으로 재구성했습니다. 이전 대화의 전체 원문은 확보하지 못했으므로 일부 내용은 새롭게 확장하였으며, 특히 Post-Transformer와 Chimera Vocal Synth 부분은 실제 발표 자료를 제작하기 전에 관련 논문과 기술 자료를 검증하고 참고문헌을 추가하는 것이 좋겠습니다.",
+   "images": {
+    "6619": [
+     {
+      "source": "https://onolab.fpark.tmu.ac.jp/research.html",
+      "src": "img/7968f59a53a9d02f.jpg"
+     },
+     {
+      "source": "https://www.cnblogs.com/LXP-Never/p/10619759.html",
+      "src": "img/11b46821af02acfb.jpg"
+     },
+     {
+      "source": "https://sarablalockng.github.io/teaching/gramle",
+      "src": "img/64639c45020a543c.jpg"
+     },
+     {
+      "source": "https://speechprocessingbook.aalto.fi/Representations/Fundamental_frequency_F0.html",
+      "src": "img/3ee3d615bf45e979.jpg"
+     },
+     {
+      "source": "https://www.slideserve.com/rolf/speech-and-language-powerpoint-ppt-presentation",
+      "src": "img/1a9180b2d072b0d9.jpg"
+     },
+     {
+      "source": "https://www.nature.com/articles/nrn1538",
+      "src": "img/20bec8d68c12c9a8.jpg"
+     }
+    ],
+    "7276": [
+     {
+      "source": "https://www.rawpixel.com/image/13836248/render-blue-dna-helix-sequence-light-night-illuminated",
+      "src": "img/4aefa44ef2e04128.jpg"
+     }
+    ],
+    "13992": [
+     {
+      "source": "https://medium.com/%40manavg/from-transformer-to-mamba-e2b129e282a8",
+      "src": "img/b7543335aced7cd5.jpg"
+     }
+    ],
+    "14329": [
+     {
+      "source": "https://newsletter.theaiedge.io/p/deep-dive-how-uber-predicts-arrival",
+      "src": "img/ce4def1cf1853e0e.jpg"
+     }
+    ],
+    "14701": [
+     {
+      "source": "https://sequential-parameter-optimization.github.io/Hyperparameter-Tuning-Cookbook/601_neural_ode_example.html",
+      "src": "img/2f30dfab94a4b11b.jpg"
+     }
+    ],
+    "15084": [
+     {
+      "source": "https://www.53ai.com/news/LargeLanguageModel/2025040845926.html",
+      "src": "img/bbc271e064035258.jpg"
+     }
+    ],
+    "15481": [
+     {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11968869/",
+      "src": "img/3b3524cfb0a17b3a.jpg"
+     }
+    ],
+    "17757": [
+     {
+      "source": "https://www.slideserve.com/delu/flst-text-to-speech-synthesis",
+      "src": "img/dab5e65d9ddbcc39.jpg"
+     },
+     {
+      "source": "https://sarablalockng.github.io/teaching/gramle",
+      "src": "img/2f5c7f708df04ec5.jpg"
+     },
+     {
+      "source": "https://maelfabien.github.io/machinelearning/speech_reco/",
+      "src": "img/a0e958471a5c2cad.jpg"
+     },
+     {
+      "source": "https://www.jaypeedigital.com/eReader/chapter/9789351524571/ch6",
+      "src": "img/b30400128f0a1551.jpg"
+     },
+     {
+      "source": "https://www.slideserve.com/rolf/speech-and-language-powerpoint-ppt-presentation",
+      "src": "img/1a9180b2d072b0d9.jpg"
+     },
+     {
+      "source": "https://www.nature.com/articles/s41599-026-06601-9",
+      "src": "img/b7df8e53c95f7efd.jpg"
+     }
+    ]
+   },
+   "time": 1795568042.872758
+  },
+  {
+   "role": "user",
+   "text": "이제 인문학적으로 접근하려고 합니다. \n과학과 인공지능에 대한 이해가 많지 않은 사람들과 세미나를 해야 되기 때문에 \n질문을 하면서 세미나를 하려고 합니다. \n적당한 질문 및 그에 맞게 내용을 정리해 주었으면 좋겠습니다.\n위의 내용은 발표자료의 뒤 부분에 Appendix로 넣으려고 합니다.",
+   "images": {},
+   "time": 1795568250.283
+  },
+  {
+   "role": "assistant",
+   "text": "# 세상을 바꾼 과학이론\n### 우리는 어떻게 세상을 이해해 왔으며, 앞으로 어떻게 살아갈 것인가?\n*Scientific Theories That Changed the World*\n\n이번 세미나는 과학이론을 가르치는 자리가 아니라, **과학을 통해 인간과 세계를 바라보는 관점을 함께 생각하는 자리**로 구성하면 좋겠습니다.\n\n과학적 지식이나 수학 공식보다는 인간의 호기심, 상상력, 기존의 상식을 넘어서는 사고, 그리고 인공지능 시대에 인간이 갖는 의미를 중심으로 이야기를 전개하는 것입니다.\n\n각 주제는 **질문 → 생각의 공유 → 과학적 발견 → 인문학적 해석 → 새로운 질문**의 흐름으로 진행합니다. 앞서 정리한 수학적·기술적 내용은 Appendix에 배치하여 청중이 궁금해할 때 활용하도록 합니다.\n\n---\n\n# Prologue. 우리가 알고 있는 세상\n\n## Question 01. 여러분은 세상이 어떻게 이루어져 있다고 생각하시나요?\n\n<AsyncImageGroup query={[\"Caspar David Friedrich wanderer above sea of fog painting\",\"deep universe galaxies James Webb space telescope\",\"microscopic living cells intricate natural patterns\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n### 함께 생각해 볼 질문\n\n- 우리가 눈으로 보는 세상이 실제 세상의 전부일까요?\n- 우리가 알고 있는 것과 실제로 존재하는 것은 같을까요?\n- 500년 전의 사람들은 지금의 우리와 같은 세상을 바라보았을까요?\n\n### 이야기할 내용\n\n인류는 오랜 시간 같은 하늘을 바라보고, 같은 자연 속에서 살아왔다. 그러나 세상을 이해하는 방식은 시대마다 달랐다.\n\n과거에는 태양이 지구를 중심으로 움직인다고 생각했다. 시간은 누구에게나 동일하게 흐른다고 믿었으며, 인간은 다른 생명체와 근본적으로 다른 존재라고 생각했다.\n\n오늘날 우리는 그중 많은 것이 사실과 다르다는 것을 알고 있다.\n\n세상이 변한 것일까, 아니면 세상을 바라보는 우리의 생각이 변한 것일까?\n\n### 핵심 메시지\n\n**과학의 역사는 발견의 역사이면서 동시에 인간의 세계관이 변화해 온 역사이다.**\n\n---\n\n# Part 1. 상식을 의심하는 인간\n\n## Question 02. 모든 사람이 옳다고 믿는 것이 틀릴 수도 있을까요?\n\n<grid columns={2} gap={3}>\n  <grid-item>\n    <AsyncImage query=\"historical Ptolemaic geocentric universe antique astronomy illustration\" aspectRatio=\"1:1\"/>\n    **천동설**\n    <caption>우주의 중심에 있는 지구</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"Nicolaus Copernicus heliocentric solar system historical engraving\" aspectRatio=\"1:1\"/>\n    **지동설**\n    <caption>태양 주위를 공전하는 지구</caption>\n  </grid-item>\n</grid>\n\n### 과학적 이야기 — 코페르니쿠스의 지동설\n\n오랫동안 사람들은 지구가 우주의 중심이라고 믿었다. 매일 아침 태양이 떠오르고 저녁이면 지는 모습을 보면 매우 자연스러운 생각이었다.\n\n그러나 코페르니쿠스는 다른 가능성을 생각했다.\n\n태양이 움직이는 것처럼 보이는 이유가 사실은 우리가 움직이고 있기 때문이라면 어떨까?\n\n이러한 사고의 전환은 천문학뿐 아니라 인간이 우주에서 차지하는 위치에 대한 생각도 변화시켰다.\n\n### 인문학적 관점\n\n우리는 세상을 객관적으로 바라본다고 생각하지만, 실제로는 자신이 서 있는 위치에서 세상을 바라본다.\n\n우리의 경험, 문화, 교육, 가치관이 세상을 해석하는 기준이 된다.\n\n### 청중과의 대화\n\n- 지금 우리가 당연하다고 믿는 것 중 미래에는 잘못된 것으로 밝혀질 것은 무엇일까요?\n- 자신의 생각이 틀렸다는 사실을 받아들이는 것은 왜 어려울까요?\n- 다수의 생각과 다른 생각을 하는 사람을 우리는 어떻게 대하고 있나요?\n\n**새로운 발견은 때로 새로운 것을 보는 것이 아니라, 익숙한 것을 다르게 보는 데서 시작된다.**\n\n---\n\n## Question 03. 사과가 떨어지는 것은 왜 특별한 사건이었을까요?\n\n<AsyncImageGroup query={[\"apple falling from tree natural sunlight fine art photography\",\"moon orbiting earth gravitational force scientific illustration\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n### 과학적 이야기 — 뉴턴의 만유인력\n\n사과가 떨어지는 현상은 뉴턴 이전에도 수많은 사람이 경험했다.\n\n뉴턴의 위대한 발견은 사과가 떨어지는 현상과 달이 지구 주위를 도는 현상을 동일한 원리로 설명할 수 있다는 것이었다.\n\n서로 관계가 없어 보이는 두 현상 사이에서 공통된 법칙을 발견한 것이다.\n\n### 인문학적 관점\n\n창의성이란 아무것도 없는 곳에서 새로운 것을 만들어 내는 능력만을 의미하지 않는다.\n\n이미 존재하는 것들 사이에서 다른 사람이 발견하지 못한 관계를 발견하는 능력이기도 하다.\n\n### 청중과의 대화\n\n- 같은 풍경을 보면서도 사람마다 다른 생각을 하는 이유는 무엇일까요?\n- 지식이 많은 사람과 좋은 질문을 하는 사람 중 누가 더 창의적일까요?\n- 인공지능도 서로 관계없어 보이는 것들 사이에서 새로운 관계를 발견할 수 있을까요?\n\n**발견의 출발점은 지식보다 호기심일 수 있다.**\n\n---\n\n# Part 2. 보이지 않는 세계를 상상하다\n\n## Question 04. 눈에 보이지 않는 것도 존재한다고 믿을 수 있나요?\n\n<AsyncImageGroup query={[\"iron filings magnetic field lines experiment\",\"microscopic atom electron probability cloud visualization\",\"abstract radio electromagnetic waves propagating space\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n### 과학적 이야기 — 보이지 않는 세계의 발견\n\n인류는 눈에 보이지 않는 수많은 존재를 발견해 왔다.\n\n| 보이지 않는 존재 | 우리가 경험하는 현상 |\n|---|---|\n| 중력 | 물체가 떨어지는 현상 |\n| 전자기장 | 전기, 빛, 무선통신 |\n| 원자 | 물질의 구성 |\n| 유전자 | 생명의 유전과 변화 |\n| 전파 | 휴대전화와 인터넷 통신 |\n\n인간의 감각으로 직접 경험할 수 없는 세계를 관찰과 실험, 수학적 추론을 통해 이해하게 되었다.\n\n### 인문학적 관점\n\n눈에 보이지 않는다는 것은 존재하지 않는다는 의미가 아니다.\n\n사랑, 기억, 감정, 신뢰와 같은 것들도 물체처럼 직접 볼 수는 없지만 인간의 삶에 중요한 영향을 미친다.\n\n다만 물리학적 존재를 과학적으로 검증하는 방법과 인간의 내면을 이해하는 방법은 서로 다르다.\n\n### 청중과의 대화\n\n- 인간의 감각은 얼마나 신뢰할 수 있을까요?\n- 우리가 아직 발견하지 못한 세계는 얼마나 많을까요?\n- 인공지능은 인간이 인식하지 못하는 세계의 패턴을 발견할 수 있을까요?\n\n---\n\n## Question 05. 존재하지 않는다고 생각했던 수가 어떻게 세상을 바꾸었을까요?\n\n### 과학적 이야기 — 허수와 오일러 공식\n\n수학자들은 오랫동안 다음 질문을 고민했다.\n\n\\[\nx^2=-1\n\\]\n\n어떤 실수를 제곱해도 음수가 되지 않는다.\n\n그러나 수학자들은 새로운 수의 개념을 도입했다.\n\n\\[\ni=\\sqrt{-1}\n\\]\n\n허수라고 불리는 수이다.\n\n이후 오일러는 놀라운 수학적 관계를 정립했다.\n\n\\[\ne^{i\\pi}+1=0\n\\]\n\n<box border radius=\"lg\" padding={3} gap={2}>\n  <svg viewBox=\"0 0 340 165\" width=\"100%\">\n    {#each [{x:35,t:\"0\",s:\"무(無)\"},{x:102,t:\"1\",s:\"단위\"},{x:170,t:\"e\",s:\"변화\"},{x:238,t:\"i\",s:\"상상\"},{x:305,t:\"π\",s:\"원\"}] as n}\n      <circle cx={n.x} cy=\"40\" r=\"27\" fill=\"#64748b\" fillOpacity=\".09\" stroke=\"#64748b\" strokeOpacity=\".45\"/>\n      <text x={n.x} y=\"49\" fontSize=\"25\" fontFamily=\"serif\" textAnchor=\"middle\" fill=\"currentColor\">{n.t}</text>\n      <text x={n.x} y=\"85\" fontSize=\"11\" textAnchor=\"middle\" fill=\"currentColor\">{n.s}</text>\n      <path d={`M${n.x} 93 Q${n.x} 110 170 122`} fill=\"none\" stroke=\"#64748b\" strokeOpacity=\".4\"/>\n    {/each}\n    <text x=\"170\" y=\"153\" fontSize=\"25\" fontFamily=\"serif\" textAnchor=\"middle\" fill=\"currentColor\">eⁱπ + 1 = 0</text>\n  </svg>\n  <caption>다섯 가지 수학적 상수를 하나의 관계로 연결하는 오일러 항등식. 각 상수의 한글 표현은 발표를 위한 상징적 해석이다.</caption>\n</box>\n\n당시에는 이러한 수학적 발견이 수백 년 후 어떤 기술에 활용될지 알 수 없었다.\n\n오늘날 복소수는 전기공학, 통신, 양자역학, 음성 신호처리, 인공지능에 활용되고 있다.\n\n### 인문학적 관점\n\n인간은 현실에 존재하는 것만을 생각하지 않는다. 아직 경험하지 못한 개념을 상상하고, 그 상상을 통해 현실을 이해하는 새로운 방법을 만들어 낸다.\n\n### 청중과의 대화\n\n- 당장 쓸모가 없는 지식도 가치가 있을까요?\n- 상상력은 현실에서 벗어나는 능력일까요, 현실을 더 깊이 이해하는 능력일까요?\n- 모든 연구가 경제적 가치와 실용성을 증명해야 할까요?\n\n**오늘날의 쓸모없는 상상이 미래의 필수적인 지식이 될 수도 있다.**\n\n---\n\n## Question 06. 세상은 복잡한 것일까요, 우리가 복잡하게 바라보는 것일까요?\n\n<AsyncImageGroup query={[\"Hokusai great wave off Kanagawa art\",\"concentric ripples overlapping on calm water photography\",\"Fourier transform complex waveform decomposed into sinusoidal waves visualization\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n### 과학적 이야기 — 푸리에 변환\n\n복잡한 소리도 여러 개의 단순한 파동으로 표현할 수 있다.\n\n{@body const [a,setA]=DIL.useState(65)}\n{@body const [b,setB]=DIL.useState(45)}\n<card gap={3}>\n  <title>단순한 파동들이 만들어 내는 복잡한 세계</title>\n  <svg viewBox=\"0 0 340 260\" width=\"100%\">\n    {#each [{y:38,f:2,amp:a*.25,c:\"#0d9488\",label:\"파동 A\"},{y:112,f:6,amp:b*.25,c:\"#d97706\",label:\"파동 B\"},{y:210,f:0,amp:0,c:\"#6366f1\",label:\"A + B\"}] as w}\n      <text x=\"8\" y={w.y-25} fontSize=\"11\" fill=\"currentColor\">{w.label}</text>\n      <line x1=\"8\" x2=\"332\" y1={w.y} y2={w.y} stroke=\"currentColor\" opacity=\".15\"/>\n      <path d={Array.from({length:325},(_,x)=>`${x===0?\"M\":\"L\"}${x+8} ${w.y-(w.f===0?a*.25*Math.sin(x/324*Math.PI*4)+b*.25*Math.sin(x/324*Math.PI*12):w.amp*Math.sin(x/324*Math.PI*2*w.f))}`).join(\" \")} stroke={w.c} strokeWidth=\"2\" fill=\"none\"/>\n    {/each}\n    <path d=\"M170 142 V164 m-5 -5 l5 5 5 -5\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/>\n  </svg>\n  <row><label>파동 A의 크기</label><spacer/><text>{a}%</text></row>\n  <slider min={0} max={100} value={a} onChange={setA}/>\n  <row><label>파동 B의 크기</label><spacer/><text>{b}%</text></row>\n  <slider min={0} max={100} value={b} onChange={setB}/>\n  <caption>두 파동의 크기를 조절하면서 복잡한 파형이 만들어지는 과정을 보여 줄 수 있다.</caption>\n</card>\n\n우리가 듣는 음악, 사람의 목소리, 자연의 소리에는 다양한 주파수 성분이 존재한다.\n\n푸리에의 수학은 복잡한 현상을 구성 요소로 나누어 이해할 수 있는 방법을 제공했다.\n\n### 인문학적 관점\n\n우리가 살아가면서 마주하는 복잡한 문제도 바라보는 관점을 바꾸면 새로운 구조가 드러날 수 있다.\n\n반대로 모든 것을 작은 요소로 분해한다고 해서 전체의 의미를 이해할 수 있는 것은 아니다.\n\n음악의 주파수를 모두 분석했다고 해서 그 음악이 주는 감동까지 설명한 것은 아니기 때문이다.\n\n### 청중과의 대화\n\n- 아름다운 음악을 수학적으로 완벽하게 설명할 수 있을까요?\n- 인간의 감정도 여러 요소로 분해할 수 있을까요?\n- 부분을 모두 이해하면 전체를 이해했다고 말할 수 있을까요?\n\n**과학은 세계의 구조를 설명하지만, 그 구조가 인간에게 갖는 의미는 또 다른 질문이다.**\n\n---\n\n# Part 3. 인간은 어떤 존재인가?\n\n## Question 07. 인간은 다른 생명체와 근본적으로 다른 존재일까요?\n\n<AsyncImageGroup query={[\"Charles Darwin original tree of life notebook sketch I think\",\"diverse living species evolutionary tree of life illustration\",\"DNA double helix molecular structure artistic scientific visualization\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n### 과학적 이야기 — 다윈의 진화론과 유전학\n\n다윈의 진화론은 인간이 다른 생명체와 단절된 존재가 아니라 생명의 오랜 진화 과정 속에 존재한다는 관점을 제시했다.\n\n이후 DNA의 발견과 분자생물학의 발전은 다양한 생명체가 공통된 유전정보 체계를 공유한다는 사실을 보여 주었다.\n\n### 인문학적 관점\n\n코페르니쿠스는 지구를 우주의 중심에서 벗어나게 했고, 다윈은 인간을 생명세계의 절대적인 중심에서 벗어나게 했다.\n\n그리고 오늘날 인공지능은 인간만이 지능적인 활동을 할 수 있다는 기존의 생각에 질문을 던지고 있다.\n\n<box border radius=\"lg\" padding={3} gap={3}>\n  {#each [{t:\"코페르니쿠스\",s:\"인간이 사는 지구는 우주의 중심인가?\",a:\"공간적 중심성\"},{t:\"다윈\",s:\"인간은 다른 생명체와 단절된 존재인가?\",a:\"생물학적 특별함\"},{t:\"인공지능\",s:\"지적인 활동은 인간만의 영역인가?\",a:\"지적 특별함\"}] as item,i}\n    <row align=\"center\">\n      <box flex={1} gap={1}>\n        **{item.t}**\n        {item.s}\n        <caption>{item.a}에 대한 질문</caption>\n      </box>\n    </row>\n    {#if i<2}<box align=\"center\"><icon name=\"arrow-down\" color=\"secondary\" size=\"lg\"/></box>{/if}\n  {/each}\n</box>\n\n### 청중과의 대화\n\n- 인간을 인간답게 만드는 것은 무엇일까요?\n- 인간의 지능은 다른 동물의 지능과 본질적으로 다른 것일까요?\n- 지능이 인간만의 특별한 능력이 아니라면 인간의 가치는 어디에서 찾을 수 있을까요?\n\n---\n\n## Question 08. 시간은 모든 사람에게 똑같이 흐를까요?\n\n<AsyncImageGroup query={[\"Einstein relativity spacetime curvature grid visualization\",\"Salvador Dali persistence of memory melting clocks painting\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n### 과학적 이야기 — 아인슈타인의 상대성이론\n\n뉴턴의 세계에서 시간은 절대적인 것으로 취급되었다.\n\n아인슈타인은 관측자의 운동 상태와 중력에 따라 측정되는 시간의 흐름이 달라질 수 있다는 사실을 이론적으로 설명했다.\n\n오늘날 GPS 시스템에도 상대론적 시간 보정이 필요하다.\n\n### 인문학적 관점\n\n인간이 경험하는 시간 역시 언제나 동일하지는 않다.\n\n어린 시절의 하루와 나이가 들어 경험하는 하루, 기다리는 시간과 행복한 시간은 다르게 느껴진다.\n\n물리학적 시간과 심리적 시간은 서로 다른 개념이지만, 두 가지 모두 우리가 당연하게 여겼던 시간에 대해 다시 생각하게 한다.\n\n### 청중과의 대화\n\n- 여러분에게 가장 길게 느껴졌던 시간은 언제였나요?\n- 시간이 많다는 것과 삶이 풍요롭다는 것은 같은 의미일까요?\n- 인공지능에게도 시간이 흐른다는 경험이 있을까요?\n\n---\n\n# Part 4. 정보에서 지능으로\n\n## Question 09. 생명과 인공지능은 모두 정보로 설명할 수 있을까요?\n\n<grid columns={3} gap={2}>\n  <grid-item>\n    <AsyncImage query=\"DNA genetic code nucleotide sequence molecular visualization\" aspectRatio=\"1:1\"/>\n    **DNA**\n    <caption>생명의 유전정보</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"biological neurons synaptic connections microscopy\" aspectRatio=\"1:1\"/>\n    **뇌**\n    <caption>생물학적 정보처리</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"artificial neural network abstract computational connections visualization\" aspectRatio=\"1:1\"/>\n    **AI**\n    <caption>인공적인 정보처리</caption>\n  </grid-item>\n</grid>\n\n### 과학적 이야기 — 섀넌의 정보이론\n\n1948년 클로드 섀넌은 정보를 수학적으로 정량화하는 방법을 제시했다.\n\n이후 정보를 저장하고, 전달하고, 압축하고, 처리하는 기술이 급속하게 발전했다.\n\n생명과 인공지능 역시 정보라는 관점에서 바라볼 수 있다.\n\n| 대상 | 정보의 표현 |\n|---|---|\n| DNA | 염기서열 |\n| 인간의 뇌 | 신경세포의 활동과 연결 |\n| 언어 | 문자, 소리, 문맥 |\n| 컴퓨터 | 디지털 데이터 |\n| 인공지능 | 수치적 표현과 학습된 매개변수 |\n\n### 인문학적 관점\n\n정보가 많다고 해서 지혜로운 것은 아니다.\n\n수많은 책을 기억하는 능력과 그 책의 의미를 이해하는 능력, 그리고 그 지식을 삶에 적용하는 능력은 서로 다를 수 있다.\n\n### 청중과의 대화\n\n- 정보와 지식은 어떻게 다를까요?\n- 지식과 지혜는 어떻게 다를까요?\n- 인간의 기억을 모두 복제한다면 그 복제된 존재는 나 자신일까요?\n\n---\n\n## Question 10. 인공지능은 생각하는 것일까요, 생각하는 것처럼 보이는 것일까요?\n\n<AsyncImageGroup query={[\"Alan Turing historical portrait\",\"early mechanical computing machine historical photograph\",\"abstract human brain and artificial neural network conceptual artwork\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n### 과학적 이야기 — 앨런 튜링과 인공지능\n\n1950년 앨런 튜링은 기계가 생각할 수 있는가라는 질문을 제기했다.\n\n오늘날 인공지능은 글을 쓰고, 그림을 그리고, 음악을 만들며, 인간과 자연스럽게 대화할 수 있다.\n\n그러나 이러한 능력이 인간과 같은 방식으로 생각한다는 것을 의미하는지는 여전히 논쟁의 대상이다.\n\n### 청중 참여 실험\n\n다음 두 문장을 읽어 줍니다.\n\n<box border radius=\"lg\" padding={4} gap={3}>\n  <caption>문장 A</caption>\n  *오래된 나무 아래 서 있으면, 내가 지나온 시간보다 나무가 견뎌 온 시간이 더 깊게 느껴진다.*\n  <divider/>\n  <caption>문장 B</caption>\n  *바람이 지나간 자리에 아무것도 남지 않았지만, 나는 그곳에서 오래전의 기억을 발견했다.*\n</box>\n\n어느 문장이 인간이 쓴 것이고, 어느 문장이 인공지능이 쓴 것일까요?\n\n{@body const [answer,setAnswer]=DIL.useState(\"\")}\n<card gap={2}>\n  <radio-group direction=\"col\" value={answer} onChange={setAnswer}>\n    <radio value=\"a\">A는 인간, B는 인공지능</radio>\n    <radio value=\"b\">A는 인공지능, B는 인간</radio>\n    <radio value=\"c\">둘 다 인간</radio>\n    <radio value=\"d\">둘 다 인공지능</radio>\n  </radio-group>\n  {#if answer!==\"\"}\n    <divider/>\n    **정답: 둘 다 인공지능이 작성한 문장입니다.**\n\n    문학적인 표현을 만들어 낼 수 있다는 사실만으로 인공지능이 그 문장의 감정을 실제로 경험했다고 말할 수 있을까요?\n  {/if}\n</card>\n\n### 인문학적 관점\n\n인간과 비슷한 결과물을 만들어 내는 능력과 인간과 같은 내면적 경험을 갖는 것은 구분해야 한다.\n\n현재 인공지능이 주관적 경험이나 의식을 갖고 있다는 확립된 과학적 증거는 없다.\n\n### 청중과의 대화\n\n- 이해한다는 것은 무엇일까요?\n- 생각과 계산은 어떻게 다를까요?\n- 인간과 구분할 수 없는 대화를 한다면 그 존재를 지능적인 존재라고 불러야 할까요?\n\n---\n\n## Question 11. 인공지능은 창조할 수 있을까요?\n\n<AsyncImageGroup query={[\"Vincent van Gogh starry night painting\",\"abstract generative algorithm mathematical art\",\"minimalist fine art photography solitary tree mist landscape\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n### 이야기할 내용\n\n과거에는 창조적인 활동이 인간만의 고유한 능력이라고 생각했다.\n\n그러나 오늘날 인공지능은 소설, 시, 음악, 그림, 사진과 유사한 이미지를 생성할 수 있다.\n\n이제 우리는 창작의 결과뿐 아니라 창작의 본질에 대해 질문해야 한다.\n\n| 관점 | 질문 |\n|---|---|\n| 결과 | 아름다운 결과물이 있다면 예술인가? |\n| 의도 | 창작자의 의도가 있어야 예술인가? |\n| 경험 | 삶의 경험 없이도 창작할 수 있는가? |\n| 독창성 | 기존의 것을 새롭게 결합하는 것은 창조인가? |\n| 감상 | 감상자가 감동한다면 그것으로 충분한가? |\n\n### 인문학적 관점\n\n사진의 등장 역시 회화의 역할과 예술의 의미에 새로운 질문을 던졌다.\n\n사진기가 현실을 정밀하게 기록할 수 있게 되면서, 회화는 현실의 재현 이외에도 다양한 표현 가능성을 탐색했다.\n\n인공지능의 등장도 인간의 창작 활동을 없애는 것이 아니라 창작의 의미를 다시 정의하게 만드는 계기가 될 수 있다.\n\n### 청중과의 대화\n\n- 사진에서 중요한 것은 사진기일까요, 사진가의 시선일까요?\n- 인공지능이 만든 작품에 감동했다면 그 감동은 가짜일까요?\n- 창작의 가치는 결과에 있을까요, 만들어 가는 과정에 있을까요?\n\n---\n\n# Part 5. 인공지능 시대에 살아간다는 것\n\n## Question 12. 인공지능은 인간의 감정을 이해할 수 있을까요?\n\n<AsyncImage query=\"abstract sound waves warm and cool colors emotional human voice fine art visualization\" aspectRatio=\"16:9\"/>\n\n### 이야기할 내용\n\n똑같은 문장이라도 어떻게 말하느냐에 따라 전혀 다른 의미를 전달할 수 있다.\n\n예를 들어 다음 문장을 여러 가지 감정으로 읽어 봅니다.\n\n**괜찮아요.**\n\n<grid columns={2} gap={2}>\n  {#each [{t:\"기쁨\",s:\"정말 괜찮아서 하는 말\"},{t:\"슬픔\",s:\"슬픔을 감추기 위해 하는 말\"},{t:\"분노\",s:\"더 이상 이야기하고 싶지 않다는 말\"},{t:\"배려\",s:\"상대방을 안심시키기 위한 말\"}] as item}\n    <grid-item>\n      <box border radius=\"md\" padding={3} gap={1}>\n        **{item.t}**\n        <caption>{item.s}</caption>\n      </box>\n    </grid-item>\n  {/each}\n</grid>\n\n언어에는 문자로 표현되는 의미뿐 아니라 목소리의 높낮이, 속도, 침묵, 호흡, 억양 등 다양한 정보가 포함되어 있다.\n\n음성 인공지능은 이러한 정보를 분석하여 감정을 추정하고 그에 적절한 반응을 생성하는 방향으로 발전하고 있다.\n\n그러나 감정을 인식하고 표현하는 능력과 감정을 실제로 경험하는 능력은 다르다.\n\n### 청중과의 대화\n\n- 감정을 표현하는 것과 감정을 느끼는 것은 어떻게 다를까요?\n- 인공지능의 위로를 받고 마음이 편안해진다면 그것은 진정한 위로일까요?\n- 인간의 외로움을 인공지능이 해결해 줄 수 있을까요?\n\n이 부분에서는 실제 음성 AI의 대화 사례나 감정 음성합성 시연을 보여 주면 좋겠습니다. 기술적인 설명 없이도 청중이 인공지능의 가능성과 한계를 직접 경험할 수 있습니다.\n\n---\n\n## Question 13. 인간보다 뛰어난 인공지능이 등장하면 인간의 가치는 줄어들까요?\n\n### 이야기할 내용\n\n인류는 새로운 기술이 등장할 때마다 인간의 역할에 대해 고민해 왔다.\n\n<box gap={0}>\n  {#each [{t:\"농업혁명\",s:\"식량 생산 방식의 변화\"},{t:\"산업혁명\",s:\"기계에 의한 육체노동의 변화\"},{t:\"정보혁명\",s:\"정보의 저장과 전달 방식의 변화\"},{t:\"인공지능 혁명\",s:\"지적 활동과 창작 방식의 변화\"}] as item,i}\n    <row align=\"stretch\" gap={3}>\n      <box width=\"18px\" align=\"center\" gap={0}>\n        <box height=\"7px\"/>\n        <box size=\"10px\" radius=\"full\" background=\"#64748b\"/>\n        {#if i<3}<box width=\"1px\" flex={1} background=\"#64748b\"/>{/if}\n      </box>\n      <box flex={1} padding={{bottom:4}}>\n        **{item.t}**\n        <caption>{item.s}</caption>\n      </box>\n    </row>\n  {/each}\n</box>\n\n인간은 자동차보다 느리게 달리고, 계산기보다 느리게 계산한다.\n\n그렇다고 인간의 존재 가치가 줄어들지는 않는다.\n\n그런데 왜 인공지능이 인간보다 글을 잘 쓰거나 더 많은 지식을 갖게 되는 것에 대해서는 불안함을 느끼는 것일까?\n\n### 인문학적 관점\n\n우리는 인간의 가치를 생산성과 능력으로 평가해 온 것은 아닐까?\n\n인공지능 시대는 인간의 가치를 능력과 성과 이외의 관점에서 다시 생각하게 할 수 있다.\n\n### 청중과의 대화\n\n- 인간의 가치는 무엇으로 결정될까요?\n- 일을 하지 않아도 되는 사회가 온다면 우리는 행복할까요?\n- 인공지능이 할 수 없는 일을 찾는 것이 중요할까요, 인간이 하고 싶은 일을 찾는 것이 중요할까요?\n- 인공지능 시대에 우리는 무엇을 배워야 할까요?\n\n---\n\n## Question 14. 과학기술의 발전은 인간을 더 행복하게 만들었을까요?\n\n<AsyncImageGroup query={[\"historical industrial revolution factory workers black and white photograph\",\"modern city people looking at smartphones crowded street\",\"quiet person sitting beside window looking at nature contemplative photography\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n### 이야기할 내용\n\n과학기술은 인간의 수명을 연장하고, 질병을 치료하며, 이동과 통신을 편리하게 만들었다.\n\n우리는 이전 세대보다 훨씬 많은 정보에 접근할 수 있고, 더 빠르게 일할 수 있다.\n\n그러나 편리함과 행복은 반드시 비례하지 않는다.\n\n기술은 인간이 원하는 것을 실현할 수 있는 능력을 확대하지만, 무엇을 원하는 것이 좋은지까지 결정해 주지는 않는다.\n\n### 청중과의 대화\n\n- 스마트폰이 없었던 시대보다 지금 우리는 더 행복할까요?\n- 기술이 절약해 준 시간을 우리는 어디에 사용하고 있나요?\n- 모든 것이 효율적이어야 할까요?\n- 인간의 삶에서 비효율적이지만 소중한 것은 무엇일까요?\n\n**과학은 무엇이 가능한지 알려 주지만, 무엇을 해야 하는지는 인간이 결정해야 한다.**\n\n---\n\n# Epilogue. 다음 세상을 바꿀 질문\n\n## Question 15. 인공지능 시대에 인간은 어떤 존재가 되어야 할까요?\n\n<AsyncImage query=\"minimalist fine art photography solitary human silhouette looking toward vast mountain landscape mist sunrise contemplative\" aspectRatio=\"16:9\"/>\n\n지금까지의 과학혁명을 하나의 관점에서 정리해 볼 수 있다.\n\n| 과학적 발견 | 인간에게 던진 질문 |\n|---|---|\n| 지동설 | 우리는 어디에 존재하는가? |\n| 뉴턴 역학 | 세계는 어떤 원리로 움직이는가? |\n| 오일러 공식 | 상상은 현실을 설명할 수 있는가? |\n| 진화론 | 우리는 어디에서 왔는가? |\n| 상대성이론 | 우리가 경험하는 세계는 절대적인가? |\n| 양자역학 | 자연은 우리가 생각하는 방식으로 존재하는가? |\n| 정보이론 | 세계를 정보로 이해할 수 있는가? |\n| 인공지능 | 인간을 인간답게 만드는 것은 무엇인가? |\n\n과학의 발전은 인간에게 많은 답을 주었지만, 동시에 더 근본적인 질문을 만들어 왔다.\n\n인공지능 역시 하나의 답이 아니라 인간에 대한 새로운 질문일 수 있다.\n\n### 마지막으로 청중에게 던질 질문\n\n**인공지능이 모든 질문에 답할 수 있는 시대가 온다면, 인간에게 가장 중요한 능력은 무엇일까요?**\n\n이 질문은 발표자가 먼저 답을 제시하지 않고 청중 각자의 생각을 들어보는 것으로 마무리하면 좋겠습니다.\n\n---\n\n# 발표 마무리 원고\n\n<WritingBlock id=\"83152\" variant=\"standard\">인류는 오랜 시간 세상을 이해하기 위해 질문해 왔습니다.\n\n하늘을 바라보며 우주를 생각했고, 자연을 관찰하며 법칙을 발견했으며, 생명을 연구하며 우리 자신의 기원을 이해하고자 했습니다.\n\n그리고 이제 우리는 인공지능을 통해 지능 자체를 이해하려 하고 있습니다.\n\n과학은 우리에게 수많은 답을 주었습니다.\n\n그러나 그 위대한 발견의 시작에는 언제나 하나의 질문이 있었습니다.\n\n어쩌면 인간의 가장 위대한 능력은 답을 알고 있다는 것이 아니라, 아직 알지 못하는 것에 대해 질문할 수 있다는 것인지도 모릅니다.\n\n인공지능이 답을 만들어 내는 시대에 우리는 더욱 좋은 질문을 하는 사람이 되어야 하지 않을까요?\n\n그리고 그 질문은 세상을 향한 것일 수도 있지만, 우리 자신을 향한 것이어야 할지도 모릅니다.</WritingBlock>\n\n---\n\n# 세미나 전체 구성\n\n기술적인 지식을 전달하는 것보다 청중과 생각을 공유하는 시간을 충분히 확보하기 위해 90분 정도의 세미나를 권장합니다.\n\n<card gap={3}>\n  <grid columns={3}>\n    <grid-item>\n      <caption>세미나 시간</caption>\n      <title size=\"2xl\">90분</title>\n    </grid-item>\n    <grid-item>\n      <caption>핵심 질문</caption>\n      <title size=\"2xl\">15개</title>\n    </grid-item>\n    <grid-item>\n      <caption>발표 슬라이드</caption>\n      <title size=\"2xl\">30~35장</title>\n    </grid-item>\n  </grid>\n  <box direction=\"row\" height={14} radius=\"sm\" clip gap={1}>\n    {#each [{n:5,c:\"#94a3b8\"},{n:10,c:\"#7890a4\"},{n:15,c:\"#528f91\"},{n:10,c:\"#849575\"},{n:20,c:\"#777eae\"},{n:20,c:\"#ae9676\"},{n:10,c:\"#9c847f\"}] as item}\n      <box flex={item.n} background={item.c}/>\n    {/each}\n  </box>\n  {#each [{t:\"Prologue. 우리가 알고 있는 세상\",n:5,c:\"#94a3b8\"},{t:\"Part 1. 상식을 의심하는 인간\",n:10,c:\"#7890a4\"},{t:\"Part 2. 보이지 않는 세계를 상상하다\",n:15,c:\"#528f91\"},{t:\"Part 3. 인간은 어떤 존재인가?\",n:10,c:\"#849575\"},{t:\"Part 4. 정보에서 지능으로\",n:20,c:\"#777eae\"},{t:\"Part 5. 인공지능 시대에 살아간다는 것\",n:20,c:\"#ae9676\"},{t:\"Epilogue. 마지막 질문과 토론\",n:10,c:\"#9c847f\"}] as item}\n    <row align=\"center\">\n      <box size=\"10px\" radius=\"sm\" background={item.c}/>\n      <box flex={1}><text size=\"sm\">{item.t}</text></box>\n      <text color=\"secondary\">{item.n}분</text>\n    </row>\n  {/each}\n</card>\n\n## Appendix. 과학적·수학적 배경\n\n앞서 정리했던 기술적 내용은 본 발표 뒤에 다음과 같이 배치합니다.\n\n| Appendix | 주제 |\n|---|---|\n| A | 세상을 바꾼 15가지 과학이론 |\n| B | 오일러 공식과 복소평면 |\n| C | 푸리에 변환과 음성 신호 |\n| D | 유전자와 복소수의 관계 |\n| E | 섀넌의 정보이론 |\n| F | 인공지능의 수학적 발전 과정 |\n| G | Transformer와 Attention |\n| H | 오일러 공식과 RoPE |\n| I | Post-Transformer와 State Space Model |\n| J | 음성합성의 수학과 Chimera Vocal Synth |\n| K | 감정의 잠재 공간 표현 |\n| L | Speech-to-Speech와 Full-Duplex AI |\n| M | 미래 인공지능의 연구 방향 |\n| N | 참고문헌 |\n\nAppendix는 본 발표에서 반드시 설명해야 하는 내용이 아니라, 청중의 질문에 따라 선택적으로 보여 주는 자료로 활용합니다.\n\nChimera Vocal Synth의 구체적인 구현 원리 등 아직 검증되지 않은 기술적 내용은 최종 발표 자료를 만들 때 확인해야 합니다. 또한 세미나 시간과 슬라이드 수는 별도의 지침이 없었으므로 토론 중심의 90분 세미나를 가정하였습니다.\n\n---\n\n# 세미나 제목 제안\n\n| 제목 | 접근 방향 |\n|---|---|\n| 세상을 바꾼 과학이론 | 과학사 |\n| 세상을 바꾼 질문들 | 인문학적 탐구 |\n| 인간은 어떻게 세상을 이해하는가 | 인식과 철학 |\n| 상상에서 지능으로 | 인간의 상상력 |\n| 오일러에서 인공지능까지 | 수학과 과학 |\n| 인공지능 시대, 다시 인간을 묻다 | 인간의 존재와 가치 |\n| 답을 넘어 질문으로 | 미래의 인간상 |\n\n이번 세미나의 취지를 고려하면 다음 제목을 추천합니다.\n\n<box border radius=\"lg\" padding={5} gap={3}>\n  <AsyncImage query=\"minimalist fine art photography vast quiet sea horizon fog subtle light philosophical contemplation\" aspectRatio=\"16:9\"/>\n  <title size=\"2xl\" textAlign=\"center\">세상을 바꾼 질문들</title>\n  <title size=\"lg\" textAlign=\"center\">Questions That Changed the World</title>\n  <text textAlign=\"center\">과학의 발견에서 인공지능까지, 다시 인간을 생각하다</text>\n  <caption textAlign=\"center\">From Scientific Discovery to Artificial Intelligence: Rethinking What It Means to Be Human</caption>\n</box>\n\n이 세미나를 관통하는 주제는 과학이론 자체보다는 **질문하는 인간**입니다.\n\n과학의 위대한 발견들이 어떤 질문에서 시작되었는지를 살펴보고, 인공지능 시대를 살아가는 우리가 이제 어떤 질문을 해야 하는지 함께 생각하는 자리로 만들면 좋겠습니다.",
+   "images": {
+    "476": [
+     {
+      "source": "https://www.dailyartmagazine.com/wanderer-above-the-sea-of-fog-by-caspar-david-friedrich/",
+      "src": "img/9c94a3eb67b96f61.jpg"
+     },
+     {
+      "source": "https://www.space.com/astronomy/james-webb-space-telescope/james-webb-space-telescope-captures-thousands-of-galaxies-in-a-cosmic-feast-image",
+      "src": "img/db4deb2492bf7a27.jpg"
+     },
+     {
+      "source": "https://www.nikonsmallworld.com/galleries/2017-photomicrography-competition/immortalized-human-skin-cells-expressing-fluorescently-tagged-keratin",
+      "src": "img/86866d4532327677.jpg"
+     },
+     {
+      "source": "https://www.livescience.com/37287-images-microscopic-wonders.html",
+      "src": "img/2a596cabfdb25ec2.jpg"
+     },
+     {
+      "source": "https://media.gettyimages.com/id/1328660998/photo/water-algae-cells-microscope-magnification.jpg?b=1&c=xF9iUTxQf2gr0pyhAChqUz1pl3hEC6iOoHizLKQjNco%3D&k=20&s=612x612&w=0",
+      "src": "img/064a4af318d8242b.jpg"
+     },
+     {
+      "source": "https://igc.psu.edu/topics/astroinformatics/",
+      "src": "img/f71b09bda1f787bd.jpg"
+     }
+    ],
+    "1253": [
+     {
+      "source": "https://www.pictorem.com/2568802/ptolemaic-universe-c-1660-celestial-chart-depicting-ptolemys-geocentric-model-with-intricate-planetary-orbits/",
+      "src": "img/47f4cb0b8ce310f0.jpg"
+     }
+    ],
+    "1447": [
+     {
+      "source": "https://commons.wikimedia.org/wiki/File%3ACopernican_heliocentrism_theory_diagram.svg",
+      "src": "img/642b585dfd185790.jpg"
+     }
+    ],
+    "2217": [
+     {
+      "source": "https://www.ardeaprints.com/dec2014/7/picture-no-10946968-10474572.html?srsltid=AfmBOoo7pjbPYQInZ2uY8r_atSSH4UhDejhODJluN65GnnJY62qz-5MT",
+      "src": "img/de593859dedb2530.jpg"
+     },
+     {
+      "source": "https://seolgoons.tistory.com/44",
+      "src": "img/da58bed87b5c24a5.jpg"
+     },
+     {
+      "source": "https://www.vaia.com/en-us/explanations/physics/physics-of-motion/forces-of-nature-physics/",
+      "src": "img/02768b6778e46e0c.jpg"
+     },
+     {
+      "source": "https://www.science20.com/hammock_physicist/big_bang_big_bewilderment",
+      "src": "img/cf53a6cd6912ab34.jpg"
+     },
+     {
+      "source": "https://www.kartable.fr/ressources/physique-chimie/probleme/mouvement-de-la-lune/50100/138532",
+      "src": "img/7fc23cf60d6ba52c.jpg"
+     },
+     {
+      "source": "https://note.com/tendo1025/n/nbf0acecd29ba",
+      "src": "img/7dcacce0a7eb5909.jpg"
+     }
+    ],
+    "2942": [
+     {
+      "source": "https://sciencephotogallery.com/featured/2-magnetic-field-science-photo-library.html",
+      "src": "img/c22b88661a233b54.jpg"
+     },
+     {
+      "source": "https://chem.libretexts.org/Courses/University_of_Arkansas_Little_Rock/Chem_1300%3A_Preparatory_Chemistry/Learning_Modules/03%3A_Atoms_and_Elements/3.01%3A_The_Nuclear_Atom",
+      "src": "img/d851a4170d6ee6b4.jpg"
+     },
+     {
+      "source": "https://www.skyatnightmagazine.com/news/star-15000-light-years-sending-mysterious-signals",
+      "src": "img/5d1a2a068e0ab7eb.jpg"
+     },
+     {
+      "source": "https://habr.com/ru/articles/374037/",
+      "src": "img/e6ee60a6e427b427.jpg"
+     },
+     {
+      "source": "https://www.namokimods.com/blogs/namokitimes/magnetized-watches-symptoms-and-how-to-fix-it",
+      "src": "img/c26bbfed09558ccd.jpg"
+     },
+     {
+      "source": "https://slidetodoc.com/the-quantum-mechanical-model-of-the-atom-electron/",
+      "src": "img/408ba2434236682e.jpg"
+     }
+    ],
+    "5223": [
+     {
+      "source": "https://commons.wikimedia.org/wiki/File%3A%E3%80%8C%E5%AF%8C%E5%B6%BD%E4%B8%89%E5%8D%81%E5%85%AD%E6%99%AF_%E7%A5%9E%E5%A5%88%E5%B7%9D%E6%B2%96%E6%B5%AA%E8%A3%8F%E3%80%8D-Under_the_Wave_off_Kanagawa_%28Kanagawa_oki_nami_ura%29%2C_or_The_Great_Wave%2C_from_the_series_Thirty-six_Views_of_Mount_Fuji_%28Fugaku_sanj%C5%ABrokkei%29_MET_DP141042.jpg",
+      "src": "img/787e5a781ee85902.jpg"
+     },
+     {
+      "source": "https://media.gettyimages.com/id/157437467/photo/ripples-on-a-still-water-surface.jpg?b=1&c=g5N82QqNvTOicNpFyFh-Juc_lqOoMpEk59sW-2P8zTM%3D&k=20&s=612x612&w=0",
+      "src": "img/429a25194e65cbb5.jpg"
+     },
+     {
+      "source": "https://medium.com/effortless-programming/the-missing-introduction-to-calculus-for-ai-3d5e8df6efa3",
+      "src": "img/4bcc699f35fe520f.jpg"
+     },
+     {
+      "source": "https://seong6496.tistory.com/769",
+      "src": "img/3e50805957d958b2.jpg"
+     },
+     {
+      "source": "https://terpconnect.umd.edu/~toh/spectrum/HarmonicAnalysis.html",
+      "src": "img/06b276cb9eaf296c.jpg"
+     },
+     {
+      "source": "https://www.rdphysio.com/traumatherapy",
+      "src": "img/94d1f3330fdd3fb6.jpg"
+     }
+    ],
+    "7201": [
+     {
+      "source": "https://unicamp.br/unicamp/ju/noticias/2017/03/17/darwin-um-geografo-antes-da-geografia/",
+      "src": "img/a5c0a4cd5b3a30c6.jpg"
+     },
+     {
+      "source": "https://www.shapeoflife.org/blog/making-new-tree-life-shape-life-0",
+      "src": "img/2256b87d5540381f.jpg"
+     },
+     {
+      "source": "https://media.gettyimages.com/id/153185712/photo/digital-illustration-of-a-dna.jpg?b=1&c=6YMi1MSS6mFc-xAK0YL_QU9nx_gQe6vvQ9cnX4gLp8g%3D&k=20&s=612x612&w=0",
+      "src": "img/84d594ca3b3a396a.jpg"
+     },
+     {
+      "source": "https://medium.com/the-quantastic-journal/are-humans-still-evolving-8e64f51bb40a",
+      "src": "img/c51e00d8a8fe3f7b.jpg"
+     },
+     {
+      "source": "https://www.consultingroom.com/blog/polynucleotides-everything-you-need-to-know",
+      "src": "img/efb59808ab5ee9ca.jpg"
+     }
+    ],
+    "8408": [
+     {
+      "source": "https://gwpo.nao.ac.jp/gallery/000027.html",
+      "src": "img/e9e9585bee335c28.jpg"
+     },
+     {
+      "source": "https://www.carredartistes.com/de-de/blog/die-5-schonsten-gemalde-salvador-dalis",
+      "src": "img/c34bc3ad5e856072.jpg"
+     },
+     {
+      "source": "https://physics.stackexchange.com/questions/116608/how-exactly-does-gravity-work",
+      "src": "img/a517a5654fcbe7db.jpg"
+     },
+     {
+      "source": "https://www.thinkacademy.ca/blog/blog/2025/11/11/gravity-time-building-height-k12-guide/",
+      "src": "img/92c2ccd7fb76281b.jpg"
+     }
+    ],
+    "9145": [
+     {
+      "source": "https://media.gettyimages.com/id/489809807/photo/dna-background.jpg?b=1&c=r0-ynLEcwKvKBsoGat9lDBd5YtXJ7748EXXjwqZABfc%3D&k=20&s=612x612&w=0",
+      "src": "img/9a8b494cfe7d8562.jpg"
+     }
+    ],
+    "9323": [
+     {
+      "source": "https://www.daniellebeckman.com/confocal-microscopy",
+      "src": "img/bb2a59e1fccfe026.jpg"
+     }
+    ],
+    "9490": [
+     {
+      "source": "https://www.trikotech.co.in/courses",
+      "src": "img/45d77e51b3df325f.jpg"
+     }
+    ],
+    "10207": [
+     {
+      "source": "https://www.computerhistory.org/timeline/popular-culture/",
+      "src": "img/a39e1cbcbf0fbb30.jpg"
+     },
+     {
+      "source": "https://www.perecondom.com/2018/12/07/de-donde-viene-todo-lo-que-hacemos-en-el-mundo-de-las-startups/",
+      "src": "img/7e7a16a0fc99f169.jpg"
+     },
+     {
+      "source": "https://time.com/tag/person-of-the-year-2/",
+      "src": "img/fb6cf59fb590a97e.jpg"
+     },
+     {
+      "source": "https://www.ibm.com/history/punched-card-tabulator",
+      "src": "img/195658fe22d8d0b8.jpg"
+     },
+     {
+      "source": "https://theins.ru/news/287304",
+      "src": "img/7092fb04ccc5b9ca.jpg"
+     },
+     {
+      "source": "https://commons.wikimedia.org/wiki/File%3AAlan_Turing_at_age_16.jpg",
+      "src": "img/727f43e08e4c1d30.jpg"
+     }
+    ],
+    "11633": [
+     {
+      "source": "https://www.myartbroker.com/excuse-me/articles/top-ten-artworks-people-want-to-own-in-united-states",
+      "src": "img/37f893b7d020bb63.jpg"
+     },
+     {
+      "source": "https://gallery.bridgesmathart.org/exhibitions/2021-joint-mathematics-meetings/lkmitch",
+      "src": "img/d4ef09891f8919a1.jpg"
+     },
+     {
+      "source": "https://www.rohanreilly.com/water/una-preciosa",
+      "src": "img/de2f6ebd5c7c7211.jpg"
+     },
+     {
+      "source": "https://brooklynrail.org/2022/06/art/Herbert-Franke-with-Charlotte-Kent/",
+      "src": "img/6a8106ed984c64bf.jpg"
+     },
+     {
+      "source": "https://mathcentral.uregina.ca/RR/database/RR.09.14/yeganeh1.html",
+      "src": "img/34a10508bcb68835.jpg"
+     },
+     {
+      "source": "https://www.1stdibs.com/art/photography/color-photography/gerald-berghammer-lonely-tree-foggy-morning-monochrome-landscape-photograph-limited-edition/id-a_15268272/",
+      "src": "img/df149b9fe74ef81d.jpg"
+     }
+    ],
+    "12543": [
+     {
+      "source": "https://ahead-app.com/blog/confidence/voice-modulation-the-hidden-key-to-relationship-confidence",
+      "src": "img/c54c3b2421bc7923.jpg"
+     }
+    ],
+    "14606": [
+     {
+      "source": "https://www.railwaymuseum.org.uk/objects-and-stories/navvies-workers-who-built-railways",
+      "src": "img/f607496b8a16ba43.jpg"
+     },
+     {
+      "source": "https://www1.ru/en/news/2026/01/21/mobilnye-operatory-rossii-nacali-vvodit-platu-za-bezlimitnyi-internet-na-staryx-tarifax.html",
+      "src": "img/991287cd505e268b.jpg"
+     },
+     {
+      "source": "https://www.spill.hk/filmburns/the-garden-of-evening-mists-review/",
+      "src": "img/45be3864469a896f.jpg"
+     },
+     {
+      "source": "https://www.danicaholdaway.com/2014/03/13/industrial-revolution-probs/",
+      "src": "img/5e2a504434a31c13.jpg"
+     },
+     {
+      "source": "https://www.factualamerica.com/reel-change/eye-opening-documentaries-about-the-impact-of-social-media-on-society",
+      "src": "img/49e8d28204919199.jpg"
+     },
+     {
+      "source": "https://note.com/jugon_seniorlife/n/na3b19652fd72",
+      "src": "img/dc8f98c1fa204dc2.jpg"
+     }
+    ],
+    "15353": [
+     {
+      "source": "https://editionsremanence.com/blogs/blog-fr/15-chateaubriand-vs-lamartine",
+      "src": "img/78165c5d5f39ebd1.jpg"
+     }
+    ],
+    "18777": [
+     {
+      "source": "https://miminat.com/winter-show-2025",
+      "src": "img/0ac7f9b23ad90a9c.jpg"
+     }
+    ]
+   },
+   "time": 1795568251.674114
+  },
+  {
+   "role": "user",
+   "text": "발표 자료를 만들어 주세요.",
+   "images": {},
+   "time": 1795568380.577
+  },
+  {
+   "role": "assistant",
+   "text": "# 세상을 바꾼 질문들\n*Questions That Changed the World*\n\n**과학의 발견에서 인공지능까지, 다시 인간을 생각하다**\n\n앞서 정리한 내용을 바탕으로 인문학적 관점의 세미나용 PowerPoint 발표 자료를 제작하겠습니다.\n\n- **대상:** 과학과 인공지능에 대한 전문 지식이 없는 일반인\n- **진행 방식:** 질문, 과학적 발견, 인문학적 해석, 청중과의 토론\n- **디자인:** 차분하고 절제된 인문학 강연 스타일\n- **발표 시간:** 청중과의 대화를 포함하여 약 90분\n- **Appendix:** 수학 공식, 과학이론, Transformer, 음성 인공지능 등 전문적인 내용\n\n본문에서는 어려운 수학 공식을 최소화하고, 청중이 스스로 생각할 수 있도록 핵심 질문을 독립적인 슬라이드로 구성하겠습니다.\n\n<card gap={3}>\n  <box background=\"#202e30\" radius=\"md\" padding={5} theme=\"dark\" gap={4}>\n    <caption color=\"#d5a77d\">HUMANITIES × SCIENCE × AI</caption>\n    <box height=\"20px\"/>\n    <title size=\"2xl\" color=\"#f4f1e9\">세상을 바꾼 질문들</title>\n    <text color=\"#f4f1e9\">과학의 발견에서 인공지능까지, 다시 인간을 생각하다</text>\n    <caption color=\"#d5a77d\">Questions That Changed the World</caption>\n    <box height=\"20px\"/>\n  </box>\n</card>\n\n## 발표 자료 구성\n\n| 구분 | 주요 내용 |\n|---|---|\n| Prologue | 우리가 알고 있는 세상 |\n| Part 1 | 상식을 의심하는 인간 |\n| Part 2 | 보이지 않는 세계를 상상하다 |\n| Part 3 | 인간은 어떤 존재인가? |\n| Part 4 | 정보에서 지능으로 |\n| Part 5 | 인공지능 시대에 살아간다는 것 |\n| Epilogue | 다음 세상을 바꿀 질문 |\n| Appendix | 과학적·수학적 이론과 참고문헌 |\n\n## 발표 자료의 특징\n\n- **15개의 인문학적 질문:** 청중에게 질문을 먼저 보여 준 후 관련 과학이론을 설명합니다.\n- **발표자 노트:** 슬라이드별 설명 방향과 토론 진행 방법을 추가했습니다.\n- **청중 참여 실험:** 인간과 AI의 문학적 표현 구분하기, 목소리와 감정의 관계 생각하기 등을 포함했습니다.\n- **Appendix 분리:** 오일러 공식, 푸리에 변환, Transformer, SSM, 음성 AI 등의 전문적인 내용을 후반부에 배치했습니다.\n- **편집 가능:** 모든 텍스트를 PowerPoint에서 수정할 수 있습니다.\n\n이번 버전은 발표 내용과 이야기의 흐름을 우선한 텍스트 중심의 초안입니다. 사진과 과학적 삽화는 아직 삽입하지 않았으며, 실제 화면 렌더링 검수와 일부 기술적 참고문헌의 추가 검증이 필요합니다.\n\n",
+   "images": {},
+   "time": 1795568387.961142
+  },
+  {
+   "role": "user",
+   "text": "수식의 경우 latex로 만들어서 적어 주세요.",
+   "images": {},
+   "time": 1795569321.579
+  },
+  {
+   "role": "assistant",
+   "text": "기존 발표 자료의 수식을 **LaTeX로 렌더링하여 수정했습니다.** 기존의 디자인과 53장 슬라이드 구성은 유지했습니다.\n\n## 주요 수정 수식\n\n**1. 오일러 항등식**\n\n\\[\ne^{i\\pi}+1=0\n\\]\n\n**2. 오일러 공식**\n\n\\[\ne^{i\\theta}=\\cos\\theta+i\\sin\\theta\n\\]\n\n**3. 푸리에 변환**\n\n\\[\nX(f)=\\int_{-\\infty}^{\\infty}x(t)e^{-i2\\pi ft}\\,dt\n\\]\n\n**4. 섀넌의 정보 엔트로피**\n\n\\[\nH(X)=-\\sum_x p(x)\\log_2p(x)\n\\]\n\n**5. Transformer Attention**\n\n\\[\n\\mathrm{Attention}(Q,K,V)=\n\\mathrm{softmax}\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V\n\\]\n\n**6. Rotary Position Embedding (RoPE)**\n\n\\[\nz_m=(x_1+ix_2)e^{im\\theta}\n\\]\n\n**7. State Space Model (SSM)**\n\n\\[\n\\frac{dh}{dt}=Ah+Bx\n\\]\n\n\\[\ny=Ch+Dx\n\\]\n\n**8. 음성 생성 이론 (Source-Filter Theory)**\n\n\\[\ns(t)=e(t)*h(t)\n\\]\n\n**9. 감정의 잠재 공간 표현**\n\n\\[\nz'_s=z_s+\\alpha v_e\n\\]\n\n---\n\n## 적용 방식\n\n- LaTeX를 이용하여 수식 렌더링\n- 투명 배경의 고해상도 수식 이미지 삽입\n- 기존 발표 자료의 색상 및 디자인 유지\n- 발표자 노트에 LaTeX 원본 코드 추가\n\n수식은 운영체제나 설치된 글꼴에 따른 표시 오류를 최소화하기 위해 이미지 형태로 삽입했습니다. 따라서 PowerPoint에서 수식을 직접 편집할 수는 없지만, 발표자 노트의 LaTeX 원본 코드를 활용하여 수정할 수 있습니다.\n\n전체 슬라이드의 실제 발표 화면에 대한 렌더링 검수는 아직 수행하지 않았습니다.",
+   "images": {},
+   "time": 1795569353.780098
+  },
+  {
+   "role": "user",
+   "text": "과학적 수학적 배경 밑에 있는 문서를 Diagram 또는 illustration을 사용해서 이해하기 쉽게 표현해 주세요.",
+   "images": {},
+   "time": 1795569507.384
+  },
+  {
+   "role": "assistant",
+   "text": "Appendix의 **과학적·수학적 배경** 부분을 수식 중심에서 시각적 이해 중심으로 개선하겠습니다.\n\n기존 LaTeX 수식은 유지하면서, 각 이론의 핵심 원리를 직관적으로 이해할 수 있는 Diagram과 Illustration을 추가하겠습니다.\n\n| 주제 | 시각화 방식 |\n|---|---|\n| 과학이론의 역사 | 과학적 발견의 타임라인 |\n| 오일러 공식 | 복소평면과 벡터의 회전 |\n| 푸리에 변환 | 복합 파동의 분해와 주파수 스펙트럼 |\n| 유전자와 복소수 | DNA 염기서열의 복소평면 매핑 |\n| 정보이론 | 확률과 엔트로피의 관계 |\n| 인공지능의 발전 | AI 아키텍처의 발전 계보 |\n| Transformer | Self-Attention의 정보 연결 구조 |\n| RoPE | 위치에 따른 벡터의 회전 |\n| State Space Model | 시간에 따른 상태의 변화 |\n| 음성합성 | 음원과 성도의 Source-Filter 모델 |\n| 감정 표현 | 잠재 공간에서 감정 벡터의 이동 |\n| Speech-to-Speech | Cascade와 Full-Duplex 구조 비교 |\n\n단순한 장식용 이미지보다는 과학적 원리를 설명하는 도식에 집중하고, 본 발표의 인문학적 분위기와 색상은 유지하겠습니다.\n\n## 수정된 발표 자료\n\n### 주요 변경 사항\n\n- **본문(1~36장):** 기존 인문학적 질문과 이야기 구성 유지\n- **Appendix(38~51장):** 과학적·수학적 원리를 설명하는 다이어그램 추가\n- **LaTeX 수식:** 기존 수식 유지\n- **레이아웃:** 왼쪽에 이론과 수식, 오른쪽에 시각적 설명 배치\n- **편집 가능:** 다이어그램을 PowerPoint 도형으로 구성하여 직접 수정 가능\n\n이번에는 사실적인 삽화보다 원리를 직관적으로 전달하는 개념도를 중심으로 제작했습니다. 기존의 차분한 배경과 색상도 유지했습니다.\n\n다만 전체 슬라이드의 실제 화면 렌더링 검수는 아직 수행하지 않았으며, Chimera Vocal Synth의 구체적인 수학적 원리는 추가 검증이 필요합니다.",
+   "images": {},
+   "time": 1795569508.849254
+  },
+  {
+   "role": "user",
+   "text": "38, 39 페이지에서 오른쪽은 제거해 주세요. 그리고 image로 넣어서 diagram을 그려 주세요.",
+   "images": {},
+   "time": 1795569662.301
+  },
+  {
+   "role": "assistant",
+   "text": "38, 39페이지를 수정했습니다.\n\n- **38페이지 – 과학이론의 역사:** 기존 오른쪽 도형과 텍스트를 제거하고, 9가지 주요 과학이론을 하나의 이미지 다이어그램으로 구성했습니다.\n- **39페이지 – 현대 과학의 탄생:** 6가지 주요 과학이론의 발견 시기와 핵심 의미를 이미지 다이어그램으로 표현했습니다.\n- 중복되는 설명을 제거하고 슬라이드 전체 너비를 활용했습니다.\n- 나머지 슬라이드와 LaTeX 수식은 그대로 유지했습니다.\n\n다이어그램은 고해상도 PNG 이미지로 삽입했습니다. 기존 색상과 디자인은 유지했으며, 실제 발표 화면에서의 렌더링 검수는 아직 수행하지 않았습니다.\n\n",
+   "images": {},
+   "time": 1795569689.739728
+  },
+  {
+   "role": "user",
+   "text": "44 페이지는 illustration으로 표현해 주세요.",
+   "images": {},
+   "time": 1795569773.341
+  },
+  {
+   "role": "assistant",
+   "text": "44페이지 **‘인공지능의 수학적 계보’**를 일러스트레이션 중심으로 수정했습니다.\n\n기존 텍스트와 타임라인을 제거하고, 베이즈 확률이론부터 생성형 AI까지 9가지 주요 발전 단계를 각각의 수학적·기술적 특징을 나타내는 일러스트레이션으로 표현했습니다.\n\n### 수정된 발표 자료\n\n기존 색상과 디자인을 유지하고, 44페이지에만 고해상도 이미지(2400 × 920)를 삽입했습니다. 나머지 슬라이드는 변경하지 않았습니다.\n\n각 일러스트레이션은 비전문가의 이해를 돕기 위해 단순화한 개념도이며, PowerPoint 전체 화면에서의 렌더링 검수는 아직 수행하지 않았습니다.",
+   "images": {},
+   "time": 1795569804.978567
+  },
+  {
+   "role": "user",
+   "text": "diagram 형식이 아닌 역사적 흐름을 그림으로 볼 수 있는 illustration을 만들어 주세요.",
+   "images": {},
+   "time": 1795569868.312
+  },
+  {
+   "role": "generated",
+   "file": "file_00000000e3b881fa8a7011d8e57a1601",
+   "width": 1672,
+   "height": 941
+  },
+  {
+   "role": "user",
+   "text": "그림이 너무 AI가 만든 것 같습니다. 관련 이미지를 참고해서 현대적이고 깔끔하게 그려 주세요.",
+   "images": {},
+   "time": 1795569944.526
+  },
+  {
+   "role": "generated",
+   "file": "file_000000009b9081fa9d2eaba8bd59d301",
+   "width": 1774,
+   "height": 887
+  },
+  {
+   "role": "assistant",
+   "text": "이번에는 과장된 미래 도시, 로봇, 빛의 효과를 배제하고, 과학사 박물관이나 현대적인 과학 교양 잡지의 **에디토리얼 일러스트레이션** 스타일로 표현하겠습니다. 역사적 자료와 실제 연구 장비를 모티브로 삼고, 여백과 절제된 색상을 활용하겠습니다.\n\n",
+   "images": {},
+   "time": 1795569947.206426
+  },
+  {
+   "role": "user",
+   "text": "ppt를 수정해 주세요.",
+   "images": {},
+   "time": 1795570010.041
+  },
+  {
+   "role": "assistant",
+   "text": "44페이지 **‘인공지능의 수학적 계보’**를 새롭게 제작한 현대적인 일러스트레이션으로 교체했습니다.\n\n- 기존 이미지와 중복되는 제목 제거\n- 새로운 이미지를 슬라이드 중앙에 확대 배치\n- 이미지 원본 비율 유지\n- 나머지 52장과 LaTeX 수식은 그대로 유지\n\n파일 저장과 슬라이드 수는 확인했습니다. 다만 이미지 내부의 역사적 인물 초상과 세부 수식에 대한 정확성 검증 및 실제 발표 화면의 렌더링 검수는 아직 수행하지 않았습니다.",
+   "images": {},
+   "time": 1795570029.255893
+  },
+  {
+   "role": "user",
+   "text": "ppt 만들기 전에 위에 있는 이미지들이 좋습니다. ppt에 넣을 수 있는 부분에 넣으면 좋겠습니다.",
+   "images": {},
+   "time": 1795570105.281
+  },
+  {
+   "role": "assistant",
+   "text": "앞으로 PPT를 수정할 때는 먼저 주제별 이미지를 제작하고, 적절한 이미지를 선별하여 슬라이드에 삽입하는 방식으로 진행하면 좋겠습니다.\n\n특히 다음 페이지에 시각적 자료를 보강하는 것을 추천합니다.\n\n| 주제 | 이미지 표현 방향 |\n|---|---|\n| 과학이론의 역사 | 역사적 인물과 과학적 발견 |\n| 코페르니쿠스와 뉴턴 | 천체 관측과 자연의 법칙 |\n| 오일러 공식 | 복소평면과 기하학적 아름다움 |\n| 푸리에 변환 | 파동, 음악, 자연의 패턴 |\n| 다윈과 DNA | 생명의 진화와 유전 |\n| 상대성이론 | 시간과 공간의 변화 |\n| 정보이론 | 정보의 전달과 불확실성 |\n| 인공지능의 역사 | 수학에서 생성형 AI까지의 발전 |\n| 인공지능과 창조 | 인간의 예술과 AI의 창작 |\n| 인공지능과 감정 | 목소리와 감정의 관계 |\n| 인공지능과 인간의 미래 | 인간과 기술의 공존 |\n\n**전체 디자인 방향**\n- 현대적인 과학 교양 잡지의 에디토리얼 스타일\n- 역사적 사진, 실제 연구 장비, 과학적 삽화 활용\n- 과장된 AI 이미지와 불필요한 장식 배제\n- 충분한 여백과 절제된 색상\n- 한 슬라이드에 하나의 핵심 메시지\n- 기존 LaTeX 수식 유지\n\n본문은 인문학적인 이야기와 이미지 중심으로, Appendix는 과학적 원리와 수식 및 전문적인 일러스트레이션 중심으로 구성하는 것이 좋겠습니다.\n\n이번에는 전체 PPT를 바로 수정하지 않고, **이미지를 먼저 제작하고 확인한 후 발표 자료에 반영하는 방식**을 제안합니다.",
+   "images": {},
+   "time": 1795570106.782942
+  },
+  {
+   "role": "user",
+   "text": "위의 이지들을 ppt 내용과 비교해 ppt 자료에 넣어 주세요.",
+   "images": {},
+   "time": 1795570206.719
+  },
+  {
+   "role": "assistant",
+   "text": "기존 53장 슬라이드의 내용과 앞서 제작한 이미지를 비교하여, Appendix뿐만 아니라 본문의 관련 주제에도 이미지를 배치하겠습니다.\n\n청중에게 질문을 던지는 슬라이드는 기존의 간결한 구성을 유지하고, 과학적 발견과 인공지능을 설명하는 슬라이드에 시각 자료를 추가하는 방향으로 수정하겠습니다.\n\n## 수정된 발표 자료 — Visual v5\n\n앞서 제작한 현대적인 AI 역사 일러스트레이션에서 각 주제와 관련된 이미지 요소를 선별하여 삽입했습니다.\n\n| 페이지 | 주제 | 추가 이미지 |\n|---|---|---|\n| 15 | 푸리에 | 푸리에 인물 삽화 |\n| 21 | 정보이론 | 섀넌 인물 삽화 |\n| 23 | 튜링과 AI | 튜링 인물 삽화 |\n| 27 | 인공지능과 창조성 | 생성형 AI의 시각적 표현 |\n| 29 | 감정과 음성 | 음성 파형 이미지 |\n| 44 | 인공지능의 수학적 계보 | 기존 전체 역사 일러스트레이션 유지 |\n\n### 편집 방향\n\n- 본문은 이야기와 이미지가 조화를 이루도록 구성\n- 질문 슬라이드는 청중의 집중을 위해 기존 디자인 유지\n- 이미지가 추가된 페이지의 텍스트와 여백 조정\n- 기존 LaTeX 수식과 발표자 노트 유지\n- 전체 53장 구성 유지\n\n이번에는 기존 이미지에서 관련 요소를 추출하여 활용했으며, 새로운 이미지를 생성하지는 않았습니다. 인물 삽화는 실제 역사 사진이 아닌 생성 이미지입니다. 파일 저장과 슬라이드 수는 확인했으나 전체 화면 렌더링 검수는 아직 수행하지 않았습니다.",
+   "images": {},
+   "time": 1795570222.719415
+  },
+  {
+   "role": "user",
+   "text": "38 페이지 이후의 그림도 illustration으로 그려 주세요.",
+   "images": {},
+   "time": 1795570332.482
+  },
+  {
+   "role": "generated",
+   "file": "file_0000000054c881fa957025c90c6d86dc",
+   "width": 1672,
+   "height": 941
+  },
+  {
+   "role": "assistant",
+   "text": "38페이지 이후의 Appendix도 44페이지와 동일한 현대적이고 깔끔한 과학 교양 일러스트레이션 스타일로 통일하겠습니다.\n\n기존의 단순 도형 중심 다이어그램을 개선하되, LaTeX 수식과 과학적 설명은 유지하는 방향입니다. 특히 복소평면, 푸리에 변환, DNA, 정보이론, Transformer, 음성합성 등의 원리가 그림만으로도 직관적으로 전달되도록 구성하겠습니다.\n\n",
+   "images": {},
+   "time": 1795570334.044381
+  },
+  {
+   "role": "user",
+   "text": "아 그게 아니라 페이지마자 그려 줄 수 없을까요?",
+   "images": {},
+   "time": 1795570439.461
+  },
+  {
+   "role": "generated",
+   "file": "file_00000000f5d081fa857c724b2604e68c",
+   "width": 1672,
+   "height": 941
+  },
+  {
+   "role": "generated",
+   "file": "file_0000000086bc81fa9852dd5c297383df",
+   "width": 1672,
+   "height": 941
+  },
+  {
+   "role": "generated",
+   "file": "file_0000000002cc81faa5389f154db660ce",
+   "width": 1774,
+   "height": 887
+  },
+  {
+   "role": "generated",
+   "file": "file_000000009e2081fa9bdbde0d9817580c",
+   "width": 1672,
+   "height": 941
+  },
+  {
+   "role": "generated",
+   "file": "file_00000000d7f881fa8bb7e7220c3dd861",
+   "width": 1672,
+   "height": 941
+  },
+  {
+   "role": "generated",
+   "file": "file_000000007ce481fa93538d8f6b646281",
+   "width": 1672,
+   "height": 941
+  },
+  {
+   "role": "assistant",
+   "text": "네. 여러 페이지를 한 이미지에 모으는 것이 아니라, **38~51페이지에 사용할 일러스트레이션을 각각 독립된 이미지로** 제작하겠습니다. 이미 완성된 44페이지는 유지하겠습니다.\n\nPPT에 삽입하기 쉽도록 가로형 이미지로 제작하고, 제목과 LaTeX 수식은 기존 PPT에서 관리할 수 있도록 그림 자체에 들어가는 글자는 최소화하겠습니다.\n\n",
+   "images": {},
+   "time": 1795570441.095037
+  },
+  {
+   "role": "user",
+   "text": "ppt에 반영해 주세요.",
+   "images": {},
+   "time": 1795570759.79
+  },
+  {
+   "role": "assistant",
+   "text": "기존 PPT에 새로 제작한 일러스트레이션을 반영했습니다.\n\n### 수정된 페이지\n\n| 페이지 | 주제 | 적용 이미지 |\n|---|---|---|\n| 40 | 오일러 공식 | 복소평면과 벡터의 회전 |\n| 41 | 푸리에 변환 | 복합 파동의 분해와 주파수 스펙트럼 |\n| 42 | 유전자와 복소수 | DNA 이중나선과 복소평면 |\n| 43 | 정보이론 | 섀넌과 정보 전달 과정 |\n| 48 | 음성합성 | 발성기관과 음성 생성 과정 |\n| 49 | 감정의 수학적 표현 | 잠재 공간과 감정 벡터 |\n\n### 적용 사항\n\n- 기존 도형 중심의 다이어그램을 일러스트레이션으로 교체\n- 기존 LaTeX 수식과 설명 유지\n- 이미지 내부의 중복 제목과 불필요한 설명 제거\n- 발표자 노트 및 전체 53장 구성 유지\n\n45페이지 Transformer 이미지는 동일한 파일명으로 저장되는 과정에서 다른 이미지로 덮어쓰여 이번 수정에 반영하지 못했습니다. 나머지 페이지는 기존 구성을 유지했습니다.\n\n파일 저장과 슬라이드 수는 확인했으며, 전체 화면 렌더링 검수는 아직 수행하지 않았습니다.",
+   "images": {},
+   "time": 1795570796.480239
+  },
+  {
+   "role": "user",
+   "text": "옆에 문서는 수정을 못 하나요?",
+   "images": {},
+   "time": 1795571002.022
+  },
+  {
+   "role": "assistant",
+   "text": "옆에 열려 있는 PPT 문서를 말씀하시는 것이죠?\n\n현재 저는 PPT 파일의 내용을 수정할 수 있지만, 오른쪽에 표시된 문서 미리보기 화면을 직접 조작하거나 실시간으로 갱신할 수는 없습니다. 지금까지는 기존 PPT를 수정한 후 새로운 버전의 파일로 제공해 드렸습니다.\n\n**앞으로는 별도의 버전(v7, v8 등)을 계속 만들기보다는 하나의 PPT 파일을 기준으로 수정 작업을 이어갈 수 있습니다.** 다만 오른쪽 미리보기에는 수정된 파일을 다시 열어야 변경 사항이 반영될 수 있습니다.\n\nChatGPT Work의 편집 가능한 작업 공간을 이용하면 문서 수정과 검토를 좀 더 연속적으로 진행할 수 있습니다.",
+   "images": {},
+   "time": 1795571003.884036
+  },
+  {
+   "role": "user",
+   "text": "감정이 있는 음성 주파수를 그려 주세요.",
+   "images": {},
+   "time": 1795573559.464
+  },
+  {
+   "role": "generated",
+   "file": "file_000000008b3c81faa6dbdc9ce49c0420",
+   "width": 1774,
+   "height": 887
+  },
+  {
+   "role": "user",
+   "text": "로그, 자연대수, 파이 등 인류가 발견한 수에 대해 설명할 수 있는 자료를 만들어 주세요.",
+   "images": {},
+   "time": 1795573830.136
+  },
+  {
+   "role": "assistant",
+   "text": "# 인류가 발견한 수, 세상을 이해하는 언어\n*Numbers That Changed the World*\n\n기존 세미나인 「세상을 바꾼 질문들」에 연결하여, 수학적 지식이 많지 않은 청중도 이해할 수 있도록 수의 발견 과정과 역사적 의미, 자연과 인공지능에서의 활용을 중심으로 구성해 보겠습니다.\n\n세미나의 시작은 다음 질문으로 열면 좋겠습니다.\n\n> 수는 인간이 발명한 것일까요, 아니면 자연에 이미 존재하던 것을 발견한 것일까요?\n\n## 1. 세상을 바꾼 수와 수학적 개념\n\n<box gap={3}>\n  {#each [{s:\"0\",n:\"영 (Zero)\",d:\"아무것도 없다는 것을 표현하다.\"},{s:\"π\",n:\"원주율 (Pi)\",d:\"모든 원에 숨어 있는 공통의 비율.\"},{s:\"√2\",n:\"무리수 (Irrational number)\",d:\"정수의 비율로 표현할 수 없는 세계.\"},{s:\"e\",n:\"자연상수 (Euler's number)\",d:\"성장과 감소의 법칙을 표현하다.\"},{s:\"log\",n:\"로그 (Logarithm)\",d:\"거대한 수와 복잡한 계산을 다루다.\"},{s:\"i\",n:\"허수 단위 (Imaginary unit)\",d:\"실수의 세계를 넘어 새로운 차원을 열다.\"},{s:\"φ\",n:\"황금비 (Golden ratio)\",d:\"기하학적 비례와 패턴을 이해하다.\"},{s:\"∞\",n:\"무한 (Infinity)\",d:\"끝이 없다는 개념을 수학적으로 탐구하다.\"}] as item}\n    <row align=\"center\" gap={4}>\n      <box background=\"#F0F3F2\" radius=\"md\" size=\"76px\" align=\"center\" justify=\"center\" theme=\"light\">\n        <title size=\"2xl\" color=\"#234C53\">{item.s}</title>\n      </box>\n      <box flex={1} gap={1}>\n        **{item.n}**\n        {item.d}\n      </box>\n    </row>\n    <divider color=\"subtle\"/>\n  {/each}\n</box>\n\n엄밀하게 말하면 로그는 함수이고, 무한은 일반적인 실수가 아닙니다. 여기서는 인류의 사고를 확장한 수와 수학적 개념을 함께 다룹니다.\n\n## 2. 영(0) — 존재하지 않는 것을 표현하다\n\n<row align=\"center\">\n  <AsyncImage query=\"ancient Indian Bakhshali manuscript zero mathematical dot historical manuscript\" aspectRatio=\"4:3\" maxWidth=\"44%\"/>\n  <box flex={1}>\n    **청중에게 던지는 질문**\n\n    아무것도 없다는 것을 하나의 수로 표현한 것은 왜 위대한 발견일까요?\n  </box>\n</row>\n\n고대 인도에서는 0을 독립적인 수로 발전시켰으며, 628년 브라마굽타는 0을 포함한 산술 규칙을 체계적으로 설명했습니다.\n\n0은 자릿값 표기법, 대수학, 컴퓨터의 이진법을 발전시키는 중요한 토대가 되었습니다.\n\n**인문학적 의미:** 인간은 존재하는 것뿐만 아니라 존재하지 않는 것에도 의미를 부여할 수 있습니다.\n\n---\n\n## 3. 원주율(π) — 자연에 숨겨진 질서\n\n<box>\n  <svg viewBox=\"0 0 340 205\" width=\"100%\">\n    <circle cx=\"170\" cy=\"91\" r=\"72\" fill=\"#739DAD\" fillOpacity=\".09\" stroke=\"#54899C\" strokeWidth=\"2.5\"/>\n    <path d=\"M98 91 H242\" stroke=\"#C27B48\" strokeWidth=\"2.5\"/>\n    <circle cx=\"170\" cy=\"91\" r=\"3\" fill=\"currentColor\"/>\n    <text x=\"170\" y=\"81\" fontSize=\"13\" textAnchor=\"middle\" fill=\"#C27B48\">Diameter (d)</text>\n    <path d=\"M98 91 A72 72 0 0 1 170 19\" fill=\"none\" stroke=\"#54899C\" strokeWidth=\"5\"/>\n    <text x=\"252\" y=\"39\" fontSize=\"12\" fill=\"currentColor\">Circumference</text>\n    <path d=\"M247 43 L222 48\" stroke=\"currentColor\" strokeWidth=\"1\"/>\n    <text x=\"170\" y=\"191\" textAnchor=\"middle\" fontSize=\"17\" fill=\"currentColor\">C = πd</text>\n  </svg>\n  <title size=\"xl\" textAlign=\"center\" color=\"default\">3.14159265358979…</title>\n</box>\n\n**청중에게 던지는 질문**\n\n지구에 있는 작은 동전과 우주의 거대한 원형 궤도에서 동일한 비율을 발견할 수 있는 이유는 무엇일까요?\n\n\\[\n\\pi=\\frac{\\text{Circumference}}{\\text{Diameter}}\n\\]\n\n고대 이집트와 바빌로니아에서도 원주율의 근삿값을 사용했습니다. 기원전 3세기 아르키메데스는 다각형을 이용하여 원주율의 범위를 체계적으로 계산했습니다.\n\n<grid columns={3} gap={2}>\n  <grid-item>\n    <AsyncImage query=\"concentric water ripples minimalist photography\" aspectRatio=\"4:3\"/>\n    <caption>물결과 파동</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"astronomical planetary orbital paths scientific illustration\" aspectRatio=\"4:3\"/>\n    <caption>천체의 운동</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"acoustic sound wave visualization scientific\" aspectRatio=\"4:3\"/>\n    <caption>음성과 주파수</caption>\n  </grid-item>\n</grid>\n\n**인문학적 의미:** 서로 다른 자연현상 속에서도 공통된 질서를 발견할 수 있습니다.\n\n---\n\n## 4. 무리수(√2) — 완벽하다고 믿었던 세계의 균열\n\n<box>\n  <svg viewBox=\"0 0 340 195\" width=\"100%\">\n    <rect x=\"102\" y=\"20\" width=\"140\" height=\"140\" fill=\"#7299A9\" fillOpacity=\".08\" stroke=\"#7299A9\" strokeWidth=\"2\"/>\n    <path d=\"M102 160 L242 20\" stroke=\"#C47B48\" strokeWidth=\"3\"/>\n    <path d=\"M102 146 H116 V160\" fill=\"none\" stroke=\"currentColor\" strokeWidth=\"1\"/>\n    <text x=\"85\" y=\"95\" fontSize=\"16\" fill=\"currentColor\">1</text>\n    <text x=\"172\" y=\"181\" fontSize=\"16\" textAnchor=\"middle\" fill=\"currentColor\">1</text>\n    <text x=\"159\" y=\"78\" fontSize=\"22\" fill=\"#C47B48\" transform=\"rotate(-45 159 78)\">√2</text>\n  </svg>\n  <title size=\"lg\" textAlign=\"center\">1.41421356237309…</title>\n</box>\n\n**청중에게 던지는 질문**\n\n가로와 세로가 모두 1인 정사각형에서 왜 정수의 비율로 표현할 수 없는 길이가 나타날까요?\n\n\\[\n\\sqrt{2}=\\sqrt{1^2+1^2}\n\\]\n\n고대 그리스의 피타고라스 학파는 수와 정수의 비율을 통해 세계를 이해하고자 했습니다. 그러나 무리수의 발견은 그러한 세계관의 한계를 드러냈습니다.\n\n**인문학적 의미:** 새로운 발견은 때로 우리가 완벽하다고 믿었던 세계를 무너뜨립니다.\n\n---\n\n## 5. 자연상수(e) — 성장과 변화의 언어\n\n<title size=\"2xl\" textAlign=\"center\">2.71828182845904…</title>\n\n**청중에게 던지는 질문**\n\n생명체의 성장, 돈의 증가, 방사성 물질의 감소를 하나의 수학적 원리로 설명할 수 있을까요?\n\n자연상수 \\(e\\)는 복리 계산과 연속적인 변화의 연구 과정에서 등장했습니다. 17세기 야코프 베르누이의 복리 연구를 거쳐 18세기 오일러가 그 성질을 체계화했습니다.\n\n\\[\ne=\\lim_{n\\to\\infty}\\left(1+\\frac{1}{n}\\right)^n\n\\]\n\n{@body const [n,setN]=DIL.useState(\"12\")}\n<card gap={3}>\n  **100만원을 연이율 100%로 1년간 복리 계산한다면?**\n  <caption>자연상수의 원리를 보여주기 위한 가상 실험</caption>\n  <radio-group direction=\"col\" value={n} onChange={setN}>\n    <radio value=\"1\">1년에 한 번</radio>\n    <radio value=\"2\">6개월마다</radio>\n    <radio value=\"12\">매월</radio>\n    <radio value=\"365\">매일</radio>\n    <radio value=\"inf\">연속적으로</radio>\n  </radio-group>\n  <divider/>\n  <caption>1년 후 금액</caption>\n  <title size=\"2xl\" color=\"default\" tabularNums={true}>{Math.round(1000000*(n===\"inf\"?Math.E:Math.pow(1+1/Number(n),Number(n)))).toLocaleString(\"ko-KR\")}원</title>\n  <box height=\"12px\" background=\"surface-tertiary\" radius=\"full\" clip={true}>\n    <box height=\"12px\" background=\"#54899C\" width={`${(n===\"inf\"?Math.E:Math.pow(1+1/Number(n),Number(n)))/3*100}%`} radius=\"full\"/>\n  </box>\n</card>\n\n<Chart content={{\"chartType\":\"line\",\"xKey\":\"x\",\"series\":[{\"dataKey\":\"growth\",\"label\":\"지수적 성장\"},{\"dataKey\":\"decay\",\"label\":\"지수적 감소\"}],\"data\":[{\"x\":0,\"growth\":1,\"decay\":1},{\"x\":0.5,\"growth\":1.649,\"decay\":0.607},{\"x\":1,\"growth\":2.718,\"decay\":0.368},{\"x\":1.5,\"growth\":4.482,\"decay\":0.223},{\"x\":2,\"growth\":7.389,\"decay\":0.135},{\"x\":2.5,\"growth\":12.182,\"decay\":0.082},{\"x\":3,\"growth\":20.086,\"decay\":0.05}]}}/>\n\n자연상수는 세균의 성장, 복리 이자, 방사성 붕괴, 신경망의 확률 계산 등에 사용됩니다.\n\n**인문학적 의미:** 세상은 고정된 사물들의 집합이 아니라 끊임없이 변화하는 과정이기도 합니다.\n\n---\n\n## 6. 로그(log) — 거대한 세계를 인간의 척도로 바꾸다\n\n<row align=\"center\">\n  <AsyncImage query=\"John Napier historical engraved portrait logarithm mathematician\" aspectRatio=\"3:4\" maxWidth=\"30%\"/>\n  <box flex={1}>\n    **존 네이피어 (1550~1617)**\n\n    1614년 로그에 관한 저서를 발표했습니다. 복잡한 곱셈을 덧셈으로 바꾸어 천문학과 항해술의 계산 부담을 크게 줄였습니다.\n  </box>\n</row>\n\n**청중에게 던지는 질문**\n\n인간은 어떻게 상상하기 어려울 정도로 크거나 작은 수를 다룰 수 있을까요?\n\n<LearningViz type_id=\"LOGARITHM_INVERSE_EXPONENTIAL\" initial_values={{\"base\":2,\"input\":1}}/>\n\n로그는 지수함수의 역함수입니다. 거대한 수를 상대적으로 작은 척도로 표현할 수 있습니다.\n\n| 원래 수 | 상용로그 |\n|---:|---:|\n| 1 | 0 |\n| 10 | 1 |\n| 100 | 2 |\n| 1,000 | 3 |\n| 1,000,000 | 6 |\n| 1,000,000,000 | 9 |\n\n### 자연로그(Natural logarithm)\n\n자연상수 \\(e\\)를 밑으로 하는 로그를 자연로그라고 합니다.\n\n\\[\n\\ln x=\\log_e x\n\\]\n\n\\[\n\\ln e=1\n\\]\n\n<grid columns={3} gap={2}>\n  <grid-item>\n    <AsyncImage query=\"earthquake seismograph recording scientific photograph\" aspectRatio=\"4:3\"/>\n    **지진 규모**\n    <caption>지진의 크기</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"professional audio mixing console decibel level meter\" aspectRatio=\"4:3\"/>\n    **데시벨(dB)**\n    <caption>소리의 크기</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"deep learning neural network training loss curve scientific visualization\" aspectRatio=\"4:3\"/>\n    **인공지능**\n    <caption>확률과 손실함수</caption>\n  </grid-item>\n</grid>\n\n**인문학적 의미:** 세계를 이해하기 위해서는 때로 세계 자체가 아니라 그것을 바라보는 척도를 바꾸어야 합니다.\n\n---\n\n## 7. 허수(i) — 상상이 현실을 설명하다\n\n**청중에게 던지는 질문**\n\n현실에 존재하지 않는다고 생각했던 수가 어떻게 현실의 물리적 현상을 설명할 수 있을까요?\n\n\\[\ni^2=-1\n\\]\n\n16세기 카르다노와 봄벨리 등의 연구를 통해 허수의 개념과 계산법이 발전하기 시작했습니다.\n\n<svg viewBox=\"0 0 340 230\" width=\"100%\">\n  <circle cx=\"170\" cy=\"110\" r=\"76\" stroke=\"#7799A7\" strokeWidth=\"1.5\" fill=\"#7799A7\" fillOpacity=\".06\"/>\n  <path d=\"M35 110 H310 M170 210 V8\" stroke=\"currentColor\" strokeWidth=\"1.3\"/>\n  <path d=\"M304 106 L310 110 L304 114 M166 14 L170 8 L174 14\" stroke=\"currentColor\" fill=\"none\"/>\n  <path d=\"M170 110 L246 110\" stroke=\"#54899C\" strokeWidth=\"3\"/>\n  <path d=\"M170 110 L170 34\" stroke=\"#C47B48\" strokeWidth=\"3\"/>\n  <path d=\"M220 110 A50 50 0 0 0 170 60\" stroke=\"#C47B48\" strokeWidth=\"2\" fill=\"none\"/>\n  <path d=\"M165 67 L170 60 L176 67\" fill=\"none\" stroke=\"#C47B48\" strokeWidth=\"2\"/>\n  {#each [[246,110,\"1\",254,128],[94,110,\"−1\",75,129],[170,34,\"i\",181,30],[170,186,\"−i\",181,200]] as p}\n    <circle cx={p[0]} cy={p[1]} r=\"4\" fill=\"#54899C\"/>\n    <text x={p[3]} y={p[4]} fill=\"currentColor\" fontSize=\"15\">{p[2]}</text>\n  {/each}\n  <text x=\"300\" y=\"99\" fontSize=\"12\" fill=\"currentColor\">Re</text>\n  <text x=\"182\" y=\"13\" fontSize=\"12\" fill=\"currentColor\">Im</text>\n  <text x=\"207\" y=\"65\" fontSize=\"13\" fill=\"#C47B48\">90°</text>\n</svg>\n\n복소평면에서 \\(i\\)를 곱한다는 것은 반시계 방향으로 90도 회전하는 것과 같습니다.\n\n오늘날 복소수는 전자공학, 양자역학, 음성신호 처리, 푸리에 변환 등에서 핵심적인 역할을 합니다.\n\n**인문학적 의미:** 인간의 상상력은 현실을 벗어나는 능력인 동시에 현실을 더욱 깊게 이해하는 능력입니다.\n\n---\n\n## 8. 황금비(φ) — 아름다움에도 수학이 있을까?\n\n<svg viewBox=\"0 0 340 220\" width=\"100%\">\n  <g transform=\"translate(24 20)\">\n    <rect width=\"288\" height=\"178\" fill=\"#D4B17B\" fillOpacity=\".08\" stroke=\"#A58B62\" strokeWidth=\"1.3\"/>\n    <path d=\"M178 0 V178 M178 110 H288 M220 110 V178 M178 136 H220 M204 110 V136\" fill=\"none\" stroke=\"#A58B62\" strokeWidth=\"1\"/>\n    <path d=\"M0 178 A178 178 0 0 1 178 0 A110 110 0 0 1 288 110 A68 68 0 0 1 220 178 A42 42 0 0 1 178 136 A26 26 0 0 1 204 110 A16 16 0 0 1 220 126\" stroke=\"#4E8391\" strokeWidth=\"2.5\" fill=\"none\"/>\n  </g>\n</svg>\n<title size=\"xl\" textAlign=\"center\">1.61803398874989…</title>\n\n\\[\n\\varphi=\\frac{1+\\sqrt5}{2}\n\\]\n\n**청중에게 던지는 질문**\n\n우리가 아름답다고 느끼는 것에는 공통적인 수학적 질서가 존재할까요?\n\n<grid columns={3} gap={2}>\n  <grid-item>\n    <AsyncImage query=\"sunflower seed fibonacci spiral macro photography\" aspectRatio=\"1:1\"/>\n    <caption>해바라기의 배열</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"pine cone spiral phyllotaxis macro natural photography\" aspectRatio=\"1:1\"/>\n    <caption>솔방울의 패턴</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"golden rectangle minimalist architectural composition photography\" aspectRatio=\"1:1\"/>\n    <caption>예술과 건축의 비례</caption>\n  </grid-item>\n</grid>\n\n황금비는 고대 그리스의 기하학에서 연구되었으며, 피보나치 수열과도 깊은 관련이 있습니다.\n\n다만 자연과 예술의 모든 아름다움이 황금비를 따른다는 주장은 과학적으로 입증되지 않았습니다.\n\n**인문학적 의미:** 아름다움은 객관적인 질서에서 비롯되는 것일까요, 인간의 주관적인 경험에서 비롯되는 것일까요?\n\n---\n\n## 9. 무한(∞) — 인간의 사고는 어디까지 확장될 수 있을까?\n\n<AsyncImage query=\"deep universe distant galaxies Hubble deep field astronomy\" aspectRatio=\"16:9\"/>\n\n**청중에게 던지는 질문**\n\n끝이 없는 것을 유한한 존재인 인간이 이해할 수 있을까요?\n\n\\[\n1,2,3,4,5,\\ldots\n\\]\n\n\\[\n\\lim_{n\\to\\infty}\\frac{1}{n}=0\n\\]\n\n19세기 게오르크 칸토어는 무한에도 서로 다른 크기가 존재한다는 것을 수학적으로 밝혔습니다.\n\n무한의 개념은 미적분학, 집합론, 현대 수학과 물리학의 중요한 기반입니다.\n\n**인문학적 의미:** 인간의 삶은 유한하지만 인간의 사고는 무한을 탐구할 수 있습니다.\n\n---\n\n## 10. 오일러 항등식 — 서로 다른 세계가 만나는 순간\n\n<box border radius=\"lg\" padding={5} gap={4}>\n  <math block={true} value=\"e^{i\\\\pi}+1=0\"/>\n  <divider/>\n  <grid columns={5} gap={1}>\n    {#each [{s:\"e\",d:\"변화\"},{s:\"i\",d:\"회전\"},{s:\"π\",d:\"원과 주기\"},{s:\"1\",d:\"단위\"},{s:\"0\",d:\"없음\"}] as item}\n      <grid-item>\n        <box align=\"center\" gap={2}>\n          <title size=\"2xl\" color=\"default\">{item.s}</title>\n          <caption>{item.d}</caption>\n        </box>\n      </grid-item>\n    {/each}\n  </grid>\n</box>\n\n서로 아무런 관련이 없어 보이는 다섯 가지 수학적 상수가 하나의 식에서 만납니다.\n\n- 자연상수 \\(e\\): 성장과 변화\n- 허수 단위 \\(i\\): 복소평면과 회전\n- 원주율 \\(\\pi\\): 원과 주기성\n- \\(1\\): 곱셈의 항등원\n- \\(0\\): 덧셈의 항등원\n\n**청중에게 던지는 질문**\n\n이처럼 서로 다른 개념들이 하나의 식으로 연결된다는 것은 자연의 본질에 대해 무엇을 말해 주는 것일까요?\n\n---\n\n## 11. 인류가 발견한 수와 인공지능\n\n이러한 수학적 발견은 과거의 유산에 머무르지 않고 현대 인공지능의 기반이 되었습니다.\n\n| 수학적 개념 | 인공지능에서의 활용 |\n|---|---|\n| 0과 1 | 디지털 컴퓨터와 이진 표현 |\n| π | 주기적 신호와 위치 표현 |\n| √ | 벡터의 거리와 정규화 |\n| e | Softmax, 확률분포, 활성화 함수 |\n| log, ln | 정보 엔트로피, Cross-Entropy |\n| i | 음성신호 처리, FFT, 복소수 기반 모델 |\n| ∞ | 극한, 수렴, 연속적 모델링 |\n\n특히 Transformer에서 사용하는 Softmax 함수에는 자연상수 \\(e\\)가 등장합니다.\n\n\\[\n\\mathrm{Softmax}(z_i)=\n\\frac{e^{z_i}}{\\sum_j e^{z_j}}\n\\]\n\n정보이론과 인공지능의 학습 과정에는 로그가 등장합니다.\n\n\\[\nH(X)=-\\sum_x p(x)\\log_2p(x)\n\\]\n\n그리고 음성 인공지능의 신호 처리에는 자연상수, 허수, 원주율이 함께 등장합니다.\n\n\\[\nX(f)=\\int_{-\\infty}^{\\infty}\nx(t)e^{-i2\\pi ft}\\,dt\n\\]\n\n수백 년 전의 순수수학적 발견들이 오늘날 인공지능의 기술적 토대가 된 것입니다.\n\n---\n\n## 세미나의 마지막 질문\n\n> 인류는 수를 발견함으로써 세상을 이해하게 된 것일까요?\n>\n> 아니면 수라는 새로운 언어를 발명함으로써 세상을 다르게 바라보게 된 것일까요?\n\n기존 발표 자료에는 이 내용을 **「보이지 않는 세계를 상상하다」와 「정보에서 지능으로」를 연결하는 별도의 섹션**으로 배치하면 좋겠습니다.\n\n약 12~15장의 슬라이드, 15~20분 분량으로 구성할 수 있습니다. 이번에는 일반 청중을 위한 설명과 시각적 자료를 먼저 구성했으며, 기존 PowerPoint 파일에는 아직 반영하지 않았습니다.",
+   "images": {
+    "1205": [
+     {
+      "source": "https://golos.ua/amp/news/obnaruzhen-istoricheskij-istochnik-tsifry-nol-foto",
+      "src": "img/03fecd4e2b048fe8.jpg"
+     }
+    ],
+    "2707": [
+     {
+      "source": "https://studioroom.ae/portfolio/water-droplet-ripple-photography/",
+      "src": "img/8e609c329acce956.jpg"
+     }
+    ],
+    "2858": [
+     {
+      "source": "https://www.trueplookpanya.com/learning/detail/34011",
+      "src": "img/87ae34d3b03bb63c.jpg"
+     }
+    ],
+    "3022": [
+     {
+      "source": "https://www.q-files.com/science/energy/sound/print",
+      "src": "img/022ec25650cb1663.jpg"
+     }
+    ],
+    "5853": [
+     {
+      "source": "https://vidaiconica.com/biografia/john-napier-10467/",
+      "src": "img/bb7ba328adc2d648.jpg"
+     }
+    ],
+    "6576": [
+     {
+      "source": "https://www.publinews.gt/noticias/2026/07/21/temblor-de-madrugada-sacude-parte-del-territorio-nacional/",
+      "src": "img/8554acafd10c5fbc.jpg"
+     }
+    ],
+    "6748": [
+     {
+      "source": "https://media.gettyimages.com/id/1304165930/photo/measuring-decibels.jpg?b=1&c=2kNzM3N3PP59BtibNx4i_j-6TUmYbWIxIbWjdgj5LMo%3D&k=20&s=612x612&w=0",
+      "src": "img/5a3a9a934771dddc.jpg"
+     }
+    ],
+    "6921": [
+     {
+      "source": "https://www.mdpi.com/1424-8220/25/5/1532",
+      "src": "img/903dcb5b17b2d397.jpg"
+     }
+    ],
+    "9333": [
+     {
+      "source": "https://www.piqsels.com/en/public-domain-photo-zbxia",
+      "src": "img/e94d0992430b59c3.jpg"
+     }
+    ],
+    "9488": [
+     {
+      "source": "https://www.pinterest.com/pin/fibonacci-growth-patterns--1106759677160102714/",
+      "src": "img/60650944c3b74d20.jpg"
+     }
+    ],
+    "9647": [
+     {
+      "source": "https://note.com/beilbeil/n/n88a77806feb2",
+      "src": "img/f8159c2f6920f354.jpg"
+     }
+    ],
+    "10025": [
+     {
+      "source": "https://science.nasa.gov/asset/hubble/hubble-ultra-deep-field-3/",
+      "src": "img/36c87cefa26492d6.jpg"
+     }
+    ]
+   },
+   "time": 1795573832.525252
+  },
+  {
+   "role": "user",
+   "text": "오일러 공식 자료도 만들어 주세요.",
+   "images": {},
+   "time": 1795574541.094
+  },
+  {
+   "role": "assistant",
+   "text": "# 오일러 공식 — 서로 다른 세계를 연결하는 수학\n*Euler's Formula: The Mathematics That Connects the World*\n\n오일러 공식은 자연상수, 허수, 삼각함수를 하나로 연결하는 공식입니다. 단순한 수학적 발견을 넘어 자연의 운동, 빛, 소리, 양자역학, 현대 인공지능을 이해하는 중요한 기반이 되었습니다.\n\n인문학적 세미나에서는 공식의 증명보다 **서로 관련이 없어 보이는 세계가 어떻게 하나로 연결되는가**에 초점을 맞추면 좋겠습니다.\n\n## 1. 수학에도 아름다움이 존재할까요?\n\n<row align=\"center\" gap={4}>\n  <AsyncImage query=\"Leonhard Euler portrait Jakob Emanuel Handmann 1753 painting\" aspectRatio=\"3:4\" maxWidth=\"34%\"/>\n  <box flex={1}>\n    **<Entity value=\"레온하르트 오일러\" category=\"people\" disambig=\"Leonhard Euler Swiss mathematician\"/> (Leonhard Euler)**\n\n    1707–1783\n\n    스위스 출신의 수학자이자 물리학자. 해석학, 정수론, 기하학, 역학 등 현대 수학의 수많은 분야에 기여했습니다.\n\n    1748년 출간한 《무한해석입문》에서 지수함수와 삼각함수의 관계를 체계적으로 다루었습니다.\n  </box>\n</row>\n\n**청중에게 던지는 질문**\n\n> 수학은 세상을 설명하기 위한 도구일까요? 아니면 세상 자체가 수학적 질서로 이루어져 있는 것일까요?\n\n## 2. 오일러 공식의 탄생\n\n<LearningViz type_id=\"EULER_FORMULA\">e^{i\\theta}=\\cos(\\theta)+i\\sin(\\theta)</LearningViz>\n\n이 공식에는 서로 다른 수학적 개념이 등장합니다.\n\n| 기호 | 의미 | 직관적 이해 |\n|---|---|---|\n| \\(e\\) | 자연상수 | 성장과 연속적인 변화 |\n| \\(i\\) | 허수 단위 | 복소평면에서의 회전 |\n| \\(\\theta\\) | 각도 | 회전한 정도 |\n| \\(\\cos\\theta\\) | 코사인 | 수평 방향의 좌표 |\n| \\(\\sin\\theta\\) | 사인 | 수직 방향의 좌표 |\n\n실수 지수함수가 성장과 감소를 표현한다면, 순허수 지수를 갖는 지수함수는 복소평면에서의 회전을 표현합니다.\n\n## 3. 직선의 세계에서 평면의 세계로\n\n우리가 일상적으로 사용하는 실수는 하나의 직선 위에 표현할 수 있습니다. 그러나 허수의 도입은 수의 세계를 2차원 평면으로 확장했습니다.\n\n<box gap={3}>\n  <svg viewBox=\"0 0 340 105\" width=\"100%\">\n    <text x=\"170\" y=\"17\" textAnchor=\"middle\" fontSize=\"13\" fill=\"currentColor\">실수의 세계 · 1차원</text>\n    <path d=\"M20 56 H320 L312 51 M320 56 L312 61\" stroke=\"currentColor\" strokeWidth=\"1.5\" fill=\"none\"/>\n    {#each [-3,-2,-1,0,1,2,3] as v}\n      <path d={`M${170+v*43} 50 v12`} stroke=\"currentColor\"/>\n      <text x={170+v*43} y=\"80\" textAnchor=\"middle\" fontSize=\"12\" fill=\"currentColor\">{v}</text>\n    {/each}\n  </svg>\n  <row justify=\"center\">\n    <icon name=\"arrow-down\" color=\"secondary\" size=\"xl\"/>\n    **허수의 도입**\n  </row>\n  <svg viewBox=\"0 0 340 245\" width=\"100%\">\n    <text x=\"170\" y=\"17\" textAnchor=\"middle\" fontSize=\"13\" fill=\"currentColor\">복소수의 세계 · 2차원</text>\n    {#each [-2,-1,0,1,2] as v}\n      <path d={`M${170+v*42} 35 V220 M65 ${128+v*42} H275`} stroke=\"currentColor\" opacity=\".1\"/>\n    {/each}\n    <path d=\"M40 128 H302 M170 225 V30\" stroke=\"currentColor\" strokeWidth=\"1.5\"/>\n    <text x=\"300\" y=\"118\" fontSize=\"12\" fill=\"currentColor\">Re</text>\n    <text x=\"180\" y=\"38\" fontSize=\"12\" fill=\"currentColor\">Im</text>\n    <path d=\"M170 128 L254 44\" stroke=\"#C47D50\" strokeWidth=\"3\"/>\n    <path d=\"M245 47 L254 44 L251 54\" fill=\"none\" stroke=\"#C47D50\" strokeWidth=\"2\"/>\n    <path d=\"M254 44 V128 M170 44 H254\" stroke=\"#789DAA\" strokeDasharray=\"4 4\" fill=\"none\"/>\n    <circle cx=\"254\" cy=\"44\" r=\"4\" fill=\"#C47D50\"/>\n    <text x=\"262\" y=\"45\" fontSize=\"15\" fill=\"#C47D50\">2+2i</text>\n    <text x=\"254\" y=\"145\" fontSize=\"12\" fill=\"currentColor\">2</text>\n    <text x=\"150\" y=\"49\" fontSize=\"12\" fill=\"currentColor\">2i</text>\n    <text x=\"155\" y=\"145\" fontSize=\"12\" fill=\"currentColor\">0</text>\n  </svg>\n</box>\n\n\\[\nz=a+bi\n\\]\n\n허수는 수학적 상상력을 통해 만들어진 개념이지만, 실제 자연현상을 설명하는 데 매우 유용합니다.\n\n**인문학적 의미:** 기존의 세계에서 해결할 수 없는 문제가 있다면, 세계를 바라보는 차원 자체를 확장할 수도 있습니다.\n\n## 4. 회전이 파동이 되는 순간\n\n{@body const [angle,setAngle]=DIL.useState(120)}\n{@body const rad=angle*Math.PI/180}\n<card gap={3}>\n  <svg viewBox=\"0 0 360 245\" width=\"100%\">\n    <circle cx=\"77\" cy=\"111\" r=\"54\" fill=\"#719EAE\" fillOpacity=\".06\" stroke=\"#719EAE\" strokeWidth=\"1.5\"/>\n    <path d=\"M12 111 H143 M77 45 V177\" stroke=\"currentColor\" opacity=\".5\"/>\n    <path d={`M77 111 L${77+54*Math.cos(rad)} ${111-54*Math.sin(rad)}`} stroke=\"#C47D50\" strokeWidth=\"2.5\"/>\n    <path d={`M${77+54*Math.cos(rad)} ${111-54*Math.sin(rad)} H${154+angle/360*188}`} stroke=\"#C47D50\" strokeDasharray=\"4 4\" fill=\"none\" opacity=\".7\"/>\n    <circle cx={77+54*Math.cos(rad)} cy={111-54*Math.sin(rad)} r=\"4\" fill=\"#C47D50\"/>\n    <path d=\"M150 111 H347 M154 47 V175\" stroke=\"currentColor\" opacity=\".4\"/>\n    <path d={Array.from({length:181},(_,i)=>`${i===0?\"M\":\"L\"}${154+i/180*188} ${111-54*Math.sin(i/180*2*Math.PI)}`).join(\" \")} stroke=\"#548FA4\" strokeWidth=\"2.5\" fill=\"none\"/>\n    <circle cx={154+angle/360*188} cy={111-54*Math.sin(rad)} r=\"4.5\" fill=\"#C47D50\"/>\n    {#each [0,90,180,270,360] as a}\n      <text x={154+a/360*188} y=\"188\" textAnchor=\"middle\" fontSize=\"9\" fill=\"currentColor\">{a}°</text>\n    {/each}\n    <text x=\"77\" y=\"209\" textAnchor=\"middle\" fontSize=\"12\" fill=\"currentColor\">원의 회전</text>\n    <text x=\"248\" y=\"209\" textAnchor=\"middle\" fontSize=\"12\" fill=\"currentColor\">사인파</text>\n  </svg>\n  <row align=\"center\">\n    <label>회전 각도</label>\n    <spacer/>\n    <title size=\"lg\" color=\"default\">{angle}°</title>\n  </row>\n  <slider min={0} max={360} step={1} value={angle} onChange={setAngle} marks={[{\"value\":0,\"label\":\"0°\"},{\"value\":180,\"label\":\"180°\"},{\"value\":360,\"label\":\"360°\"}]}/>\n  <grid columns={2}>\n    <grid-item>\n      <caption>실수 성분 · cos θ</caption>\n      <title color=\"default\" size=\"xl\">{Math.cos(rad).toFixed(3)}</title>\n    </grid-item>\n    <grid-item>\n      <caption>허수 성분 · sin θ</caption>\n      <title color=\"default\" size=\"xl\">{Math.sin(rad).toFixed(3)}</title>\n    </grid-item>\n  </grid>\n  <math block={true} value={`e^{i${angle}\\\\pi/180}=${Math.cos(rad).toFixed(3)}${Math.sin(rad)>=0?\"+\":\"-\"}${Math.abs(Math.sin(rad)).toFixed(3)}i`}/>\n</card>\n\n원의 회전을 시간의 흐름에 따라 기록하면 파동이 나타납니다. 일정한 각속도로 회전하는 점의 수평 좌표는 코사인파, 수직 좌표는 사인파가 됩니다.\n\n원과 파동은 서로 다른 현상처럼 보이지만, 수학적으로는 동일한 운동을 다른 관점에서 바라본 것입니다.\n\n---\n\n## 5. 세상에서 가장 아름다운 공식\n\n오일러 공식에서 회전 각도를 \\(\\pi\\), 즉 180도로 설정하면 오일러 항등식이 만들어집니다.\n\n<box border radius=\"lg\" padding={5} gap={4}>\n  <math block={true} value=\"e^{i\\\\pi}+1=0\"/>\n  <divider/>\n  <grid columns={5} gap={1}>\n    {#each [{s:\"e\",d:\"변화\"},{s:\"i\",d:\"회전\"},{s:\"π\",d:\"원\"},{s:\"1\",d:\"단위\"},{s:\"0\",d:\"없음\"}] as item}\n      <grid-item>\n        <box align=\"center\" gap={2}>\n          <title size=\"2xl\" color=\"default\">{item.s}</title>\n          <caption>{item.d}</caption>\n        </box>\n      </grid-item>\n    {/each}\n  </grid>\n</box>\n\n<svg viewBox=\"0 0 340 225\" width=\"100%\">\n  <circle cx=\"170\" cy=\"112\" r=\"79\" fill=\"#7299A9\" fillOpacity=\".06\" stroke=\"#7299A9\" strokeWidth=\"1.5\"/>\n  <path d=\"M35 112 H305 M170 15 V210\" stroke=\"currentColor\" strokeWidth=\"1.2\"/>\n  <path d=\"M249 112 A79 79 0 0 0 91 112\" fill=\"none\" stroke=\"#C47D50\" strokeWidth=\"3\"/>\n  <path d=\"M85 102 L91 112 L97 102\" fill=\"none\" stroke=\"#C47D50\" strokeWidth=\"2\"/>\n  <circle cx=\"249\" cy=\"112\" r=\"5\" fill=\"#548FA4\"/>\n  <circle cx=\"91\" cy=\"112\" r=\"5\" fill=\"#C47D50\"/>\n  <text x=\"249\" y=\"135\" textAnchor=\"middle\" fontSize=\"15\" fill=\"currentColor\">1</text>\n  <text x=\"91\" y=\"135\" textAnchor=\"middle\" fontSize=\"15\" fill=\"currentColor\">−1</text>\n  <text x=\"180\" y=\"29\" fontSize=\"13\" fill=\"currentColor\">i</text>\n  <text x=\"170\" y=\"93\" textAnchor=\"middle\" fontSize=\"15\" fill=\"#C47D50\">180° = π</text>\n  <text x=\"170\" y=\"221\" textAnchor=\"middle\" fontSize=\"14\" fill=\"currentColor\">eⁱᵖⁱ = −1</text>\n</svg>\n\n자연상수, 허수 단위, 원주율, 1과 0이라는 다섯 가지 중요한 수학적 상수가 단 하나의 식에서 만납니다.\n\n**청중에게 던지는 질문**\n\n> 인간이 서로 다른 시대에 연구해 온 수들이 하나의 공식으로 연결된다는 것은 우연일까요?\n\n## 6. 오일러 공식과 자연의 세계\n\n<row align=\"center\">\n  <AsyncImage query=\"concentric ripples on still water fine art photography minimalist\" aspectRatio=\"4:3\" maxWidth=\"36%\"/>\n  <box flex={1}>\n    **물결과 파동**\n\n    물결의 진동, 위상, 주기적인 운동을 복소지수함수로 표현할 수 있습니다.\n  </box>\n</row>\n<divider/>\n<row align=\"center\">\n  <AsyncImage query=\"scientific illustration electromagnetic wave electric magnetic fields perpendicular sinusoidal\" aspectRatio=\"4:3\" maxWidth=\"36%\"/>\n  <box flex={1}>\n    **빛과 전자기파**\n\n    전기장과 자기장의 진동을 분석하고 전자기파의 전파를 계산하는 데 활용됩니다.\n  </box>\n</row>\n<divider/>\n<row align=\"center\">\n  <AsyncImage query=\"quantum mechanics electron orbital probability density scientific visualization\" aspectRatio=\"4:3\" maxWidth=\"36%\"/>\n  <box flex={1}>\n    **양자역학**\n\n    복소수로 표현되는 파동함수는 양자 상태의 위상과 간섭 현상을 설명합니다.\n  </box>\n</row>\n<divider/>\n<row align=\"center\">\n  <AsyncImage query=\"violin strings vibration acoustic musical instrument artistic closeup photography\" aspectRatio=\"4:3\" maxWidth=\"36%\"/>\n  <box flex={1}>\n    **음악과 인간의 목소리**\n\n    복잡한 소리를 여러 주파수의 파동으로 분석할 수 있게 합니다.\n  </box>\n</row>\n\n## 7. 오일러 공식과 인간의 목소리\n\n인간의 목소리에는 기본주파수, 배음, 공명 등 다양한 주파수 성분이 포함되어 있습니다.\n\n오일러 공식은 이러한 복잡한 음성신호를 분석하는 푸리에 변환의 수학적 기반입니다.\n\n{@body const [h2,setH2]=DIL.useState(true)}\n{@body const [h3,setH3]=DIL.useState(true)}\n{@body const wave=(fn,y,amp)=>Array.from({length:301},(_,k)=>`${k===0?\"M\":\"L\"}${24+k} ${y-amp*fn(k/300*4*Math.PI)}`).join(\" \")}\n<card gap={3}>\n  <svg viewBox=\"0 0 350 310\" width=\"100%\">\n    {#each [{y:40,n:\"기본주파수 · f\",c:\"#548FA4\",f:1,a:1},{y:110,n:\"2차 배음 · 2f\",c:\"#C47D50\",f:2,a:h2?.5:0},{y:180,n:\"3차 배음 · 3f\",c:\"#759F83\",f:3,a:h3?.3:0}] as w}\n      <text x=\"24\" y={w.y-25} fontSize=\"11\" fill=\"currentColor\">{w.n}</text>\n      <path d={`M24 ${w.y} H324`} stroke=\"currentColor\" opacity=\".15\"/>\n      <path d={wave(t=>w.a*Math.sin(w.f*t),w.y,21)} fill=\"none\" stroke={w.c} strokeWidth=\"2\"/>\n    {/each}\n    <path d=\"M24 217 H324\" stroke=\"currentColor\" strokeDasharray=\"4 4\" opacity=\".25\"/>\n    <text x=\"24\" y=\"239\" fontSize=\"12\" fontWeight=\"bold\" fill=\"currentColor\">합성된 복합 파동</text>\n    <path d=\"M24 273 H324\" stroke=\"currentColor\" opacity=\".15\"/>\n    <path d={wave(t=>Math.sin(t)+(h2?.5*Math.sin(2*t):0)+(h3?.3*Math.sin(3*t):0),273,20)} fill=\"none\" stroke=\"#548FA4\" strokeWidth=\"2.5\"/>\n  </svg>\n  <checkbox checked={h2} onChange={setH2}>2차 배음 포함</checkbox>\n  <checkbox checked={h3} onChange={setH3}>3차 배음 포함</checkbox>\n  <caption>배음의 조합에 따라 파형이 달라지는 원리를 보여주는 단순화된 모형입니다.</caption>\n</card>\n\n푸리에 변환은 다음과 같이 표현됩니다.\n\n\\[\nX(f)=\\int_{-\\infty}^{\\infty}\nx(t)e^{-i2\\pi ft}\\,dt\n\\]\n\n이를 이용하면 음성신호의 주파수 성분을 분석할 수 있습니다.\n\n<AsyncImage query=\"human speech waveform and wideband spectrogram phonetics scientific visualization time frequency\" aspectRatio=\"16:9\"/>\n\n이러한 주파수 분석은 음성인식, 음성합성, 화자 인식, 감정 인식 등의 기반 기술로 활용됩니다.\n\n---\n\n## 8. 오일러 공식과 현대 인공지능\n\n### Transformer와 RoPE\n\n현대 언어모델에서 사용되는 Rotary Position Embedding(RoPE)은 벡터를 회전시켜 토큰의 위치 정보를 표현합니다.\n\n\\[\nz_m=(x_1+ix_2)e^{im\\theta}\n\\]\n\n<svg viewBox=\"0 0 360 160\" width=\"100%\">\n  {#each [0,1,2,3] as k}\n    <g transform={`translate(${48+k*88} 69)`}>\n      <circle r=\"31\" fill=\"#7299A9\" fillOpacity=\".05\" stroke=\"#7299A9\"/>\n      <path d=\"M-36 0 H36 M0 -36 V36\" stroke=\"currentColor\" opacity=\".25\"/>\n      <path d={`M0 0 L${29*Math.cos(k*Math.PI/4)} ${-29*Math.sin(k*Math.PI/4)}`} stroke=\"#C47D50\" strokeWidth=\"3\"/>\n      <circle cx={29*Math.cos(k*Math.PI/4)} cy={-29*Math.sin(k*Math.PI/4)} r=\"3\" fill=\"#C47D50\"/>\n      <text y=\"52\" textAnchor=\"middle\" fontSize=\"12\" fill=\"currentColor\">{[\"나는\",\"음악을\",\"좋아\",\"한다\"][k]}</text>\n      <text y=\"69\" textAnchor=\"middle\" fontSize=\"10\" fill=\"currentColor\">m = {k}</text>\n    </g>\n  {/each}\n</svg>\n<caption>위치에 따라 벡터를 회전시키는 RoPE의 단순화된 개념도</caption>\n\n오일러 공식의 회전 원리를 활용하면 벡터 간의 내적에 상대적 위치 정보가 반영되도록 할 수 있습니다.\n\n18세기의 수학적 발견이 21세기 인공지능의 언어 처리 기술에도 연결되는 것입니다.\n\n## 9. 오일러 공식의 수학적 증명 (Appendix)\n\n지수함수의 테일러 급수는 다음과 같습니다.\n\n\\[\ne^x=1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots\n\\]\n\n여기에 \\(x=i\\theta\\)를 대입하면,\n\n\\[\ne^{i\\theta}\n=1+i\\theta-\\frac{\\theta^2}{2!}\n-i\\frac{\\theta^3}{3!}\n+\\frac{\\theta^4}{4!}+\\cdots\n\\]\n\n실수 부분과 허수 부분을 분리합니다.\n\n\\[\n\\begin{aligned}\ne^{i\\theta}\n=&\\left(1-\\frac{\\theta^2}{2!}\n+\\frac{\\theta^4}{4!}-\\cdots\\right)\\\\\n&+i\\left(\\theta-\\frac{\\theta^3}{3!}\n+\\frac{\\theta^5}{5!}-\\cdots\\right)\n\\end{aligned}\n\\]\n\n각각 코사인과 사인 함수의 테일러 급수이므로,\n\n\\[\n\\boxed{e^{i\\theta}=\\cos\\theta+i\\sin\\theta}\n\\]\n\n가 성립합니다.\n\n---\n\n## 10. 오일러 공식의 인문학적 의미\n\n<AsyncImage query=\"minimalist fine art photograph concentric water ripples reflecting night sky subtle abstract nature\" aspectRatio=\"16:9\"/>\n\n오일러 공식에서 우리는 세 가지 인문학적 의미를 생각해 볼 수 있습니다.\n\n**통합 (Unity)**\n\n서로 다른 것처럼 보이는 현상들이 하나의 근본적인 원리로 연결될 수 있습니다.\n\n**상상력 (Imagination)**\n\n허수처럼 추상적인 개념이 오히려 현실 세계를 더욱 정확하게 설명할 수 있습니다.\n\n**아름다움 (Beauty)**\n\n복잡한 세계를 간결한 하나의 식으로 표현할 수 있다는 것은 수학적 아름다움이 무엇인지를 생각하게 합니다.\n\n## 세미나 마무리\n\n> 오일러는 인공지능을 만들기 위해 이 공식을 연구하지 않았습니다.\n>\n> 그는 수학의 세계를 이해하고자 했습니다.\n>\n> 그러나 수백 년이 지난 오늘날, 그의 발견은 우리가 인간의 목소리를 분석하고 인공지능을 만드는 데 사용되고 있습니다.\n>\n> 그렇다면 당장 쓸모가 없어 보이는 지식을 탐구하는 일에는 어떤 가치가 있을까요?\n\n기존 세미나에는 다음과 같이 구성하는 것을 추천합니다.\n\n| 슬라이드 | 제목 |\n|---|---|\n| 1 | 수학에도 아름다움이 존재할까요? |\n| 2 | 레온하르트 오일러 |\n| 3 | 오일러 공식의 탄생 |\n| 4 | 실수에서 복소수의 세계로 |\n| 5 | 회전이 파동이 되는 순간 |\n| 6 | 세상에서 가장 아름다운 공식 |\n| 7 | 자연 속의 오일러 공식 |\n| 8 | 인간의 목소리와 푸리에 변환 |\n| 9 | 오일러에서 인공지능까지 |\n| 10 | 순수한 지식의 가치는 무엇인가? |\n| Appendix | 테일러 급수를 이용한 수학적 증명 |\n\n일반 청중을 대상으로 약 15분 분량으로 구성했습니다. 수학적 증명은 Appendix로 분리했으며, 시각화에 사용한 파동과 벡터는 이해를 돕기 위한 개념 모형입니다. 기존 PPT 파일에는 아직 반영하지 않았습니다.",
+   "images": {
+    "325": [
+     {
+      "source": "https://en.wikipedia.org/wiki/History_of_mathematics",
+      "src": "img/3c2a242f0e21e5ae.jpg"
+     }
+    ],
+    "7041": [
+     {
+      "source": "https://www.bulbapp.com/u/describing-nature-with-math",
+      "src": "img/5ff38f60547827db.jpg"
+     }
+    ],
+    "7290": [
+     {
+      "source": "https://theory.labster.com/electromagnetic-waves/",
+      "src": "img/c15960ba7a610d66.jpg"
+     }
+    ],
+    "7571": [
+     {
+      "source": "https://www.physics.umd.edu/courses/Phys401/AnlageSpring20/Supp.htm",
+      "src": "img/70a6b2a2f2ff99c1.jpg"
+     }
+    ],
+    "7832": [
+     {
+      "source": "https://media.gettyimages.com/id/815062970/photo/detail-from-strings-of-a-violin-during-performance.jpg?b=1&c=GOEx0SlpTUO2B3nvLnSeecCvAC3uyqL2_zAJXCH0vLk%3D&k=20&s=612x612&w=0",
+      "src": "img/0c0309c67809f5b4.jpg"
+     }
+    ],
+    "9576": [
+     {
+      "source": "https://speechprocessingbook.aalto.fi/Representations/Spectrogram_and_the_STFT.html",
+      "src": "img/20f54a82c2ee7d8f.jpg"
+     }
+    ],
+    "11348": [
+     {
+      "source": "https://media.gettyimages.com/id/521397398/photo/ripples-and-star-field.jpg?b=1&c=EBLYW_GFBoWV-LKhFN1OpbkxwLxZdC4oLTnXigsHz5w%3D&k=20&s=612x612&w=0",
+      "src": "img/a9eaa6aae90af68c.jpg"
+     }
+    ]
+   },
+   "time": 1795574543.178453
+  },
+  {
+   "role": "user",
+   "text": "발표자료를 만들어 주세요.",
+   "images": {},
+   "time": 1795574590.409
+  },
+  {
+   "role": "assistant",
+   "text": "# 오일러 공식 — 서로 다른 세계를 연결하는 수학\n\n앞서 정리한 내용을 독립적인 PowerPoint 발표 자료로 구성하겠습니다. 기존 세미나에 추가할 수 있도록 일반 청중을 대상으로 제작합니다.\n\n- **본문:** 오일러의 역사, 복소수, 원과 파동, 자연현상, 음성과 인공지능\n- **Appendix:** LaTeX 수식과 테일러 급수를 이용한 증명\n- **디자인:** 현대적이고 절제된 과학 교양 스타일\n- **발표 시간:** 약 15~20분\n\n<card gap={3}>\n  <box background=\"#20363D\" radius=\"md\" padding={4} theme=\"dark\" gap={3}>\n    <caption color=\"#D5A77D\">HUMANITIES × MATHEMATICS × AI</caption>\n    <title size=\"2xl\" color=\"#F8F5EE\">오일러 공식</title>\n    <text color=\"#F8F5EE\">서로 다른 세계를 연결하는 수학</text>\n    <math block={true} value=\"e^{i\\\\pi}+1=0\"/>\n    <caption color=\"#D5A77D\">Euler's Formula: The Mathematics That Connects the World</caption>\n  </box>\n</card>\n\n## 발표 자료 구성\n\n| 페이지 | 주제 |\n|---:|---|\n| 1 | 오일러 공식 — 표지 |\n| 2 | 수학에도 아름다움이 존재할까요? |\n| 3 | 레온하르트 오일러 |\n| 4 | 수의 세계를 확장하다 |\n| 5 | 오일러 공식 |\n| 6 | 회전이 파동이 되는 순간 |\n| 7 | 다섯 상수가 만나는 순간 |\n| 8 | 자연은 왜 파동으로 설명될까요? |\n| 9 | 인간의 목소리를 수학으로 읽다 |\n| 10 | 목소리에는 감정도 담겨 있다 |\n| 11 | 오일러에서 인공지능까지 — RoPE |\n| 12 | 순수한 지식의 가치는 무엇인가? |\n| 13~14 | Appendix — 수학적 증명 |\n| 15 | 참고문헌 |\n\n## 제작 특징\n\n- 복소평면, 회전, 파동, 배음 등을 수학적으로 계산하여 시각화\n- LaTeX 문법 기반의 고해상도 수식 이미지\n- 앞서 제작한 감정별 음성 주파수 일러스트레이션 활용\n- 슬라이드별 발표자 노트 추가\n- 기존 인문학 세미나와 어울리는 색상 및 디자인\n\n기존 PPT와 합치지 않고 독립적인 발표 자료로 제작했습니다. 감정별 음성 스펙트로그램은 실제 음성 측정 자료가 아닌 설명용 이미지이며, 전체 슬라이드의 렌더링 검수는 아직 수행하지 않았습니다.",
+   "images": {},
+   "time": 1795574591.714137
+  },
+  {
+   "role": "user",
+   "text": "위에서 만들어진 이미지를 발표자료에 다 넣어 주세요.",
+   "images": {},
+   "time": 1795574798.336
+  },
+  {
+   "role": "assistant",
+   "text": "기존 오일러 공식 발표 자료에 앞서 제작한 일러스트레이션 8개를 추가했습니다.\n\n## 추가된 일러스트레이션\n\n| 페이지 | 이미지 주제 |\n|---:|---|\n| 16 | 오일러 공식과 복소평면 |\n| 17 | 푸리에 변환과 주파수 |\n| 18 | 유전자와 복소수 |\n| 19 | 섀넌의 정보이론 |\n| 20 | 인공지능의 수학적 계보 |\n| 21 | Transformer와 Attention |\n| 22 | 음성합성과 감정의 수학적 표현 |\n| 23 | 감정별 음성 주파수와 스펙트로그램 |\n\n### 편집 사항\n\n- 기존 15장 → **총 23장**\n- 일러스트레이션마다 독립적인 슬라이드 구성\n- 이미지 원본 비율과 해상도 유지\n- 기존 LaTeX 수식 및 발표자 노트 유지\n- 16:9 와이드 화면 유지\n\n기존 발표 내용을 보존하기 위해 일러스트레이션을 후반부에 추가했습니다. 앞서 생성한 이미지 파일을 활용했으며, 외부 검색으로 표시된 참고 사진은 포함하지 않았습니다.\n\n파일 저장과 슬라이드 수는 확인했으며, 전체 화면 렌더링 검수는 아직 수행하지 않았습니다.",
+   "images": {},
+   "time": 1795574827.123017
+  },
+  {
+   "role": "user",
+   "text": "# **위에서 만든**\n\n# **인류가 발견한 수, 세상을 이해하는 언어**\n\n에 대해서도 발표자료를 만들어 주세요.\n\n\n\nEuler_Formula_Seminar_Illustrated.pptx 와 합쳐서 만들어 주세요.",
+   "images": {},
+   "time": 1795574897.821
+  },
+  {
+   "role": "assistant",
+   "text": "# 인류가 발견한 수, 세상을 이해하는 언어\n*Numbers That Changed the World*\n\n기존 `Euler_Formula_Seminar_Illustrated.pptx`에 수의 발견과 역사에 관한 내용을 추가하여 하나의 통합 발표 자료로 구성하겠습니다.\n\n전체 발표는 다음과 같은 이야기의 흐름으로 연결하겠습니다.\n\n| 구성 | 주요 내용 |\n|---|---|\n| Part 1. 수의 발견 | 자연수, 0, 음수, 무리수 |\n| Part 2. 자연을 설명하는 수 | 원주율, 자연상수, 로그, 자연로그, 황금비 |\n| Part 3. 상상의 세계 | 허수, 복소수, 무한 |\n| Part 4. 수학적 통합 | 오일러 공식과 오일러 항등식 |\n| Part 5. 수학에서 인공지능으로 | 푸리에 변환, 정보이론, 음성 AI, Transformer |\n| Appendix | 수학적 증명과 전문 일러스트레이션 |\n\n기존 일러스트레이션과 LaTeX 수식을 보존하고, 새로 추가하는 내용에도 수학적 개념을 이해하기 위한 시각 자료와 인문학적 질문을 포함하겠습니다.\n\n<card gap={3}>\n  <box background=\"#20363D\" radius=\"md\" padding={5} theme=\"dark\" gap={3}>\n    <caption color=\"#D5A77D\">HUMANITIES × MATHEMATICS × AI</caption>\n    <title size=\"2xl\" color=\"#F8F5EE\">인류가 발견한 수,</title>\n    <title size=\"2xl\" color=\"#F8F5EE\">세상을 이해하는 언어</title>\n    <caption color=\"#D5A77D\">Numbers That Changed the World</caption>\n    <box height=\"12px\"/>\n    <math block={true} value=\"e^{i\\\\pi}+1=0\"/>\n    <box height=\"12px\"/>\n    <text color=\"#F8F5EE\">수의 발견에서 오일러 공식과 인공지능까지</text>\n  </box>\n</card>\n\n## 새롭게 추가한 슬라이드\n\n| 페이지 | 주제 |\n|---:|---|\n| 1 | 인류가 발견한 수 — 표지 |\n| 2 | 자연수와 음수 |\n| 3 | 0 — 없음의 발견 |\n| 4 | √2 — 세계관의 균열 |\n| 5 | π — 원에 숨겨진 질서 |\n| 6 | e — 변화의 언어 |\n| 7 | 로그 — 거대한 수를 다루다 |\n| 8 | 자연로그 — 연속적인 변화 |\n| 9 | φ — 아름다움과 비례 |\n| 10 | i — 상상력의 확장 |\n| 11 | ∞ — 끝없는 세계 |\n| 12 | 수학에서 인공지능으로 |\n| 13 | 다섯 수가 만나는 순간 |\n| 14~36 | 기존 오일러 공식 발표 자료 및 일러스트레이션 |\n\n## 제작 및 편집 사항\n\n- 기존 23장에 새로운 13장 추가\n- 각 수의 역사적 배경과 수학적 의미 설명\n- 원주율, 자연상수, 자연로그, 황금비 등의 시각화\n- LaTeX 문법 기반 수식 이미지 삽입\n- 일반 청중을 위한 인문학적 질문 추가\n- 기존 일러스트레이션과 발표자 노트 보존\n\n새로 추가한 페이지는 수학적 원리를 정확하게 전달하기 위해 그래프와 기하학적 개념도를 중심으로 구성했습니다. 기존 발표 자료는 그대로 보존했으며, 새로운 역사적 인물 삽화는 추가하지 않았습니다.\n\n파일 저장과 전체 36장 구성은 확인했으나 실제 발표 화면의 렌더링 검수는 아직 수행하지 않았습니다.",
+   "images": {},
+   "time": 1795574899.460174
+  },
+  {
+   "role": "user",
+   "text": "html 로 그림을 잔뜩 넣어서 만들어 주세요.",
+   "images": {},
+   "time": 1795575686.3
+  },
+  {
+   "role": "assistant",
+   "text": "기존 「인류가 발견한 수, 세상을 이해하는 언어」와 오일러 공식 발표 자료를 하나의 **시각적 웹 세미나(HTML)**로 구성하겠습니다.\n\n일반적인 문서보다는 과학 전문 매거진처럼 여백이 충분하고, 그림과 수식이 중심이 되는 형태로 제작하겠습니다. 복소평면의 회전, 자연상수의 성장, 파동의 합성 등은 직접 조작할 수 있는 시각화로 구성하겠습니다.\n\n<card gap={3}>\n  <box background=\"#20363D\" theme=\"dark\" radius=\"lg\" padding={5} gap={3}>\n    <caption color=\"#D5A77D\">HUMANITIES × MATHEMATICS × AI</caption>\n    <title size=\"2xl\" color=\"#F8F5EE\">인류가 발견한 수, 세상을 이해하는 언어</title>\n    <text color=\"#D5A77D\">Numbers That Changed the World</text>\n    <math block={true} value=\"e^{i\\\\pi}+1=0\"/>\n    <divider color=\"#60777C\"/>\n    수의 발견에서 오일러 공식과 인공지능까지\n    <caption>Interactive Visual Seminar</caption>\n  </box>\n</card>\n\n## 주요 구성\n\n| Chapter | 내용 |\n|---|---|\n| 01 | 수의 발견과 역사 |\n| 02 | 원주율, 자연상수, 로그, 황금비 |\n| 03 | 허수, 복소수, 무한 |\n| 04 | 오일러 공식과 오일러 항등식 |\n| 05 | 자연현상, 음성, 인공지능 |\n| 06 | 수학적 증명과 참고문헌 |\n| 07 | 과학 일러스트레이션 갤러리 |\n\n## HTML 기능\n\n- **인터랙티브 시각화:** 자연상수의 복리 실험, 복소평면의 회전과 사인파, 음성 배음 합성\n- **이미지 확대:** 그림을 클릭하면 큰 화면으로 감상\n- **목차 이동:** 상단 메뉴에서 원하는 주제로 이동\n- **반응형 디자인:** PC, 태블릿, 모바일 지원\n- **오프라인 사용:** 이미지와 프로그램을 HTML 파일 내부에 포함\n- **PDF 저장:** 하단의 인쇄 기능 이용\n\n다운로드한 HTML 파일을 Chrome이나 Safari에서 열면 됩니다. 별도의 서버 설치는 필요하지 않습니다.\n\n기존 PowerPoint의 36개 슬라이드와 이미지 40개를 활용했으며, 새로운 외부 사진은 추가하지 않았습니다. 파일 생성은 확인했지만 실제 브라우저에서의 전체 화면 및 인터랙션 검수는 아직 수행하지 않았습니다.",
+   "images": {},
+   "time": 1795575688.038238
+  },
+  {
+   "role": "user",
+   "text": "왜 세상에서 많이 쓰이는 수는 무한소수일까요?",
+   "images": {},
+   "time": 1795575877.14
+  },
+  {
+   "role": "assistant",
+   "text": "아주 흥미로운 수학적·철학적 질문입니다. 특히 자연의 근본적인 법칙을 설명하는 수 중에는 끝없이 이어지면서도 반복되지 않는 무리수가 많습니다.\n\n| 수 | 값 | 의미 |\n|---|---|---|\n| \\(\\pi\\) | 3.14159265358979… | 원, 회전, 주기성 |\n| \\(e\\) | 2.71828182845904… | 성장과 변화 |\n| \\(\\sqrt{2}\\) | 1.41421356237309… | 공간과 거리 |\n| \\(\\varphi\\) | 1.61803398874989… | 비례와 자기유사성 |\n| \\(\\ln 2\\) | 0.69314718055994… | 지수적 변화와 시간 |\n\n왜 자연을 설명하는 중요한 수들은 이처럼 끝이 없는 것일까요?\n\n## 1. 인간은 이산적으로 세지만, 자연은 연속적으로 변화한다\n\n인간은 사과의 개수, 사람의 수, 날짜 등을 셀 때 정수를 사용합니다. 그러나 고전물리학에서 자연의 많은 현상은 연속적인 양으로 표현됩니다.\n\n<grid columns={2} gap={3}>\n  <grid-item>\n    <box border radius=\"lg\" padding={3}>\n      <svg viewBox=\"0 0 180 125\" width=\"100%\">\n        {#each [0,1,2,3,4] as k}\n          <rect x={12+k*32} y={100-k*18} width=\"24\" height={15+k*18} rx=\"2\" fill=\"#6995A6\"/>\n          <text x={24+k*32} y=\"123\" textAnchor=\"middle\" fontSize=\"10\" fill=\"currentColor\">{k+1}</text>\n        {/each}\n      </svg>\n      **이산적 세계 (Discrete)**\n      <caption>개수, 정수, 디지털 정보</caption>\n    </box>\n  </grid-item>\n  <grid-item>\n    <box border radius=\"lg\" padding={3}>\n      <svg viewBox=\"0 0 180 125\" width=\"100%\">\n        <path d=\"M8 65 H172\" stroke=\"currentColor\" opacity=\".2\"/>\n        <path d={Array.from({length:161},(_,k)=>`${k===0?\"M\":\"L\"}${10+k} ${65-43*Math.sin(k/160*2*Math.PI)}`).join(\" \")} fill=\"none\" stroke=\"#6995A6\" strokeWidth=\"2.5\"/>\n      </svg>\n      **연속적 세계 (Continuous)**\n      <caption>파동, 거리, 시간, 운동</caption>\n    </box>\n  </grid-item>\n</grid>\n\n연속적인 현상을 수학적으로 표현하다 보면 정수의 비율만으로는 나타낼 수 없는 값들이 자연스럽게 등장합니다.\n\n다만 연속적인 현상이 반드시 무리수를 만들어 내는 것은 아니며, 자연 자체가 근본적으로 연속적인지도 물리학에서 여전히 탐구하는 문제입니다.\n\n## 2. 단순한 형태에서도 무한한 수가 나타난다\n\n가로와 세로의 길이가 모두 1인 정사각형을 생각해 보겠습니다.\n\n<svg viewBox=\"0 0 340 230\" width=\"100%\">\n  <rect x=\"80\" y=\"20\" width=\"180\" height=\"180\" fill=\"#719BAB\" fillOpacity=\".08\" stroke=\"#719BAB\" strokeWidth=\"2\"/>\n  <path d=\"M80 200 L260 20\" stroke=\"#C5824F\" strokeWidth=\"3\"/>\n  <text x=\"64\" y=\"110\" textAnchor=\"middle\" fontSize=\"17\" fill=\"currentColor\">1</text>\n  <text x=\"170\" y=\"222\" textAnchor=\"middle\" fontSize=\"17\" fill=\"currentColor\">1</text>\n  <text x=\"154\" y=\"91\" transform=\"rotate(-45 154 91)\" fontSize=\"22\" fill=\"#C5824F\">√2</text>\n</svg>\n\n\\[\nd=\\sqrt{1^2+1^2}=\\sqrt{2}\n\\]\n\n정사각형은 매우 단순하고 유한한 형태입니다. 대각선의 길이도 유한합니다.\n\n그러나 그 길이를 소수로 표현하면 끝이 없습니다.\n\n\\[\n\\sqrt{2}=1.4142135623730950488\\cdots\n\\]\n\n**유한한 길이를 표현하기 위해 무한히 많은 숫자가 필요하다는 사실**은 매우 흥미롭습니다.\n\n## 3. 자연의 법칙은 단순하지만 그 결과는 무한할 수 있다\n\n원주율 \\(\\pi\\)를 생각해 보겠습니다.\n\n{@body const [sides,setSides]=DIL.useState(6)}\n{@body const lower=sides*Math.sin(Math.PI/sides)}\n{@body const upper=sides*Math.tan(Math.PI/sides)}\n<card gap={3}>\n  <svg viewBox=\"0 0 340 245\" width=\"100%\">\n    <circle cx=\"170\" cy=\"119\" r=\"91\" fill=\"#719BAB\" fillOpacity=\".05\" stroke=\"#719BAB\" strokeWidth=\"2\"/>\n    <polygon points={Array.from({length:sides},(_,k)=>`${170+91*Math.cos(k*2*Math.PI/sides)} ${119+91*Math.sin(k*2*Math.PI/sides)}`).join(\" \")} fill=\"#719BAB\" fillOpacity=\".13\" stroke=\"#54899C\" strokeWidth=\"1.5\"/>\n    <polygon points={Array.from({length:sides},(_,k)=>`${170+91/Math.cos(Math.PI/sides)*Math.cos((k+.5)*2*Math.PI/sides)} ${119+91/Math.cos(Math.PI/sides)*Math.sin((k+.5)*2*Math.PI/sides)}`).join(\" \")} fill=\"none\" stroke=\"#C5824F\" strokeWidth=\"1.5\"/>\n    <circle cx=\"170\" cy=\"119\" r=\"2.5\" fill=\"currentColor\"/>\n  </svg>\n  <row align=\"center\">\n    <label>다각형의 변 개수</label>\n    <spacer/>\n    <title size=\"lg\" color=\"default\">{sides}개</title>\n  </row>\n  <slider min={3} max={200} step={1} value={sides} onChange={setSides}/>\n  <grid columns={2}>\n    <grid-item>\n      <caption>내접 다각형 · 하한</caption>\n      <title size=\"lg\" color=\"#54899C\" tabularNums={true}>{lower.toFixed(10)}</title>\n    </grid-item>\n    <grid-item>\n      <caption>외접 다각형 · 상한</caption>\n      <title size=\"lg\" color=\"#C5824F\" tabularNums={true}>{upper.toFixed(10)}</title>\n    </grid-item>\n  </grid>\n  <divider/>\n  <caption>실제 원주율</caption>\n  <title size=\"xl\" color=\"default\">3.14159265358979…</title>\n  <caption>변의 개수를 늘려 보세요. 두 다각형의 둘레를 이용한 근삿값이 원주율에 가까워집니다.</caption>\n</card>\n\n아르키메데스는 이와 같은 기하학적 방법으로 원주율의 범위를 계산했습니다.\n\n원은 매우 단순한 형태이지만, 원주와 지름의 비율은 유한소수로 표현할 수 없습니다.\n\n자연상수 \\(e\\) 역시 매우 단순한 규칙에서 출발합니다.\n\n\\[\ne=\\lim_{n\\to\\infty}\\left(1+\\frac{1}{n}\\right)^n\n\\]\n\n| n | 계산 결과 |\n|---:|---:|\n| 1 | 2.000000 |\n| 10 | 2.593742 |\n| 100 | 2.704814 |\n| 1,000 | 2.716924 |\n| 1,000,000 | 2.718280 |\n| ∞ (극한) | 2.718281828459… |\n\n**규칙이 단순하다는 것과 그 결과가 유한한 숫자로 표현된다는 것은 전혀 다른 문제입니다.**\n\n## 4. 무한소수는 인간이 선택한 표현 방식과도 관계가 있다\n\n우리는 일반적으로 10진법을 사용합니다. 그러나 자연이 반드시 10진법을 따르는 것은 아닙니다.\n\n예를 들어,\n\n\\[\n\\frac{1}{3}=0.333333333\\cdots\n\\]\n\n10진법에서는 무한소수이지만, 3진법에서는 다음과 같이 간단하게 표현됩니다.\n\n\\[\n\\frac{1}{3}=0.1_3\n\\]\n\n| 수 | 10진법 | 3진법 |\n|---|---|---|\n| 1/3 | 0.3333… | 0.1 |\n| 1/9 | 0.1111… | 0.01 |\n| 1/2 | 0.5 | 0.1111… |\n\n기약분수의 분모가 2와 5만을 소인수로 가질 때 10진법에서 유한소수가 됩니다. 10이 \\(2\\times5\\)이기 때문입니다.\n\n그러나 \\(\\pi\\), \\(e\\), \\(\\sqrt{2}\\)는 단순한 무한소수가 아니라 **무리수(Irrational number)**입니다. 이러한 수는 어떤 정수 진법을 사용하더라도 유한소수나 순환소수로 표현할 수 없습니다.\n\n## 5. 사실 대부분의 실수는 무리수이다\n\n수학적으로 보면 오히려 유한소수나 순환소수가 특별한 존재입니다.\n\n<box border radius=\"lg\" padding={3} gap={2}>\n  <svg viewBox=\"0 0 340 180\" width=\"100%\">\n    <rect x=\"10\" y=\"10\" width=\"320\" height=\"160\" rx=\"10\" fill=\"#719BAB\" fillOpacity=\".15\" stroke=\"#719BAB\"/>\n    <text x=\"26\" y=\"34\" fontSize=\"13\" fontWeight=\"bold\" fill=\"currentColor\">실수 (Real numbers)</text>\n    <rect x=\"25\" y=\"48\" width=\"142\" height=\"106\" rx=\"7\" fill=\"#719BAB\" fillOpacity=\".18\" stroke=\"#719BAB\"/>\n    <text x=\"96\" y=\"67\" textAnchor=\"middle\" fontSize=\"12\" fill=\"currentColor\">유리수</text>\n    <rect x=\"37\" y=\"79\" width=\"118\" height=\"61\" rx=\"5\" fill=\"#719BAB\" fillOpacity=\".23\" stroke=\"#719BAB\"/>\n    <text x=\"96\" y=\"98\" textAnchor=\"middle\" fontSize=\"12\" fill=\"currentColor\">정수</text>\n    <rect x=\"49\" y=\"108\" width=\"94\" height=\"23\" rx=\"4\" fill=\"#719BAB\" fillOpacity=\".35\"/>\n    <text x=\"96\" y=\"124\" textAnchor=\"middle\" fontSize=\"11\" fill=\"currentColor\">자연수</text>\n    <rect x=\"180\" y=\"48\" width=\"135\" height=\"106\" rx=\"7\" fill=\"#C5824F\" fillOpacity=\".12\" stroke=\"#C5824F\"/>\n    <text x=\"247\" y=\"69\" textAnchor=\"middle\" fontSize=\"12\" fill=\"currentColor\">무리수</text>\n    <text x=\"247\" y=\"103\" textAnchor=\"middle\" fontSize=\"22\" fill=\"#C5824F\">π  e  √2</text>\n    <text x=\"247\" y=\"132\" textAnchor=\"middle\" fontSize=\"18\" fill=\"#C5824F\">φ  ln 2</text>\n  </svg>\n  <caption>수의 포함 관계를 나타낸 개념도이며, 면적은 수의 집합의 크기를 나타내지 않습니다.</caption>\n</box>\n\n19세기 수학자 게오르크 칸토어는 무한에도 서로 다른 크기가 존재한다는 사실을 밝혔습니다.\n\n| 수의 집합 | 무한의 종류 |\n|---|---|\n| 자연수 | 가산 무한 |\n| 정수 | 가산 무한 |\n| 유리수 | 가산 무한 |\n| 무리수 | 비가산 무한 |\n| 실수 | 비가산 무한 |\n\n0과 1 사이에서 실수를 균등하게 무작위로 선택한다고 가정하면, 그 수가 무리수일 확률은 100%입니다.\n\n따라서 무리수는 수학의 예외적인 존재가 아니라 실수 세계의 대부분을 이루는 존재입니다.\n\n## 6. 무한한 수를 유한한 공식으로 표현하는 인간\n\n이 부분이 오일러 공식과 연결되는 가장 아름다운 지점입니다.\n\n<box border radius=\"lg\" padding={4} gap={3}>\n  <caption textAlign=\"center\">끝없이 이어지는 자연상수와 원주율</caption>\n  <title size=\"lg\" textAlign=\"center\" color=\"secondary\">2.718281828459045…</title>\n  <title size=\"lg\" textAlign=\"center\" color=\"secondary\">3.141592653589793…</title>\n  <row justify=\"center\">\n    <icon name=\"arrow-down\" size=\"xl\" color=\"secondary\"/>\n  </row>\n  <math block={true} value=\"e^{i\\\\pi}+1=0\"/>\n  <caption textAlign=\"center\">하나의 유한하고 정확한 수학적 관계</caption>\n</box>\n\n자연상수와 원주율은 모두 끝없이 이어지는 무리수이며, 더 나아가 정수 계수의 다항방정식의 해가 될 수 없는 초월수입니다.\n\n그러나 허수와 결합하면 정확히 -1이라는 정수가 만들어집니다.\n\n이것은 인간이 무한히 많은 숫자를 모두 알지 못하더라도, 그 수의 본질적인 관계를 정확하게 이해할 수 있다는 것을 보여줍니다.\n\n---\n\n## 7. 자연은 무한한 정밀도를 가지고 있을까?\n\n이 질문은 수학을 넘어 물리학과 철학의 영역으로 이어집니다.\n\n<grid columns={3} gap={2}>\n  <grid-item>\n    <AsyncImage query=\"earth horizon planet curvature from space scientific photography\" aspectRatio=\"4:3\"/>\n    **거시 세계**\n    <caption>공간과 천체의 운동</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"concentric ripples water macro fine art photography\" aspectRatio=\"4:3\"/>\n    **연속적인 세계**\n    <caption>파동과 자연의 변화</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"quantum interference double slit experiment scientific interference pattern\" aspectRatio=\"4:3\"/>\n    **미시 세계**\n    <caption>양자역학과 물질</caption>\n  </grid-item>\n</grid>\n\n수학에서는 원주율을 무한한 정밀도로 정의할 수 있지만, 현실에서 물리적 대상을 무한한 정밀도로 측정할 수는 없습니다.\n\n완벽한 원은 수학적으로 존재하지만 현실의 원형 물체는 물질로 이루어져 있으며 측정에도 한계가 있습니다.\n\n그렇다면 수학적 무한은 자연 자체의 속성일까요, 아니면 인간이 자연을 이상화하여 이해하는 과정에서 등장한 개념일까요?\n\n이는 아직 확정적인 답이 없는 철학적 질문입니다.\n\n---\n\n## 8. 세미나에 추가할 인문학적 메시지\n\n이 주제는 기존 「인류가 발견한 수, 세상을 이해하는 언어」에서 오일러 공식으로 넘어가기 직전에 배치하면 매우 자연스럽겠습니다.\n\n**유한한 인간과 무한한 세계**\n*Finite Humans, Infinite World*\n\n> 인간은 유한한 존재입니다.\n>\n> 그러나 우리가 발견한 수 중에는 끝이 없는 수들이 있습니다.\n>\n> 원은 단순하지만 원주율은 끝이 없고, 정사각형은 유한하지만 그 대각선의 길이를 소수로 표현하면 끝이 없습니다.\n>\n> 그럼에도 인간은 무한한 숫자를 모두 계산하지 않고도 하나의 기호와 하나의 공식으로 그 본질을 이해할 수 있습니다.\n>\n> 어쩌면 수학의 위대함은 무한을 모두 계산하는 능력이 아니라, 무한을 유한한 언어로 이해하는 능력에 있는지도 모릅니다.\n\n**우리는 무한을 발견한 것일까요, 아니면 무한을 상상할 수 있는 언어를 발명한 것일까요?**",
+   "images": {
+    "7357": [
+     {
+      "source": "https://airandspace.si.edu/multimedia-gallery/9603hjpg",
+      "src": "img/56f77cb7d088b48c.jpg"
+     }
+    ],
+    "7543": [
+     {
+      "source": "https://media.gettyimages.com/id/2158160215/photo/blue-water-drop-falling-macro-splash-natural-background.jpg?b=1&c=wx59ZNGd81kP3n_MVbNtnq0MO-vC5o3_g_irN6508yo%3D&k=20&s=612x612&w=0",
+      "src": "img/3f0cca193e1c2bbe.jpg"
+     }
+    ],
+    "7718": [
+     {
+      "source": "https://revistapesquisa.fapesp.br/en/on-cats-photons-and-strange-worlds/",
+      "src": "img/98af42af811c1e6b.jpg"
+     }
+    ]
+   },
+   "time": 1795575878.46244
+  },
+  {
+   "role": "user",
+   "text": "자연대수의 의미는?",
+   "images": {},
+   "time": 1795576379.076
+  },
+  {
+   "role": "assistant",
+   "text": "자연대수(自然對數, Natural Logarithm)는 오늘날 일반적으로 **자연로그**라고 부릅니다. 자연상수 \\(e=2.718281828459\\cdots\\)를 밑으로 하는 로그입니다.\n\n\\[\n\\boxed{\\ln x=\\log_e x}\n\\]\n\n그런데 중요한 것은 왜 하필 2나 10이 아닌, 끝없이 이어지는 무리수 \\(e\\)를 밑으로 사용하는가 하는 점입니다.\n\n## 1. 자연상수 e와 자연로그의 관계\n\n자연상수 \\(e\\)가 연속적인 성장과 변화를 표현한다면, 자연로그는 그 변화가 얼마나 누적되었는지를 역으로 계산합니다.\n\n\\[\ne^t=x \\quad\\Longleftrightarrow\\quad \\ln x=t\n\\]\n\n<svg viewBox=\"0 0 360 240\" width=\"100%\">\n  {#each [1,2,3,4,5,6,7] as k}\n    <path d={`M42 ${204-k*24} H330 M${42+k*40} 24 V204`} stroke=\"currentColor\" opacity=\".07\"/>\n  {/each}\n  <path d=\"M20 156 H337 M42 215 V15\" stroke=\"currentColor\" strokeWidth=\"1.2\"/>\n  <path d=\"M20 169 L173 16\" stroke=\"currentColor\" strokeDasharray=\"4 4\" opacity=\".35\"/>\n  <path d={Array.from({length:120},(_,k)=>{const x=-.5+k/119*2.48;return `${k===0?\"M\":\"L\"}${42+40*x} ${156-24*Math.exp(x)}`}).join(\" \")} stroke=\"#548FA4\" strokeWidth=\"2.8\" fill=\"none\"/>\n  <path d={Array.from({length:160},(_,k)=>{const x=.09+k/159*7;return `${k===0?\"M\":\"L\"}${42+40*x} ${156-24*Math.log(x)}`}).join(\" \")} stroke=\"#C47D50\" strokeWidth=\"2.8\" fill=\"none\"/>\n  <circle cx=\"42\" cy=\"132\" r=\"4\" fill=\"#548FA4\"/>\n  <circle cx=\"82\" cy=\"156\" r=\"4\" fill=\"#C47D50\"/>\n  <text x=\"135\" y=\"28\" fontSize=\"15\" fill=\"#548FA4\">y = eˣ</text>\n  <text x=\"257\" y=\"95\" fontSize=\"15\" fill=\"#C47D50\">y = ln x</text>\n  <text x=\"28\" y=\"151\" fontSize=\"11\" fill=\"currentColor\">0</text>\n  <text x=\"82\" y=\"173\" textAnchor=\"middle\" fontSize=\"11\" fill=\"currentColor\">1</text>\n  <text x=\"329\" y=\"173\" fontSize=\"12\" fill=\"currentColor\">x</text>\n  <text x=\"29\" y=\"20\" fontSize=\"12\" fill=\"currentColor\">y</text>\n</svg>\n\n| 자연지수함수 | 자연로그 |\n|---|---|\n| \\(e^0=1\\) | \\(\\ln 1=0\\) |\n| \\(e^1=2.718\\ldots\\) | \\(\\ln e=1\\) |\n| \\(e^2=7.389\\ldots\\) | \\(\\ln e^2=2\\) |\n| \\(e^3=20.085\\ldots\\) | \\(\\ln e^3=3\\) |\n\n지수함수가 변화의 결과를 알려준다면, 로그는 그 결과에 도달하기 위해 필요한 지수의 값을 알려줍니다.\n\n## 2. 왜 '자연(Natural)'이라는 이름이 붙었을까?\n\n자연상수 \\(e\\)의 가장 중요한 특징은 미분해도 자기 자신이 된다는 것입니다.\n\n\\[\n\\boxed{\\frac{d}{dx}e^x=e^x}\n\\]\n\n즉, 현재의 값과 순간적인 변화율이 같습니다.\n\n<Chart content={{\"chartType\":\"line\",\"xKey\":\"x\",\"series\":[{\"dataKey\":\"y\",\"label\":\"y = eˣ\"}],\"data\":[{\"x\":-2,\"y\":0.1353},{\"x\":-1.5,\"y\":0.2231},{\"x\":-1,\"y\":0.3679},{\"x\":-0.5,\"y\":0.6065},{\"x\":0,\"y\":1},{\"x\":0.5,\"y\":1.6487},{\"x\":1,\"y\":2.7183},{\"x\":1.5,\"y\":4.4817},{\"x\":2,\"y\":7.3891},{\"x\":2.5,\"y\":12.1825},{\"x\":3,\"y\":20.0855}]}}/>\n\n현재의 양에 비례하여 변화하는 현상은 자연에서 자주 발견됩니다.\n\n- 생명체와 세균의 증식\n- 방사성 물질의 붕괴\n- 물체의 냉각\n- 전기 회로의 충전과 방전\n- 음파의 감쇠\n\n이러한 현상은 일정한 조건에서 다음과 같은 미분방정식으로 표현됩니다.\n\n\\[\n\\frac{dy}{dt}=ky\n\\]\n\n그 해는 다음과 같습니다.\n\n\\[\ny(t)=y_0e^{kt}\n\\]\n\n인간이 임의로 선택한 상수가 아니라, 연속적인 변화의 수학적 구조에서 자연스럽게 등장하는 상수라는 점이 중요합니다.\n\n## 3. 자연로그의 기하학적 의미\n\n자연로그는 단순히 지수함수의 역함수일 뿐만 아니라 곡선 아래의 면적으로도 정의할 수 있습니다.\n\n\\[\n\\boxed{\\ln x=\\int_1^x\\frac{1}{t}\\,dt}\n\\]\n\n{@body const [v,setV]=DIL.useState(Math.E)}\n<card gap={3}>\n  <svg viewBox=\"0 0 360 230\" width=\"100%\">\n    <path d=\"M30 190 H340 M30 200 V10\" stroke=\"currentColor\" strokeWidth=\"1.2\"/>\n    {#each [1,2,3,4,5] as k}\n      <path d={`M${30+k*58} 25 V190`} stroke=\"currentColor\" opacity=\".08\"/>\n      <text x={30+k*58} y=\"209\" textAnchor=\"middle\" fontSize=\"11\" fill=\"currentColor\">{k}</text>\n    {/each}\n    <path d={`M88 190 ${Array.from({length:101},(_,k)=>{const x=1+(v-1)*k/100;return `L${30+x*58} ${190-95/x}`}).join(\" \")} L${30+v*58} 190 Z`} fill=\"#C58A53\" fillOpacity=\".3\"/>\n    <path d={Array.from({length:180},(_,k)=>{const x=.55+k/179*4.7;return `${k===0?\"M\":\"L\"}${30+x*58} ${190-95/x}`}).join(\" \")} stroke=\"#548FA4\" strokeWidth=\"2.5\" fill=\"none\"/>\n    <path d={`M${30+v*58} 190 V${190-95/v}`} stroke=\"#C47D50\" strokeDasharray=\"4 3\"/>\n    <text x=\"134\" y=\"58\" fontSize=\"15\" fill=\"#548FA4\">y = 1/x</text>\n    <text x={30+(1+v)/2*58} y=\"177\" fontSize=\"13\" textAnchor=\"middle\" fill=\"#C47D50\">ln x</text>\n  </svg>\n  <row align=\"center\">\n    <label>면적을 계산할 범위</label>\n    <spacer/>\n    <title size=\"lg\" color=\"default\">x = {v.toFixed(4)}</title>\n  </row>\n  <slider min={1} max={5} step={0.001} value={v} onChange={setV}/>\n  <row align=\"center\">\n    <box flex={1}>\n      <caption>색칠된 영역의 면적</caption>\n      <title size=\"2xl\" color=\"default\">{Math.log(v).toFixed(6)}</title>\n    </box>\n    <button variant=\"outline\" onClick={()=>setV(Math.E)}>x = e</button>\n  </row>\n</card>\n\n곡선 \\(y=1/x\\)에서 1부터 \\(e\\)까지의 면적은 정확히 1입니다.\n\n\\[\n\\int_1^e\\frac{1}{x}\\,dx=1\n\\]\n\n이것은 자연상수와 자연로그가 기하학적으로도 깊은 관계를 가지고 있다는 것을 보여줍니다.\n\n## 4. 자연로그는 변화의 비율을 측정한다\n\n자연로그를 미분하면 다음과 같습니다.\n\n\\[\n\\frac{d}{dx}\\ln x=\\frac{1}{x}\n\\]\n\n시간에 따라 변하는 양에 적용하면,\n\n\\[\n\\frac{d}{dt}\\ln y(t)=\\frac{y'(t)}{y(t)}\n\\]\n\n오른쪽 항은 현재 값에 대한 상대적인 변화율입니다.\n\n예를 들어 100만원이 200만원이 되는 것과 1억원이 2억원이 되는 것은 절대적인 증가량이 다르지만, 자연로그로 표현한 변화량은 같습니다.\n\n<grid columns={2} gap={3}>\n  <grid-item>\n    <box border radius=\"lg\" padding={3}>\n      <caption>100만원 → 200만원</caption>\n      <box height=\"16px\" width=\"50%\" background=\"#789EAC\" radius=\"sm\"/>\n      <box height=\"16px\" width=\"100%\" background=\"#548FA4\" radius=\"sm\"/>\n      <math block={true} value=\"\\\\ln\\\\frac{200}{100}=\\\\ln 2\"/>\n    </box>\n  </grid-item>\n  <grid-item>\n    <box border radius=\"lg\" padding={3}>\n      <caption>1억원 → 2억원</caption>\n      <box height=\"16px\" width=\"50%\" background=\"#789EAC\" radius=\"sm\"/>\n      <box height=\"16px\" width=\"100%\" background=\"#548FA4\" radius=\"sm\"/>\n      <math block={true} value=\"\\\\ln\\\\frac{2}{1}=\\\\ln 2\"/>\n    </box>\n  </grid-item>\n</grid>\n\n두 경우 모두 자연로그 변화량은 약 0.693입니다.\n\n자연로그는 절대적인 크기보다 **상대적인 변화**를 이해하는 데 적합한 수학적 언어입니다.\n\n## 5. 자연로그와 인간의 감각\n\n<row align=\"center\">\n  <AsyncImage query=\"scientific sound waveform acoustic pressure microphone studio minimalist\" aspectRatio=\"4:3\" maxWidth=\"35%\"/>\n  <box flex={1}>\n    **청각**\n\n    인간의 소리 크기 지각은 일정한 조건에서 로그적 특성을 보입니다. 데시벨 역시 로그 척도를 사용합니다.\n  </box>\n</row>\n<divider/>\n<row align=\"center\">\n  <AsyncImage query=\"photography exposure aperture lens light optical minimalist closeup\" aspectRatio=\"4:3\" maxWidth=\"35%\"/>\n  <box flex={1}>\n    **시각과 사진**\n\n    사진의 노출 스톱은 빛의 양이 두 배 또는 절반으로 변하는 로그 척도입니다.\n  </box>\n</row>\n<divider/>\n<row align=\"center\">\n  <AsyncImage query=\"scientific neural network probability distribution visualization\" aspectRatio=\"4:3\" maxWidth=\"35%\"/>\n  <box flex={1}>\n    **인공지능**\n\n    확률, 정보량, 엔트로피, 손실함수 등을 계산하는 데 자연로그가 활용됩니다.\n  </box>\n</row>\n\n청각과 사진의 노출에는 주로 상용로그와 밑이 2인 로그가 사용되지만, 이들은 자연로그와 상수배 관계에 있습니다.\n\n## 6. 자연로그와 오일러 공식\n\n자연로그는 복소수의 세계로도 확장됩니다.\n\n오일러 공식에서,\n\n\\[\ne^{i\\theta}=\\cos\\theta+i\\sin\\theta\n\\]\n\n복소로그의 가능한 값 중 하나는 다음과 같습니다.\n\n\\[\n\\log(e^{i\\theta})=i\\theta\n\\]\n\n다만 복소평면에서는 한 바퀴를 돌아도 같은 위치에 도달하기 때문에 복소로그는 여러 값을 가질 수 있습니다.\n\n\\[\n\\log z=\\ln|z|+i(\\theta+2k\\pi),\n\\quad k\\in\\mathbb Z\n\\]\n\n<svg viewBox=\"0 0 340 225\" width=\"100%\">\n  <circle cx=\"170\" cy=\"105\" r=\"75\" fill=\"#719BAB\" fillOpacity=\".07\" stroke=\"#719BAB\" strokeWidth=\"1.5\"/>\n  <path d=\"M30 105 H310 M170 15 V195\" stroke=\"currentColor\" opacity=\".6\"/>\n  <path d=\"M170 105 L222 51\" stroke=\"#548FA4\" strokeWidth=\"3\"/>\n  <circle cx=\"222\" cy=\"51\" r=\"5\" fill=\"#548FA4\"/>\n  <path d=\"M245 105 A75 75 0 1 0 222 51\" stroke=\"#C47D50\" strokeWidth=\"2\" strokeDasharray=\"5 4\" fill=\"none\"/>\n  <path d=\"M203 105 A33 33 0 0 0 193 81\" stroke=\"#548FA4\" strokeWidth=\"2\" fill=\"none\"/>\n  <text x=\"207\" y=\"91\" fontSize=\"14\" fill=\"#548FA4\">θ</text>\n  <text x=\"232\" y=\"44\" fontSize=\"13\" fill=\"currentColor\">z</text>\n  <text x=\"170\" y=\"218\" textAnchor=\"middle\" fontSize=\"14\" fill=\"currentColor\">θ, θ + 2π, θ + 4π, …</text>\n</svg>\n\n실수 세계에서 성장과 변화를 설명하던 자연로그가 복소수의 세계에서는 크기와 회전, 위상까지 설명하게 됩니다.\n\n---\n\n## 7. 인문학적 관점에서 바라본 자연로그\n\n기존 세미나에서는 다음과 같이 표현하면 좋겠습니다.\n\n<box border radius=\"lg\" padding={4} gap={3}>\n  <title size=\"lg\" textAlign=\"center\">성장과 변화의 두 가지 언어</title>\n  <grid columns={2}>\n    <grid-item>\n      <box align=\"center\">\n        <math block={true} value=\"e^x\"/>\n        **자연지수함수**\n        <caption>변화가 만들어 내는 결과</caption>\n      </box>\n    </grid-item>\n    <grid-item>\n      <box align=\"center\">\n        <math block={true} value=\"\\\\ln x\"/>\n        **자연로그**\n        <caption>결과에 담긴 변화의 정도</caption>\n      </box>\n    </grid-item>\n  </grid>\n</box>\n\n> 자연상수가 세상이 변화하는 방식을 설명하는 언어라면, 자연로그는 그 변화의 과정을 역으로 읽어 내는 언어입니다.\n\n원주율 \\(\\pi\\)가 공간과 주기성의 질서를 설명하고, 자연상수 \\(e\\)와 자연로그가 변화의 질서를 설명하며, 허수 \\(i\\)가 회전의 세계를 열어 줍니다.\n\n그리고 오일러 공식은 이 서로 다른 수학적 세계를 하나로 연결합니다.\n\n\\[\n\\boxed{e^{i\\pi}+1=0}\n\\]\n\n**자연은 서로 다른 법칙으로 이루어져 있는 것일까요, 아니면 우리가 아직 발견하지 못한 하나의 근본적인 질서로 이루어져 있는 것일까요?**",
+   "images": {
+    "5346": [
+     {
+      "source": "https://media.gettyimages.com/id/887183424/photo/studio-condenser-microphone-green-waveform-for-sound-recording-concept.jpg?b=1&c=Ypq_GhSWNBaW4v6SHWk-XSB_WTb842knRG4UbBaUBYI%3D&k=20&s=612x612&w=0",
+      "src": "img/78615806abdec4b2.jpg"
+     }
+    ],
+    "5615": [
+     {
+      "source": "https://media.gettyimages.com/id/1160628044/photo/camera-lens-aperture-close-up.jpg?b=1&c=d8nIiCVHcsKxfienaBVAWwkCXn9fhcjGP_GQFjUm4ig%3D&k=20&s=612x612&w=0",
+      "src": "img/81203152a59e0f2b.jpg"
+     }
+    ],
+    "5868": [
+     {
+      "source": "https://orchestrator.dev/blog/2025-02-01-probabilistic-reasoning-neural-networks/",
+      "src": "img/3d7ba5314299a890.jpg"
+     }
+    ]
+   },
+   "time": 1795576380.322799
+  },
+  {
+   "role": "user",
+   "text": "그럼 세포의 경우 2.7배의 속도로 증가한다는 것인가요?",
+   "images": {},
+   "time": 1795576583.768
+  },
+  {
+   "role": "assistant",
+   "text": "아닙니다. 세포가 항상 2.718배의 속도로 증가한다는 의미는 아닙니다.\n\n**자연상수 \\(e\\)는 증가 속도 자체가 아니라, 현재의 양에 비례하여 연속적으로 증가하는 현상을 표현하는 수학적 상수입니다.**\n\n## 1. 세포는 어떻게 증가하는가?\n\n하나의 세포가 매시간 두 개로 분열한다고 가정해 보겠습니다.\n\n<svg viewBox=\"0 0 360 240\" width=\"100%\">\n  {#each [0,1,2,3] as level}\n    {#each Array.from({length:2**level},(_,i)=>i) as k}\n      {#if level>0}\n        <path d={`M${30+(Math.floor(k/2)+.5)*300/2**(level-1)} ${25+(level-1)*58+11} L${30+(k+.5)*300/2**level} ${25+level*58-11}`} stroke=\"#8EA8AE\" strokeWidth=\"1.2\"/>\n      {/if}\n      <circle cx={30+(k+.5)*300/2**level} cy={25+level*58} r=\"11\" fill=\"#83AD99\" fillOpacity=\".3\" stroke=\"#548B75\" strokeWidth=\"1.5\"/>\n      <circle cx={30+(k+.5)*300/2**level} cy={25+level*58} r=\"3.5\" fill=\"#548B75\"/>\n    {/each}\n    <text x=\"4\" y={29+level*58} fontSize=\"10\" fill=\"currentColor\">{level}h</text>\n    <text x=\"351\" y={29+level*58} textAnchor=\"end\" fontSize=\"11\" fill=\"currentColor\">{2**level}개</text>\n  {/each}\n</svg>\n\n| 시간 | 세포 수 |\n|---:|---:|\n| 0시간 | 1 |\n| 1시간 | 2 |\n| 2시간 | 4 |\n| 3시간 | 8 |\n| 4시간 | 16 |\n| 5시간 | 32 |\n| 10시간 | 1,024 |\n\n이를 수식으로 표현하면 다음과 같습니다.\n\n\\[\nN(t)=N_0\\,2^t\n\\]\n\n그런데 이 식을 자연상수 \\(e\\)를 이용해서도 표현할 수 있습니다.\n\n\\[\nN(t)=N_0e^{(\\ln 2)t}\n\\]\n\n여기서 \\(\\ln 2\\approx0.693147\\)입니다.\n\n즉, 자연상수 \\(e\\)를 사용한다고 해서 세포가 반드시 2.718배씩 증가하는 것은 아닙니다.\n\n## 2. 자연상수 e는 언제 나타나는가?\n\n세포 집단의 순간적인 증가량이 현재 세포 수에 비례한다고 가정하면,\n\n\\[\n\\frac{dN}{dt}=rN\n\\]\n\n이 미분방정식의 해는 다음과 같습니다.\n\n\\[\n\\boxed{N(t)=N_0e^{rt}}\n\\]\n\n- \\(N_0\\): 초기 세포 수\n- \\(N(t)\\): 시간 \\(t\\)에서의 세포 수\n- \\(r\\): 상대적 성장률\n- \\(e\\): 자연상수\n- \\(t\\): 경과 시간\n\n여기서 실제 성장 속도를 결정하는 것은 \\(e\\)가 아니라 **성장률 \\(r\\)**입니다.\n\n## 3. 성장률에 따른 세포 수 변화\n\n{@body const [r,setR]=DIL.useState(Math.log(2))}\n{@body const [t,setT]=DIL.useState(5)}\n<card gap={3}>\n  <caption>초기 세포 100개 · 이상적인 연속 성장 모형</caption>\n  <svg viewBox=\"0 0 350 230\" width=\"100%\">\n    {#each [0,.25,.5,.75,1] as k}\n      <path d={`M47 ${190-k*165} H330`} stroke=\"currentColor\" opacity=\".1\"/>\n      <text x=\"41\" y={194-k*165} textAnchor=\"end\" fontSize=\"9\" fill=\"currentColor\">{Math.round(k*100*Math.exp(r*t)).toLocaleString()}</text>\n    {/each}\n    <path d=\"M47 15 V190 H335\" stroke=\"currentColor\" fill=\"none\"/>\n    <path d={`M47 190 ${Array.from({length:151},(_,i)=>`L${47+i/150*283} ${190-165*Math.exp(r*t*(i/150-1))}`).join(\" \")} L330 190 Z`} fill=\"#659C87\" fillOpacity=\".12\"/>\n    <path d={Array.from({length:151},(_,i)=>`${i===0?\"M\":\"L\"}${47+i/150*283} ${190-165*Math.exp(r*t*(i/150-1))}`).join(\" \")} stroke=\"#548B75\" strokeWidth=\"2.8\" fill=\"none\"/>\n    {#each [0,1,2,3,4,5] as k}\n      <text x={47+k/5*283} y=\"207\" textAnchor=\"middle\" fontSize=\"10\" fill=\"currentColor\">{(t*k/5).toFixed(0)}h</text>\n    {/each}\n    <circle cx=\"330\" cy=\"25\" r=\"4\" fill=\"#548B75\"/>\n  </svg>\n  <row align=\"center\">\n    <label>성장률 r (시간⁻¹)</label>\n    <spacer/>\n    **{r.toFixed(3)}**\n  </row>\n  <slider min={0} max={1.5} step={0.01} value={r} onChange={setR}/>\n  <row align=\"center\">\n    <label>경과 시간</label>\n    <spacer/>\n    **{t}시간**\n  </row>\n  <slider min={1} max={10} step={1} value={t} onChange={setT}/>\n  <divider/>\n  <grid columns={2}>\n    <grid-item>\n      <caption>예상 세포 수</caption>\n      <title size=\"2xl\" color=\"default\" tabularNums={true}>{Math.round(100*Math.exp(r*t)).toLocaleString()}개</title>\n    </grid-item>\n    <grid-item>\n      <caption>한 시간당 증가 배율</caption>\n      <title size=\"2xl\" color=\"default\">{Math.exp(r).toFixed(3)}배</title>\n    </grid-item>\n  </grid>\n  <row wrap=\"wrap\">\n    <button variant=\"outline\" size=\"sm\" onClick={()=>setR(Math.log(2))}>2배 성장</button>\n    <button variant=\"outline\" size=\"sm\" onClick={()=>setR(1)}>e배 성장</button>\n    <button variant=\"outline\" size=\"sm\" onClick={()=>setR(Math.log(3))}>3배 성장</button>\n  </row>\n</card>\n\n| 성장률 \\(r\\) (시간⁻¹) | 1시간 후 배율 |\n|---:|---:|\n| 0.1 | 1.105배 |\n| 0.5 | 1.649배 |\n| 0.693147… | 2배 |\n| 1.0 | 2.718배 |\n| 1.098612… | 3배 |\n| 2.0 | 7.389배 |\n\n성장률이 시간당 정확히 1일 때만 한 시간 후에 \\(e\\)배가 됩니다.\n\n## 4. 왜 자연상수를 사용하는가?\n\n핵심은 자연지수함수의 미분에 있습니다.\n\n\\[\n\\frac{d}{dt}e^{rt}=re^{rt}\n\\]\n\n세포가 많아지면 분열할 수 있는 세포도 많아지고, 그에 따라 전체 증가량도 커집니다.\n\n<box gap={2}>\n  <svg viewBox=\"0 0 340 165\" width=\"100%\">\n    {#each [0,1,2] as k}\n      {#each Array.from({length:Math.pow(2,k+1)},(_,i)=>i) as j}\n        <circle cx={20+k*115+(j%4)*20} cy={35+Math.floor(j/4)*23} r=\"7\" fill=\"#83AD99\" fillOpacity=\".45\" stroke=\"#548B75\"/>\n      {/each}\n    {/each}\n    <path d=\"M83 46 H119 M112 40 L119 46 L112 52 M198 46 H234 M227 40 L234 46 L227 52\" stroke=\"currentColor\" fill=\"none\" opacity=\".6\"/>\n    <text x=\"30\" y=\"105\" fontSize=\"13\" textAnchor=\"middle\" fill=\"currentColor\">2개</text>\n    <text x=\"165\" y=\"105\" fontSize=\"13\" textAnchor=\"middle\" fill=\"currentColor\">4개</text>\n    <text x=\"280\" y=\"105\" fontSize=\"13\" textAnchor=\"middle\" fill=\"currentColor\">8개</text>\n    <text x=\"30\" y=\"127\" fontSize=\"11\" textAnchor=\"middle\" fill=\"#548B75\">+2</text>\n    <text x=\"165\" y=\"127\" fontSize=\"11\" textAnchor=\"middle\" fill=\"#548B75\">+4</text>\n    <text x=\"280\" y=\"127\" fontSize=\"11\" textAnchor=\"middle\" fill=\"#548B75\">+8</text>\n    <text x=\"170\" y=\"155\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">현재의 양이 클수록 증가량도 커진다</text>\n  </svg>\n</box>\n\n이러한 자기 자신에 비례하는 변화의 법칙을 표현할 때 자연상수 \\(e\\)가 등장합니다.\n\n## 5. 실제 자연에서의 세포 성장\n\n실제 세포는 영양분, 공간, 온도 등의 제약을 받기 때문에 무한히 지수적으로 증가하지는 않습니다.\n\n<Chart content={{\"chartType\":\"line\",\"xKey\":\"t\",\"series\":[{\"dataKey\":\"exp\",\"label\":\"이상적인 지수 성장\"},{\"dataKey\":\"logistic\",\"label\":\"자원 제약이 있는 성장\"}],\"data\":[{\"t\":0,\"exp\":10,\"logistic\":10},{\"t\":1,\"exp\":16,\"logistic\":16},{\"t\":2,\"exp\":27,\"logistic\":25},{\"t\":3,\"exp\":45,\"logistic\":38},{\"t\":4,\"exp\":74,\"logistic\":54},{\"t\":5,\"exp\":122,\"logistic\":70},{\"t\":6,\"exp\":201,\"logistic\":82},{\"t\":7,\"exp\":331,\"logistic\":91},{\"t\":8,\"exp\":546,\"logistic\":95}]}}/>\n\n자원에 제약이 있는 집단의 성장은 로지스틱 성장(Logistic growth)이라는 수학적 모형으로 설명하기도 합니다. 위 그래프는 실제 측정값이 아닌 설명용 모형입니다.\n\n---\n\n## 자연상수의 본질\n\n세미나에서는 다음과 같이 설명하면 이해하기 쉬울 것 같습니다.\n\n> 원주율 \\(\\pi\\)는 원의 크기와 관계없이 나타나는 기하학적 상수이고, 자연상수 \\(e\\)는 현재의 양에 비례하여 연속적으로 변화하는 현상에서 등장하는 수학적 상수입니다.\n\n| 상수 | 핵심 의미 |\n|---|---|\n| \\(\\pi\\) | 공간과 주기성의 질서 |\n| \\(e\\) | 연속적인 변화의 질서 |\n| \\(\\ln\\) | 상대적 변화의 측정 |\n| \\(i\\) | 회전과 위상의 표현 |\n\n**자연상수는 자연이 2.718배씩 성장한다는 의미가 아니라, 자연의 연속적인 성장과 감소를 표현하는 가장 기본적인 수학적 언어입니다.**",
+   "images": {},
+   "time": 1795576585.023973
+  },
+  {
+   "role": "user",
+   "text": "황금비율의 의미는?",
+   "images": {},
+   "time": 1795576728.035
+  },
+  {
+   "role": "assistant",
+   "text": "**황금비율(Golden Ratio)**은 전체와 부분 사이에 동일한 비례 관계가 반복되는 특별한 수학적 비율입니다. 그리스 문자 \\(\\varphi\\)(파이, phi)로 표현합니다.\n\n\\[\n\\boxed{\\varphi=\\frac{1+\\sqrt{5}}{2}=1.618033988749895\\cdots}\n\\]\n\n원주율 \\(\\pi\\)가 원과 회전의 질서를, 자연상수 \\(e\\)가 연속적인 변화의 질서를 설명한다면, 황금비율 \\(\\varphi\\)는 **부분과 전체의 비례 및 자기유사성(Self-similarity)**을 설명하는 대표적인 수입니다.\n\n## 1. 황금비율의 본질\n\n하나의 선분을 긴 부분 \\(a\\)와 짧은 부분 \\(b\\)로 나누어 보겠습니다.\n\n<box border radius=\"lg\" padding={3} gap={3}>\n  <svg viewBox=\"0 0 340 160\" width=\"100%\">\n    <path d=\"M20 30 V20 H320 V30\" stroke=\"currentColor\" strokeWidth=\"1.2\" fill=\"none\"/>\n    <text x=\"170\" y=\"13\" fontSize=\"14\" textAnchor=\"middle\" fill=\"currentColor\">a + b</text>\n    <rect x=\"20\" y=\"46\" width=\"185.41\" height=\"35\" rx=\"2\" fill=\"#568D9E\"/>\n    <rect x=\"205.41\" y=\"46\" width=\"114.59\" height=\"35\" rx=\"2\" fill=\"#D3A16A\"/>\n    <text x=\"112.7\" y=\"69\" fontSize=\"16\" textAnchor=\"middle\" fill=\"#FFFFFF\">a</text>\n    <text x=\"262.7\" y=\"69\" fontSize=\"16\" textAnchor=\"middle\" fill=\"#FFFFFF\">b</text>\n    <path d=\"M20 94 V104 H205.41 V94 M205.41 94 V104 H320 V94\" stroke=\"currentColor\" fill=\"none\"/>\n    <text x=\"112.7\" y=\"124\" textAnchor=\"middle\" fontSize=\"14\" fill=\"#568D9E\">61.803%</text>\n    <text x=\"262.7\" y=\"124\" textAnchor=\"middle\" fontSize=\"14\" fill=\"#C18A50\">38.197%</text>\n  </svg>\n  <math block={true} value=\"\\\\frac{a+b}{a}=\\\\frac{a}{b}=\\\\varphi\"/>\n</box>\n\n황금비율은 다음 두 비율이 같아지는 지점입니다.\n\n- 전체 길이와 긴 부분의 비율\n- 긴 부분과 짧은 부분의 비율\n\n즉, **전체 속에서 발견되는 비례가 부분 속에서도 동일하게 나타나는 것**입니다.\n\n## 2. 왜 1.618이라는 수가 나올까?\n\n짧은 부분의 길이를 1, 긴 부분의 길이를 \\(x\\)라고 하면,\n\n\\[\n\\frac{x+1}{x}=\\frac{x}{1}\n\\]\n\n이를 정리하면,\n\n\\[\nx^2=x+1\n\\]\n\n이 방정식의 양의 해가 바로 황금비율입니다.\n\n\\[\nx=\\frac{1+\\sqrt{5}}{2}\n\\]\n\n황금비율은 인간이 아름답다고 생각하는 특정 숫자를 임의로 선택한 것이 아닙니다. 특정한 비례 조건을 만족시키는 과정에서 필연적으로 등장하는 수입니다.\n\n## 3. 황금사각형과 자기유사성\n\n<box border radius=\"lg\" padding={3} gap={2}>\n  <svg viewBox=\"0 0 360 240\" width=\"100%\">\n    <rect x=\"18\" y=\"18\" width=\"323.6\" height=\"200\" fill=\"#D2A26C\" fillOpacity=\".07\" stroke=\"currentColor\" strokeWidth=\"1.5\"/>\n    <rect x=\"18\" y=\"18\" width=\"200\" height=\"200\" fill=\"#548FA4\" fillOpacity=\".14\" stroke=\"currentColor\" strokeWidth=\"1\"/>\n    <rect x=\"218\" y=\"18\" width=\"123.6\" height=\"123.6\" fill=\"#D2A26C\" fillOpacity=\".25\" stroke=\"currentColor\"/>\n    <rect x=\"265.2\" y=\"141.6\" width=\"76.4\" height=\"76.4\" fill=\"#548FA4\" fillOpacity=\".19\" stroke=\"currentColor\"/>\n    <rect x=\"218\" y=\"170.8\" width=\"47.2\" height=\"47.2\" fill=\"#D2A26C\" fillOpacity=\".3\" stroke=\"currentColor\"/>\n    <rect x=\"218\" y=\"141.6\" width=\"29.2\" height=\"29.2\" fill=\"#548FA4\" fillOpacity=\".25\" stroke=\"currentColor\"/>\n    <rect x=\"247.2\" y=\"141.6\" width=\"18\" height=\"18\" fill=\"#D2A26C\" fillOpacity=\".3\" stroke=\"currentColor\"/>\n    <path d=\"M18 218 A200 200 0 0 1 218 18 A123.6 123.6 0 0 1 341.6 141.6 A76.4 76.4 0 0 1 265.2 218 A47.2 47.2 0 0 1 218 170.8 A29.2 29.2 0 0 1 247.2 141.6 A18 18 0 0 1 265.2 159.6\" fill=\"none\" stroke=\"#C18447\" strokeWidth=\"2.5\"/>\n    <text x=\"118\" y=\"120\" fontSize=\"19\" textAnchor=\"middle\" fill=\"currentColor\">1 × 1</text>\n    <text x=\"280\" y=\"78\" fontSize=\"12\" textAnchor=\"middle\" fill=\"currentColor\">0.618</text>\n  </svg>\n  <caption>황금사각형의 반복적인 분할과 나선의 근사 표현</caption>\n</box>\n\n가로와 세로의 비율이 1.618:1인 사각형에서 정사각형을 제거하면, 남은 사각형도 황금사각형이 됩니다.\n\n이 과정을 무한히 반복할 수 있습니다.\n\n\\[\n\\varphi=1+\\frac{1}{\\varphi}\n\\]\n\n이러한 성질을 자기유사성이라고 합니다. 크기는 달라지지만 형태와 비례 관계는 유지됩니다.\n\n## 4. 피보나치 수열과 황금비율\n\n13세기 수학자 피보나치가 유럽에 소개한 수열에서도 황금비율이 나타납니다.\n\n\\[\n1,\\;1,\\;2,\\;3,\\;5,\\;8,\\;13,\\;21,\\;34,\\;55,\\cdots\n\\]\n\n앞의 두 수를 더하면 다음 수가 되는 단순한 규칙입니다.\n\n그런데 연속된 두 수의 비율을 계산하면 놀라운 결과가 나타납니다.\n\n<Chart content={{\"chartType\":\"line\",\"xKey\":\"pair\",\"series\":[{\"dataKey\":\"ratio\",\"label\":\"피보나치 수의 비율\"},{\"dataKey\":\"phi\",\"label\":\"황금비율\"}],\"data\":[{\"pair\":\"2/1\",\"ratio\":2,\"phi\":1.618034},{\"pair\":\"3/2\",\"ratio\":1.5,\"phi\":1.618034},{\"pair\":\"5/3\",\"ratio\":1.666667,\"phi\":1.618034},{\"pair\":\"8/5\",\"ratio\":1.6,\"phi\":1.618034},{\"pair\":\"13/8\",\"ratio\":1.625,\"phi\":1.618034},{\"pair\":\"21/13\",\"ratio\":1.615385,\"phi\":1.618034},{\"pair\":\"34/21\",\"ratio\":1.619048,\"phi\":1.618034},{\"pair\":\"55/34\",\"ratio\":1.617647,\"phi\":1.618034},{\"pair\":\"89/55\",\"ratio\":1.618182,\"phi\":1.618034},{\"pair\":\"144/89\",\"ratio\":1.617978,\"phi\":1.618034}]}}/>\n\n\\[\n\\lim_{n\\to\\infty}\\frac{F_{n+1}}{F_n}=\\varphi\n\\]\n\n단순한 덧셈의 반복에서 무리수인 황금비율이 등장합니다.\n\n## 5. 자연은 왜 황금비율을 사용하는가?\n\n<grid columns={2} gap={3}>\n  <grid-item>\n    <AsyncImage query=\"sunflower seed head spiral phyllotaxis macro botanical photography\" aspectRatio=\"4:3\"/>\n    **해바라기**\n    <caption>씨앗의 나선형 배열</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"pine cone spiral pattern top view botanical macro photography\" aspectRatio=\"4:3\"/>\n    **솔방울**\n    <caption>서로 다른 방향의 나선 구조</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"succulent aloe polyphylla spiral plant top view natural photography\" aspectRatio=\"4:3\"/>\n    **식물의 잎**\n    <caption>잎의 중첩을 줄이는 배열</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"romanesco broccoli fractal spiral macro photography\" aspectRatio=\"4:3\"/>\n    **로마네스코**\n    <caption>나선과 자기유사적 성장 구조</caption>\n  </grid-item>\n</grid>\n\n일부 식물에서는 새로운 잎이나 씨앗이 생길 때 이전 위치에서 약 137.5° 회전하는 패턴이 나타납니다.\n\n이를 **황금각(Golden Angle)**이라고 합니다.\n\n\\[\n\\theta=\\frac{360^\\circ}{\\varphi^2}\n\\approx137.507764^\\circ\n\\]\n\n{@body const [angle,setAngle]=DIL.useState(137.507764)}\n{@body const [count,setCount]=DIL.useState(220)}\n<card gap={3}>\n  <title size=\"md\">식물의 성장과 황금각 실험</title>\n  <svg viewBox=\"0 0 340 340\" width=\"100%\">\n    {#each Array.from({length:count},(_,i)=>i) as k}\n      <circle cx={170+148*Math.sqrt(k/500)*Math.cos(k*angle*Math.PI/180)} cy={170+148*Math.sqrt(k/500)*Math.sin(k*angle*Math.PI/180)} r={2.5+1.4*Math.sqrt(k/500)} fill={k%2===0?\"#BD964E\":\"#8B9C58\"} opacity=\".9\"/>\n    {/each}\n  </svg>\n  <row align=\"center\">\n    <label>회전 각도</label>\n    <spacer/>\n    <title size=\"lg\" color=\"default\">{angle.toFixed(4)}°</title>\n  </row>\n  <slider min={120} max={150} step={0.01} value={angle} onChange={setAngle}/>\n  <row align=\"center\">\n    <label>씨앗의 개수</label>\n    <spacer/>\n    **{count}개**\n  </row>\n  <slider min={20} max={500} step={1} value={count} onChange={setCount}/>\n  <row wrap=\"wrap\">\n    <button size=\"sm\" variant=\"outline\" onClick={()=>setAngle(120)}>120°</button>\n    <button size=\"sm\" variant=\"outline\" onClick={()=>setAngle(135)}>135°</button>\n    <button size=\"sm\" variant=\"outline\" onClick={()=>setAngle(137.507764)}>황금각</button>\n    <button size=\"sm\" variant=\"outline\" onClick={()=>setAngle(140)}>140°</button>\n  </row>\n  <caption>각도를 변경해 보세요. 황금각에서는 씨앗이 특정 방향에 반복적으로 몰리지 않고 비교적 고르게 분포합니다. 실제 식물의 성장을 단순화한 수학적 모형입니다.</caption>\n</card>\n\n식물이 수학을 알고 있는 것은 아닙니다. 식물의 성장 과정과 물리적·생물학적 상호작용에서 이러한 배열이 형성될 수 있습니다.\n\n모든 식물이 황금비율을 따르는 것은 아닙니다.\n\n## 6. 예술과 사진에서의 황금비율\n\n<grid columns={2} gap={3}>\n  <grid-item>\n    <AsyncImage query=\"Leonardo da Vinci Vitruvian Man original drawing parchment\" aspectRatio=\"4:5\" fit=\"contain\"/>\n    **인체와 비례**\n    <caption>르네상스 시대의 인체 비례 연구</caption>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"minimalist fine art landscape photography golden ratio composition solitary tree negative space\" aspectRatio=\"4:5\"/>\n    **사진과 구도**\n    <caption>피사체의 배치와 여백의 균형</caption>\n  </grid-item>\n</grid>\n\n사진에서 황금비율은 피사체와 여백의 관계를 구성하는 하나의 방법이 될 수 있습니다.\n\n<svg viewBox=\"0 0 360 165\" width=\"100%\">\n  {#each [0,1] as k}\n    <rect x={5+k*180} y=\"8\" width=\"170\" height=\"113\" fill=\"#829D9B\" fillOpacity=\".1\" stroke=\"currentColor\" opacity=\".8\"/>\n    <path d={`M${5+k*180} 87 H${175+k*180}`} stroke=\"#829D9B\"/>\n    <path d={`M${5+k*180+(k===0?170/3:170*.381966)} 8 V121 M${5+k*180+(k===0?170*2/3:170*.618034)} 8 V121 M${5+k*180} ${8+113*(k===0?1/3:.381966)} H${175+k*180} M${5+k*180} ${8+113*(k===0?2/3:.618034)} H${175+k*180}`} stroke=\"#BC9158\" strokeDasharray=\"4 3\" fill=\"none\"/>\n    <path d={`M${5+k*180+(k===0?170*2/3:170*.618034)} 58 V88`} stroke=\"#527D69\" strokeWidth=\"3\"/>\n    <circle cx={5+k*180+(k===0?170*2/3:170*.618034)} cy=\"54\" r=\"15\" fill=\"#527D69\" fillOpacity=\".8\"/>\n  {/each}\n  <text x=\"90\" y=\"143\" fontSize=\"13\" textAnchor=\"middle\" fill=\"currentColor\">삼분할 구도</text>\n  <text x=\"270\" y=\"143\" fontSize=\"13\" textAnchor=\"middle\" fill=\"currentColor\">황금비율 구도</text>\n  <text x=\"90\" y=\"159\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">33.3% / 66.7%</text>\n  <text x=\"270\" y=\"159\" fontSize=\"10\" textAnchor=\"middle\" fill=\"currentColor\">38.2% / 61.8%</text>\n</svg>\n\n그러나 황금비율이 반드시 아름다움을 보장하는 것은 아닙니다. 파르테논 신전, 모나리자, 인체, 앵무조개 등이 정확히 황금비율을 따른다는 대중적인 주장도 상당 부분 과장되어 있습니다.\n\n예술에서 비례는 표현의 도구이지 아름다움의 절대적인 법칙은 아닙니다.\n\n## 7. 황금비율과 자연상수의 관계\n\n황금비율은 로그나선(Logarithmic Spiral)을 통해 자연상수 \\(e\\), 자연로그 \\(\\ln\\), 원주율 \\(\\pi\\)와도 연결됩니다.\n\n<box border radius=\"lg\" padding={3}>\n  <svg viewBox=\"0 0 340 280\" width=\"100%\">\n    {#each [30,60,90,120] as r}\n      <circle cx=\"170\" cy=\"140\" r={r} stroke=\"currentColor\" opacity=\".08\" fill=\"none\"/>\n    {/each}\n    <path d=\"M20 140 H320 M170 10 V270\" stroke=\"currentColor\" opacity=\".15\"/>\n    <path d={Array.from({length:650},(_,k)=>{const t=-18+k/649*21.2;const r=46*Math.exp(2*Math.log((1+Math.sqrt(5))/2)/Math.PI*t);return `${k===0?\"M\":\"L\"}${170+r*Math.cos(t)} ${140-r*Math.sin(t)}`}).join(\" \")} stroke=\"#B98950\" strokeWidth=\"2.5\" fill=\"none\"/>\n    <circle cx=\"170\" cy=\"140\" r=\"2.5\" fill=\"currentColor\"/>\n  </svg>\n  <math block={true} value=\"r(\\\\theta)=r_0e^{\\\\frac{2\\\\ln\\\\varphi}{\\\\pi}\\\\theta}\"/>\n  <caption textAlign=\"center\">황금나선 (Golden Spiral)</caption>\n</box>\n\n황금나선은 90° 회전할 때마다 중심으로부터의 거리가 \\(\\varphi\\)배 증가하는 특별한 로그나선입니다.\n\n하나의 수식 속에 성장, 회전, 비례를 설명하는 수학적 상수들이 함께 등장합니다.\n\n## 8. 인문학적 관점에서 바라본 황금비율\n\n지금까지 세미나에서 다룬 수들을 의미 중심으로 정리하면 다음과 같습니다.\n\n| 수 | 수학적 의미 | 인문학적 해석 |\n|---|---|---|\n| \\(0\\) | 덧셈의 항등원 | 없음과 존재 |\n| \\(\\pi\\) | 원주와 지름의 비율 | 공간과 순환 |\n| \\(e\\) | 연속적인 지수 변화 | 성장과 변화 |\n| \\(\\ln\\) | 상대적 변화의 누적 | 변화의 이해 |\n| \\(\\varphi\\) | 자기유사적 비례 | 부분과 전체의 조화 |\n| \\(i\\) | 복소수와 회전 | 상상력과 차원의 확장 |\n| \\(\\infty\\) | 무한의 개념 | 인간 인식의 한계와 가능성 |\n\n황금비율에서 가장 흥미로운 것은 1.618이라는 숫자 자체보다 **부분과 전체가 동일한 관계를 공유한다는 사실**입니다.\n\n세미나에서는 다음과 같은 질문으로 청중과 이야기를 나누면 좋겠습니다.\n\n> 자연이 아름다운 것은 그 안에 수학적 질서가 존재하기 때문일까요?\n>\n> 아니면 인간이 자연 속에서 질서를 발견할 때 아름다움을 느끼는 것일까요?\n\n황금비율은 수학과 자연, 예술과 인간의 미적 감각을 연결하여 생각해 볼 수 있는 좋은 출발점입니다.\n\n---\n\nIf you want, I can:\n\n- 성장률과 세포 수 변화 더 설명하기\n- 성장률 슬라이더 인터랙션 활용법 요청\n- 자연상수 e와 지수함수 관계 심화 질문",
+   "images": {
+    "4220": [
+     {
+      "source": "https://commons.wikimedia.org/wiki/File%3AFibonacci_spiral.jpg",
+      "src": "img/9b6ccefe8ae808e1.jpg"
+     }
+    ],
+    "4407": [
+     {
+      "source": "https://media.gettyimages.com/id/585046436/photo/pine-cone-from-above-on-black-background.jpg?b=1&c=Kf6_iod7_XxnVaAyffzTlNU1U3rNG9TsHzpjUE81wVU%3D&k=20&s=612x612&w=0",
+      "src": "img/bd262cf9088a5ded.jpg"
+     }
+    ],
+    "4593": [
+     {
+      "source": "https://www.pbssocal.org/redefine/is-that-a-cactus-a-guide-to-identifying-cacti-and-their-look-alikes",
+      "src": "img/781a24e14444ed88.jpg"
+     }
+    ],
+    "4785": [
+     {
+      "source": "https://www.countrylife.co.uk/nature/fractals-are-everywhere-even-within-the-human-body-our-nervous-system-blood-vessels-and-the-structure-of-our-brain-and-lungs-276897",
+      "src": "img/a76698562303d721.jpg"
+     }
+    ],
+    "6627": [
+     {
+      "source": "https://www.theartnewspaper.com/news/green-light-for-leonardo-s-vitruvian-man-to-go-to-louvre",
+      "src": "img/4c1d0168d427a2b4.jpg"
+     }
+    ],
+    "6829": [
+     {
+      "source": "https://www.1stdibs.com/art/photography/landscape-photography/michael-kenna-one-tree-nakafurano-hokkaido-japan/id-a_93128/",
+      "src": "img/751632100e79826c.jpg"
+     }
+    ]
+   },
+   "time": 1795576729.504855
+  }
+ ],
+ "format": "conversation"
+}

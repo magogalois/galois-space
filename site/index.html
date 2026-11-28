@@ -4,46 +4,182 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Galois Space</title>
+<meta name="description" content="과학, 수학, 인공지능에 대한 질문과 생각을 발표 자료로 정리하는 공간">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="assets/talk.css?v=2">
-<style>
-  .wrap { max-width: 920px; margin: 0 auto; padding: 72px 16px 120px; }
-  .wrap h1 { font-family: var(--serif); font-size: clamp(34px, 6vw, 52px); margin: 6px 0 8px; line-height: 1.2; }
-  .lead { color: var(--muted); margin: 0 0 48px; }
-  .list { display: grid; gap: 16px; }
-  .talk { display: block; text-decoration: none; color: var(--ink); background: var(--paper); border: 1px solid var(--line);
-    border-radius: 16px; padding: 22px 24px; transition: border-color .15s, transform .15s; }
-  .talk:hover { border-color: var(--accent); transform: translateY(-1px); }
-  .talk h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 1.45em; }
-  .talk .sub { color: var(--muted); margin: 0 0 10px; }
-  .talk .meta { font-size: 13px; color: var(--muted); }
-  .empty { color: var(--muted); }
-</style>
+<link rel="stylesheet" href="assets/landing.css?v=1">
 </head>
 <body>
-<div class="wrap">
-  <div class="hero" style="border:0;padding:0;margin:0">
-    <div class="kicker">Galois Space</div>
-    <h1>발표 자료</h1>
-    <p class="lead">세미나와 발표를 준비하며 정리한 자료들</p>
+
+<nav class="nav" id="nav">
+  <a class="logo" href="./">Galois<b>.</b></a>
+  <div class="links">
+    <a href="#featured" class="hide-sm">Featured</a>
+    <a href="#themes">Themes</a>
+    <a href="#talks">Talks</a>
   </div>
-  <div class="list" id="list"><p class="empty">불러오는 중…</p></div>
+  <button id="themeToggle" title="밝게/어둡게" aria-label="테마 전환">◐</button>
+</nav>
+
+<header class="hero">
+  <svg class="hero-art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+    </defs>
+    <g fill="none" stroke="url(#fade)" stroke-width="1">
+      <circle cx="1180" cy="330" r="210" opacity=".45"/>
+      <circle cx="1180" cy="330" r="140" opacity=".25"/>
+      <path d="M940 330 H1420 M1180 90 V570" opacity=".25"/>
+    </g>
+    <line id="radius" x1="1180" y1="330" x2="1328" y2="182" stroke="#ff9f40" stroke-width="1.5"/>
+    <circle id="dot" cx="1328" cy="182" r="5" fill="#ff9f40"/>
+    <path id="wave" fill="none" stroke="#f26d0f" stroke-width="1.5" opacity=".9"/>
+    <path id="wave2" fill="none" stroke="#fff" stroke-width="1" opacity=".18"/>
+  </svg>
+  <div class="hero-inner">
+    <div>
+      <span class="chip"><i></i>Seminars · Notes · Ideas</span>
+      <h1>Questions that<br><em>changed</em> the world</h1>
+    </div>
+    <div>
+      <p class="lede">과학과 수학, 그리고 인공지능.<br>세상을 이해해 온 질문들을 따라가며<br>발표 자료로 정리하는 공간입니다.</p>
+      <div class="btns">
+        <a class="btn primary" href="#talks">발표 자료 보기 <span>→</span></a>
+        <a class="btn ghost" id="latestBtn" href="#featured">최근 자료</a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll">SCROLL ↓</div>
+</header>
+
+<section id="featured">
+  <div class="sec-head reveal">
+    <div><div class="eyebrow">Featured Talk</div><h2>Latest Seminar</h2></div>
+    <p>가장 최근에 정리한 발표 자료입니다. 본문과 수식, 다이어그램, 인터랙티브 시각화를 함께 볼 수 있습니다.</p>
+  </div>
+  <div class="featured reveal" id="featuredBox"></div>
+</section>
+
+<div class="themes-wrap">
+<section id="themes">
+  <div class="sec-head reveal">
+    <div><div class="eyebrow">Themes</div><h2>From Numbers<br>to Intelligence</h2></div>
+    <p>수의 발견에서 오일러 공식, 그리고 인공지능까지. 발표 자료에서 다루는 주요 주제입니다.</p>
+  </div>
+  <ol class="themes reveal" id="themeList"></ol>
+</section>
 </div>
+
+<section id="talks">
+  <div class="sec-head reveal">
+    <div><div class="eyebrow">All Talks</div><h2>Presentations</h2></div>
+    <p>지금까지 정리한 모든 발표 자료입니다.</p>
+  </div>
+  <div class="talk-grid reveal" id="talkGrid"></div>
+</section>
+
+<section class="cta">
+  <div class="eyebrow">Keep Asking</div>
+  <h2>Every discovery began<br>with a <em>question</em>.</h2>
+  <p>인공지능이 답을 만드는 시대, 더 좋은 질문을 하는 사람이 되기 위해.</p>
+  <div class="btns"><a class="btn primary" id="ctaBtn" href="#talks">세미나 노트 읽기 <span>→</span></a></div>
+</section>
+
+<footer>
+  <span>Galois Space © <span id="year"></span></span>
+  <span>galois.magovoice.com</span>
+</footer>
+
 <script>
-fetch("talks.json", { cache: "no-cache" }).then((r) => r.json()).then((talks) => {
-  const list = document.getElementById("list");
-  list.innerHTML = talks.length ? "" : '<p class="empty">아직 등록된 자료가 없습니다.</p>';
-  for (const t of talks) {
-    const a = document.createElement("a");
-    a.className = "talk"; a.href = `talks/${encodeURIComponent(t.slug)}/`;
-    const h = document.createElement("h2"); h.textContent = t.title;
-    const s = document.createElement("p"); s.className = "sub"; s.textContent = t.subtitle;
-    const m = document.createElement("div"); m.className = "meta";
-    m.textContent = `${new Date(t.imported).toLocaleDateString("ko-KR")} · 질문 ${t.questions}개`;
-    a.append(h, s, m); list.appendChild(a);
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  $("year").textContent = new Date().getFullYear();
+
+  // theme
+  try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
+  $("themeToggle").addEventListener("click", () => {
+    const root = document.documentElement;
+    const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    root.dataset.theme = dark ? "light" : "dark";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch {}
+  });
+
+  // nav turns solid after the hero
+  const nav = $("nav"), hero = document.querySelector(".hero");
+  const onScroll = () => nav.classList.toggle("solid", window.scrollY > hero.offsetHeight - 80);
+  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  // hero art: e^{iθ} rotating on the unit circle, tracing a sine wave
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const cx = 1180, cy = 330, r = 210;
+  function draw(t) {
+    const th = t / 2600;
+    const x = cx + r * Math.cos(th), y = cy - r * Math.sin(th);
+    $("radius").setAttribute("x2", x); $("radius").setAttribute("y2", y);
+    $("dot").setAttribute("cx", x); $("dot").setAttribute("cy", y);
+    let d = "", d2 = "";
+    for (let px = 0; px <= 1600; px += 8) {
+      const k = (cx - px) / 140;
+      d += (px ? "L" : "M") + px + " " + (cy - r * 0.55 * Math.sin(th + k)).toFixed(1);
+      d2 += (px ? "L" : "M") + px + " " + (cy + 260 - 40 * Math.sin(th * 1.6 + k * 1.7) - 22 * Math.sin(th * 2.3 + k * 3.1)).toFixed(1);
+    }
+    $("wave").setAttribute("d", d); $("wave2").setAttribute("d", d2);
+    if (!reduce) requestAnimationFrame(draw);
   }
-});
+  requestAnimationFrame(draw);
+
+  // reveal on scroll
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const fmtDate = (s) => new Date(s).toLocaleDateString("ko-KR", { year: "numeric", month: "long", day: "numeric" });
+  const isTheme = (c) => !/^(Part|Prologue|Epilogue)\b|구성|제목|원고|배분/.test(c);
+
+  fetch("talks.json", { cache: "no-cache" }).then((r) => r.json()).then((talks) => {
+    if (!talks.length) { $("featuredBox").append(el("p", null, "아직 등록된 자료가 없습니다.")); return; }
+    const latest = talks[0], href = (t) => `talks/${encodeURIComponent(t.slug)}/`;
+    $("latestBtn").href = href(latest); $("ctaBtn").href = href(latest);
+
+    // featured
+    const card = el("a", "feature-card"); card.href = href(latest);
+    const top = el("div");
+    top.append(el("div", "eyebrow", fmtDate(latest.imported)), el("h3", null, latest.title));
+    const themes = (latest.chapters || []).filter(isTheme);
+    top.append(el("p", null, latest.subtitle || themes.map((c) => c.split(/\s+[—-]\s+/)[0]).join(" · ")));
+    const go = el("div", "go"); go.append("자료 보기 ", el("span", null, "→"));
+    card.append(top, go);
+    const stats = el("div", "stats");
+    for (const [n, label, unit] of [[(latest.chapters || []).length, "챕터", ""], [latest.sections, "섹션", ""], [latest.formulas, "수식", "+"], [latest.images, "이미지", ""]]) {
+      const s = el("div", "stat"); const b = el("b", null, n ?? "–"); if (unit) b.append(el("small", null, unit));
+      s.append(b, el("span", null, label)); stats.append(s);
+    }
+    $("featuredBox").append(card, stats);
+
+    // themes (numbered)
+    const all = [];
+    for (const t of talks) for (const c of (t.chapters || []).filter(isTheme)) all.push({ c, t });
+    all.forEach(({ c, t }, i) => {
+      const li = el("li"), a = el("a"); a.href = href(t);
+      const [main, sub] = c.split(/\s+[—-]\s+/);
+      const title = el("span", "t", main); if (sub) title.append(el("small", null, sub));
+      a.append(el("span", "no", String(i + 1).padStart(2, "0") + "."), title, el("span", "arrow", "→"));
+      li.append(a); $("themeList").append(li);
+    });
+
+    // all talks
+    for (const t of talks) {
+      const a = el("a", "talk-card"); a.href = href(t);
+      a.append(el("div", "date", fmtDate(t.imported)), el("h3", null, t.title), el("p", null, t.subtitle || `챕터 ${(t.chapters || []).length}개 · 섹션 ${t.sections}개`));
+      const tags = el("div", "tags");
+      (t.chapters || []).filter(isTheme).slice(0, 4).forEach((c) => tags.append(el("span", null, c.split(/\s+[—-]\s+|,\s+/)[0])));
+      a.append(tags); $("talkGrid").append(a);
+    }
+    const soon = el("div", "talk-card soon"); soon.append(el("div", null, "다음 발표 자료를 준비하고 있습니다"));
+    $("talkGrid").append(soon);
+  });
+})();
 </script>
 </body>
 </html>

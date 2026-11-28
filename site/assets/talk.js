@@ -26,7 +26,45 @@
     $("content").textContent = "자료를 불러오지 못했습니다: " + e;
   });
 
+  function tocLink(href, cls, text) {
+    const a = document.createElement("a"); a.href = href; a.className = cls; a.textContent = text;
+    $("toc").appendChild(a);
+  }
+
+  function renderDocument(data) {
+    document.title = data.title + " · Galois Space";
+    $("title").textContent = data.title;
+    $("crumb").textContent = data.title;
+    const d = new Date(data.imported);
+    $("meta").textContent = `${data.subtitle ? data.subtitle + " · " : ""}${d.toLocaleDateString("ko-KR")}`;
+    const content = $("content");
+    let hn = 0;
+    data.chapters.forEach((ch, i) => {
+      const sec = document.createElement("section");
+      sec.className = "chapter"; sec.id = ch.id || "c" + (i + 1);
+      const head = document.createElement("header");
+      head.className = "chapter-head";
+      const no = document.createElement("div"); no.className = "chapter-no"; no.textContent = `Chapter ${String(i + 1).padStart(2, "0")}`;
+      const h = document.createElement("h2"); h.className = "chapter-title"; h.textContent = ch.title;
+      head.append(no, h);
+      if (ch.en) { const e = document.createElement("div"); e.className = "chapter-en"; e.textContent = ch.en; head.append(e); }
+      if (ch.subtitle) { const s = document.createElement("p"); s.className = "chapter-sub"; s.textContent = ch.subtitle; head.append(s); }
+      sec.appendChild(head);
+      const body = document.createElement("div"); body.className = "chapter-body";
+      DILRender.renderMessage(ch.text, ch.images, body);
+      sec.appendChild(body);
+      content.appendChild(sec);
+
+      tocLink("#" + sec.id, "q", `${String(i + 1).padStart(2, "0")}. ${ch.title}`);
+      const h1s = body.querySelectorAll(".md > h1");
+      body.querySelectorAll(h1s.length ? ".md > h1" : ".md > h2").forEach((x) => {
+        x.id = "h" + ++hn; tocLink("#" + x.id, "h2", x.textContent);
+      });
+    });
+  }
+
   function render(data) {
+    if (data.format === "document") { renderDocument(data); return watchToc(); }
     document.title = data.title + " · Galois Space";
     $("title").textContent = data.title;
     $("crumb").textContent = data.title;
@@ -64,7 +102,12 @@
       }
     }
 
-    // highlight current section in the TOC
+    watchToc();
+  }
+
+  // highlight current section in the TOC
+  function watchToc() {
+    const toc = $("toc");
     const links = Array.from(toc.querySelectorAll("a"));
     const targets = links.map((a) => document.querySelector(a.getAttribute("href")));
     const io = new IntersectionObserver((ents) => {

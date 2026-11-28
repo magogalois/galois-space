@@ -1,0 +1,83 @@
+{
+  "title": "세상을 바꾼 과학이론 세미나",
+  "subtitle": "자연의 발견에서 인공지능까지, 과학과 수학으로 세상을 이해해 온 이야기",
+  "chapters": [
+    {
+      "id": "science",
+      "title": "세상을 바꾼 과학이론",
+      "en": "Scientific Theories That Changed the World",
+      "subtitle": "자연의 발견에서 인공지능의 탄생까지",
+      "source": "# 세상을 바꾼 과학이론\n*Scientific Theories",
+      "cut_before": "# Part 1.",
+      "cut_from": "# 전체 발표 구성"
+    },
+    {
+      "id": "questions",
+      "title": "세상을 바꾼 질문들",
+      "en": "Questions That Changed the World",
+      "subtitle": "우리는 어떻게 세상을 이해해 왔으며, 앞으로 어떻게 살아갈 것인가?",
+      "source": "# 세상을 바꾼 과학이론\n### 우리는",
+      "cut_before": "# Prologue.",
+      "cut_from": "# 세미나 전체 구성",
+      "drop": [
+        "이 부분에서는 실제 음성 AI의 대화 사례나",
+        "이 질문은 발표자가 먼저 답을 제시하지 않고"
+      ],
+      "replace": [["# 발표 마무리 원고", "# 맺음말"]]
+    },
+    {
+      "id": "numbers",
+      "title": "인류가 발견한 수",
+      "en": "Numbers That Changed the World",
+      "subtitle": "세상을 이해하는 언어",
+      "source": "# 인류가 발견한 수, 세상을 이해하는 언어\n*Numbers That Changed the World*\n\n기존 세미나인",
+      "cut_before": "> 수는 인간이 발명한 것일까요",
+      "cut_from": "기존 발표 자료에는 이 내용을",
+      "replace": [["## 세미나의 마지막 질문", "## 마지막 질문"]]
+    },
+    {
+      "id": "euler",
+      "title": "오일러 공식",
+      "en": "Euler's Formula",
+      "subtitle": "서로 다른 세계를 연결하는 수학",
+      "source": "# 오일러 공식 — 서로 다른 세계를 연결하는 수학\n*Euler's Formula",
+      "cut_before": "오일러 공식은 자연상수, 허수, 삼각함수를",
+      "cut_from": "기존 세미나에는 다음과 같이",
+      "drop": ["인문학적 세미나에서는 공식의 증명보다"],
+      "replace": [["## 세미나 마무리", "## 맺음말"]]
+    },
+    {
+      "id": "more",
+      "title": "수에 대한 네 가지 질문",
+      "en": "Further Questions",
+      "subtitle": "무한소수, 자연로그, 자연상수, 황금비율",
+      "sections": [
+        {
+          "title": "왜 세상에서 많이 쓰이는 수는 무한소수일까?",
+          "source": "아주 흥미로운 수학적·철학적 질문입니다.",
+          "drop": ["이 주제는 기존 「인류가 발견한 수"],
+          "replace": [
+            ["아주 흥미로운 수학적·철학적 질문입니다. ", ""],
+            ["## 8. 세미나에 추가할 인문학적 메시지", "## 8. 유한한 인간과 무한한 세계"]
+          ]
+        },
+        {
+          "title": "자연대수(자연로그)의 의미",
+          "source": "자연대수(自然對數, Natural Logarithm)",
+          "drop": ["기존 세미나에서는 다음과 같이 표현하면"]
+        },
+        {
+          "title": "세포는 2.718배의 속도로 증가할까?",
+          "source": "아닙니다. 세포가 항상 2.718배",
+          "drop": ["세미나에서는 다음과 같이 설명하면"]
+        },
+        {
+          "title": "황금비율의 의미",
+          "source": "**황금비율(Golden Ratio)**",
+          "cut_from": "---\n\nIf you want",
+          "drop": ["세미나에서는 다음과 같은 질문으로"]
+        }
+      ]
+    }
+  ]
+}

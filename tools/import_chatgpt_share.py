@@ -56,17 +56,53 @@ def image_triples(urls: list[str]) -> list[dict]:
     return [t for t in out if t["full"] or t["inline"]]
 
 
+SANDBOX_LINK_LINE = re.compile(r"^[ \t]*\**!?\[[^\]\n]*\]\(sandbox:[^)\n]*\)\**[ \t]*\n?", re.M)
+SANDBOX_BUTTON = re.compile(r"^[ \t]*<button\b[^\n]*sandbox:[^\n]*</button>[ \t]*\n?", re.M)
+ROW_BLOCK = re.compile(r"^[ \t]*<row\b[^\n]*>\n(?:(?![ \t]*</?row\b)[^\n]*\n)*?[ \t]*</row>[ \t]*\n?", re.M)
+FILE_CARD = re.compile(r'<icon name="file[^"]*"|\.(pptx|html|png|pdf|docx|xlsx)\*\*')
+
+
+def strip_sandbox_files(text: str) -> str:
+    """Drop download links, buttons and file cards for files that only exist inside ChatGPT."""
+    text = SANDBOX_LINK_LINE.sub("", text)
+    text = SANDBOX_BUTTON.sub("", text)
+    text = ROW_BLOCK.sub(lambda m: "" if FILE_CARD.search(m.group(0)) else m.group(0), text)
+    return re.sub(r"\n{3,}", "\n\n", text)
+
+
 def write_manifest() -> None:
     """site/talks.json lists every talk for the home page (newest first)."""
     talks = []
     for f in sorted((SITE / "talks").glob("*/data.json")):
         d = json.loads(f.read_text())
+        if d.get("format") == "document":
+            texts = [c["text"] for c in d["chapters"]]
+            talks.append({"slug": f.parent.name, "title": d["title"], "subtitle": d.get("subtitle") or "",
+                          "imported": d["imported"],
+                          "chapters": [c["title"] + (f" — {c['subtitle']}" if c.get("subtitle") else "")
+                                       for c in d["chapters"]],
+                          "sections": sum(len(re.findall(r"^## ", t, re.M)) for t in texts),
+                          "formulas": sum(len(re.findall(r"\\\(|\\\[|<math\b", t)) for t in texts),
+                          "images": sum(len(v) for c in d["chapters"] for v in c["images"].values())})
+            continue
         heads = [m["text"] for m in d["messages"] if m["role"] == "assistant"]
         first = next((re.sub(r"[*_`#]", "", ln).strip() for t in heads for ln in t.splitlines()
                       if ln.startswith("#")), "")
+        chapters = []
+        for t in heads:
+            for ln in t.splitlines():
+                if ln.startswith("# "):
+                    title = re.sub(r"[*_`]", "", ln[2:]).strip()
+                    if title not in chapters:
+                        chapters.append(title)
         talks.append({"slug": f.parent.name, "title": d["title"], "subtitle": first,
                       "imported": d["imported"],
-                      "questions": sum(1 for m in d["messages"] if m["role"] == "user")})
+                      "questions": sum(1 for m in d["messages"] if m["role"] == "user"),
+                      "chapters": chapters,
+                      "sections": sum(len(re.findall(r"^## ", t, re.M)) for t in heads),
+                      "formulas": sum(len(re.findall(r"\\\(|\\\[|<math\b", t)) for t in heads),
+                      "images": sum(len(v) for m in d["messages"] for v in (m.get("images") or {}).values())
+                      + sum(1 for m in d["messages"] if m["role"] == "generated")})
     talks.sort(key=lambda t: t["imported"], reverse=True)
     (SITE / "talks.json").write_text(json.dumps(talks, ensure_ascii=False, indent=1))
 
@@ -131,7 +167,19 @@ def main() -> None:
                 items.append({"name": name, "source": t["source"]})
             images[str(g["start_index"])] = items
 
-        messages.append({"role": role, "text": CITATION.sub("", text), "images": images,
+        clean = CITATION.sub("", text)
+        if role == "assistant":
+            clean = strip_sandbox_files(clean)
+            # image components are keyed by their offset in the original text; re-key them
+            moved, after = {}, 0
+            for k in sorted(images, key=int):
+                tag = text[int(k):int(k) + 300].split(">", 1)[0]
+                pos = clean.find(tag, after)
+                if pos >= 0:
+                    moved[str(pos)] = images[k]
+                    after = pos + 1
+            images = moved
+        messages.append({"role": role, "text": clean, "images": images,
                          "time": msg.get("create_time")})
 
     # ChatGPT streams some answers as a short draft followed by the full answer: keep the full one.
@@ -167,12 +215,18 @@ def main() -> None:
                 del it["name"]
 
     data = {
+        "format": "conversation",
         "title": a.title or conv.get("title"),
         "source": f"https://chatgpt.com/share/{sid}",
         "imported": dt.datetime.now().isoformat(timespec="seconds"),
         "messages": deduped,
     }
-    (out_dir / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    (out_dir / "conversation.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    if (out_dir / "curation.json").exists():
+        from curate_talk import curate  # content-only document
+        curate(a.slug)
+    else:
+        (out_dir / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
 
     page = out_dir / "index.html"
     if not page.exists():

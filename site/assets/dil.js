@@ -298,7 +298,14 @@
         const name = k === "className" ? "class" : KEEP_CASE.has(k) ? k : k.replace(/[A-Z]/g, (c) => "-" + c.toLowerCase());
         el.setAttribute(name, v === true ? "" : String(v));
       }
-      if (tag === "svg") { el.classList.add("dil-svg"); if (!A.width && !A.style) el.setAttribute("width", "100%"); }
+      if (tag === "svg") {
+        el.classList.add("dil-svg");
+        if (!A.style) el.setAttribute("width", "100%");
+        // ChatGPT draws these for a ~360px chat column; keep them near that scale on wide screens.
+        const vb = String(A.viewBox || "").trim().split(/[\s,]+/).map(Number);
+        if (vb.length === 4 && vb[2] > 0) el.style.maxWidth = `${Math.round(vb[2] * 1.6)}px`;
+        el.style.maxHeight = "70vh";
+      }
       renderNodes(n.children, scope, el, { ...ctx, svg: true });
       return el;
     }
