@@ -9,7 +9,9 @@
       "subtitle": "자연의 발견에서 인공지능의 탄생까지",
       "source": "# 세상을 바꾼 과학이론\n*Scientific Theories",
       "cut_before": "# Part 1.",
-      "cut_from": "# 전체 발표 구성"
+      "cut_from": "# 전체 발표 구성",
+      "title_en": "Scientific Theories That Changed the World",
+      "subtitle_en": "From the discovery of nature to the birth of artificial intelligence"
     },
     {
       "id": "questions",
@@ -23,7 +25,14 @@
         "이 부분에서는 실제 음성 AI의 대화 사례나",
         "이 질문은 발표자가 먼저 답을 제시하지 않고"
       ],
-      "replace": [["# 발표 마무리 원고", "# 맺음말"]]
+      "replace": [
+        [
+          "# 발표 마무리 원고",
+          "# 맺음말"
+        ]
+      ],
+      "title_en": "Questions That Changed the World",
+      "subtitle_en": "How have we come to understand the world, and how will we live from here?"
     },
     {
       "id": "numbers",
@@ -33,7 +42,14 @@
       "source": "# 인류가 발견한 수, 세상을 이해하는 언어\n*Numbers That Changed the World*\n\n기존 세미나인",
       "cut_before": "> 수는 인간이 발명한 것일까요",
       "cut_from": "기존 발표 자료에는 이 내용을",
-      "replace": [["## 세미나의 마지막 질문", "## 마지막 질문"]]
+      "replace": [
+        [
+          "## 세미나의 마지막 질문",
+          "## 마지막 질문"
+        ]
+      ],
+      "title_en": "Numbers That Changed the World",
+      "subtitle_en": "The language for understanding the world"
     },
     {
       "id": "euler",
@@ -43,8 +59,17 @@
       "source": "# 오일러 공식 — 서로 다른 세계를 연결하는 수학\n*Euler's Formula",
       "cut_before": "오일러 공식은 자연상수, 허수, 삼각함수를",
       "cut_from": "기존 세미나에는 다음과 같이",
-      "drop": ["인문학적 세미나에서는 공식의 증명보다"],
-      "replace": [["## 세미나 마무리", "## 맺음말"]]
+      "drop": [
+        "인문학적 세미나에서는 공식의 증명보다"
+      ],
+      "replace": [
+        [
+          "## 세미나 마무리",
+          "## 맺음말"
+        ]
+      ],
+      "title_en": "Euler's Formula",
+      "subtitle_en": "The mathematics that connects different worlds"
     },
     {
       "id": "more",
@@ -55,29 +80,47 @@
         {
           "title": "왜 세상에서 많이 쓰이는 수는 무한소수일까?",
           "source": "아주 흥미로운 수학적·철학적 질문입니다.",
-          "drop": ["이 주제는 기존 「인류가 발견한 수"],
+          "drop": [
+            "이 주제는 기존 「인류가 발견한 수"
+          ],
           "replace": [
-            ["아주 흥미로운 수학적·철학적 질문입니다. ", ""],
-            ["## 8. 세미나에 추가할 인문학적 메시지", "## 8. 유한한 인간과 무한한 세계"]
+            [
+              "아주 흥미로운 수학적·철학적 질문입니다. ",
+              ""
+            ],
+            [
+              "## 8. 세미나에 추가할 인문학적 메시지",
+              "## 8. 유한한 인간과 무한한 세계"
+            ]
           ]
         },
         {
           "title": "자연대수(자연로그)의 의미",
           "source": "자연대수(自然對數, Natural Logarithm)",
-          "drop": ["기존 세미나에서는 다음과 같이 표현하면"]
+          "drop": [
+            "기존 세미나에서는 다음과 같이 표현하면"
+          ]
         },
         {
           "title": "세포는 2.718배의 속도로 증가할까?",
           "source": "아닙니다. 세포가 항상 2.718배",
-          "drop": ["세미나에서는 다음과 같이 설명하면"]
+          "drop": [
+            "세미나에서는 다음과 같이 설명하면"
+          ]
         },
         {
           "title": "황금비율의 의미",
           "source": "**황금비율(Golden Ratio)**",
           "cut_from": "---\n\nIf you want",
-          "drop": ["세미나에서는 다음과 같은 질문으로"]
+          "drop": [
+            "세미나에서는 다음과 같은 질문으로"
+          ]
         }
-      ]
+      ],
+      "title_en": "Four Questions About Numbers",
+      "subtitle_en": "Infinite decimals, the natural logarithm, Euler's number, and the golden ratio"
     }
-  ]
+  ],
+  "title_en": "Science Theories That Changed the World — Seminar",
+  "subtitle_en": "From discovering nature to artificial intelligence: how science and mathematics taught us to understand the world"
 }

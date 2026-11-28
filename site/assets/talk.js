@@ -2,14 +2,20 @@
   "use strict";
   const $ = (id) => document.getElementById(id);
 
-  // theme toggle (remembered per browser)
-  try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
-  $("themeToggle").addEventListener("click", () => {
-    const dark = document.documentElement.dataset.theme
-      ? document.documentElement.dataset.theme === "dark"
-      : matchMedia("(prefers-color-scheme: dark)").matches;
-    document.documentElement.dataset.theme = dark ? "light" : "dark";
-    try { localStorage.setItem("theme", document.documentElement.dataset.theme); } catch {}
+  const T = I18N.t;
+  $("tocToggle").textContent = T("doc.toc");
+  $("toc").querySelector("h4").textContent = T("doc.toc");
+
+  // charts read colors when drawn; refresh them when the theme changes
+  window.addEventListener("themechange", () => {
+    if (!window.Chart) return;
+    const css = getComputedStyle(document.documentElement);
+    const ink = css.getPropertyValue("--muted").trim(), grid = css.getPropertyValue("--line").trim();
+    Object.values(Chart.instances || {}).forEach((c) => {
+      for (const ax of Object.values(c.options.scales || {})) { ax.ticks.color = ink; ax.grid.color = grid; }
+      if (c.options.plugins?.legend?.labels) c.options.plugins.legend.labels.color = ink;
+      c.update("none");
+    });
   });
   $("tocToggle").addEventListener("click", () => document.body.classList.toggle("toc-open"));
   $("toc").addEventListener("click", (e) => { if (e.target.tagName === "A") document.body.classList.remove("toc-open"); });
@@ -17,13 +23,14 @@
   const zoom = $("zoom");
   window.addEventListener("dil:zoom", (e) => {
     zoom.querySelector("img").src = e.detail.src;
-    const a = zoom.querySelector("a"); a.href = e.detail.source || "#"; a.textContent = e.detail.source ? "출처: " + e.detail.source : "";
+    const a = zoom.querySelector("a"); a.href = e.detail.source || "#"; a.textContent = e.detail.source ? (I18N.lang === "en" ? "Source: " : "출처: ") + e.detail.source : "";
     zoom.classList.add("on");
   });
   zoom.addEventListener("click", (e) => { if (e.target.tagName !== "A") zoom.classList.remove("on"); });
 
-  fetch("data.json", { cache: "no-cache" }).then((r) => r.json()).then(render).catch((e) => {
-    $("content").textContent = "자료를 불러오지 못했습니다: " + e;
+  const load = (f) => fetch(f, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  (I18N.lang === "en" ? load("data.en.json").catch(() => load("data.json")) : load("data.json")).then(render).catch((e) => {
+    $("content").textContent = T("doc.load.fail") + e;
   });
 
   function tocLink(href, cls, text) {
@@ -36,7 +43,8 @@
     $("title").textContent = data.title;
     $("crumb").textContent = data.title;
     const d = new Date(data.imported);
-    $("meta").textContent = `${data.subtitle ? data.subtitle + " · " : ""}${d.toLocaleDateString("ko-KR")}`;
+    $("meta").textContent = `${data.subtitle ? data.subtitle + " · " : ""}${I18N.date(d)}`;
+    $("kicker").textContent = data.part === "ai" ? `AI · ${data.en || "Document"}` : "Seminar";
     const content = $("content");
     let hn = 0;
     data.chapters.forEach((ch, i) => {
@@ -44,11 +52,16 @@
       sec.className = "chapter"; sec.id = ch.id || "c" + (i + 1);
       const head = document.createElement("header");
       head.className = "chapter-head";
-      const no = document.createElement("div"); no.className = "chapter-no"; no.textContent = `Chapter ${String(i + 1).padStart(2, "0")}`;
+      const no = document.createElement("div"); no.className = "chapter-no"; no.textContent = `${T("doc.chapter")} ${String(i + 1).padStart(2, "0")}`;
       const h = document.createElement("h2"); h.className = "chapter-title"; h.textContent = ch.title;
       head.append(no, h);
-      if (ch.en) { const e = document.createElement("div"); e.className = "chapter-en"; e.textContent = ch.en; head.append(e); }
+      if (ch.en && I18N.lang !== "en") { const e = document.createElement("div"); e.className = "chapter-en"; e.textContent = ch.en; head.append(e); }
       if (ch.subtitle) { const s = document.createElement("p"); s.className = "chapter-sub"; s.textContent = ch.subtitle; head.append(s); }
+      if (ch.source) {
+        const s = document.createElement("a"); s.className = "chapter-src"; s.href = ch.source; s.target = "_blank"; s.rel = "noopener";
+        try { s.textContent = "원문 · " + new URL(ch.source).hostname; } catch { s.textContent = "원문"; }
+        head.append(s);
+      }
       sec.appendChild(head);
       const body = document.createElement("div"); body.className = "chapter-body";
       DILRender.renderMessage(ch.text, ch.images, body);
