@@ -70,17 +70,30 @@ def strip_sandbox_files(text: str) -> str:
     return re.sub(r"\n{3,}", "\n\n", text)
 
 
+def english_fields(folder):
+    f = folder / "data.en.json"
+    if not f.exists():
+        return {}
+    e = json.loads(f.read_text())
+    return {"title_en": e["title"], "subtitle_en": e.get("subtitle") or "",
+            "chapters_en": [c["title"] + (f" — {c['subtitle']}" if c.get("subtitle") else "") for c in e["chapters"]]}
+
+
 def write_manifest() -> None:
     """site/talks.json lists every talk for the home page (newest first)."""
     talks = []
-    for f in sorted((SITE / "talks").glob("*/data.json")):
+    for f in sorted([*(SITE / "talks").glob("*/data.json"), *(SITE / "ai").glob("*/data.json")]):
         d = json.loads(f.read_text())
+        where = {"path": f.parent.relative_to(SITE).as_posix() + "/"}
         if d.get("format") == "document":
             texts = [c["text"] for c in d["chapters"]]
-            talks.append({"slug": f.parent.name, "title": d["title"], "subtitle": d.get("subtitle") or "",
+            talks.append(where | {"part": d.get("part", "seminar"), "en": d.get("en"),
+                          "slug": f.parent.name, "title": d["title"], "subtitle": d.get("subtitle") or "",
                           "imported": d["imported"],
                           "chapters": [c["title"] + (f" — {c['subtitle']}" if c.get("subtitle") else "")
                                        for c in d["chapters"]],
+                          "chapterIds": [c.get("id") for c in d["chapters"]],
+                          **english_fields(f.parent),
                           "sections": sum(len(re.findall(r"^## ", t, re.M)) for t in texts),
                           "formulas": sum(len(re.findall(r"\\\(|\\\[|<math\b", t)) for t in texts),
                           "images": sum(len(v) for c in d["chapters"] for v in c["images"].values())})
@@ -95,7 +108,7 @@ def write_manifest() -> None:
                     title = re.sub(r"[*_`]", "", ln[2:]).strip()
                     if title not in chapters:
                         chapters.append(title)
-        talks.append({"slug": f.parent.name, "title": d["title"], "subtitle": first,
+        talks.append(where | {"part": "seminar", "slug": f.parent.name, "title": d["title"], "subtitle": first,
                       "imported": d["imported"],
                       "questions": sum(1 for m in d["messages"] if m["role"] == "user"),
                       "chapters": chapters,

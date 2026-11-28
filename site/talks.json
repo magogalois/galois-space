@@ -1,5 +1,37 @@
 [
  {
+  "path": "ai/signal-processing/",
+  "part": "ai",
+  "en": "Signal Processing",
+  "slug": "signal-processing",
+  "title": "신호처리",
+  "subtitle": "음성 AI를 이해하기 위한 신호처리의 기초",
+  "imported": "2026-11-28T14:09:59",
+  "chapters": [
+   "음성신호 — 소리가 디지털 숫자가 되기까지",
+   "음성신호 처리 — 디지털 음성에서 AI가 쓰는 특징을 뽑아내기까지",
+   "FFT — 복잡한 신호를 주파수 성분으로 빠르게 분해하는 방법"
+  ],
+  "chapterIds": [
+   "voice-signal",
+   "voice-processing",
+   "fft"
+  ],
+  "title_en": "Signal Processing",
+  "subtitle_en": "Signal-processing foundations for understanding voice AI",
+  "chapters_en": [
+   "Speech Signals — How sound becomes digital numbers",
+   "Speech Signal Processing — From digital audio to the features AI models use",
+   "FFT — A fast way to break a complex signal into its frequency components"
+  ],
+  "sections": 17,
+  "formulas": 39,
+  "images": 0
+ },
+ {
+  "path": "talks/science-seminar/",
+  "part": "seminar",
+  "en": null,
   "slug": "science-seminar",
   "title": "세상을 바꾼 과학이론 세미나",
   "subtitle": "자연의 발견에서 인공지능까지, 과학과 수학으로 세상을 이해해 온 이야기",
@@ -10,6 +42,22 @@
    "인류가 발견한 수 — 세상을 이해하는 언어",
    "오일러 공식 — 서로 다른 세계를 연결하는 수학",
    "수에 대한 네 가지 질문 — 무한소수, 자연로그, 자연상수, 황금비율"
+  ],
+  "chapterIds": [
+   "science",
+   "questions",
+   "numbers",
+   "euler",
+   "more"
+  ],
+  "title_en": "Science Theories That Changed the World — Seminar",
+  "subtitle_en": "From discovering nature to artificial intelligence: how science and mathematics taught us to understand the world",
+  "chapters_en": [
+   "Scientific Theories That Changed the World — From the discovery of nature to the birth of artificial intelligence",
+   "Questions That Changed the World — How have we come to understand the world, and how will we live from here?",
+   "Numbers That Changed the World — The language for understanding the world",
+   "Euler's Formula — The mathematics that connects different worlds",
+   "Four Questions About Numbers — Infinite decimals, the natural logarithm, Euler's number, and the golden ratio"
   ],
   "sections": 60,
   "formulas": 179,

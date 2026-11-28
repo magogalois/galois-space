@@ -4,21 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Galois Space</title>
-<meta name="description" content="과학, 수학, 인공지능에 대한 질문과 생각을 발표 자료로 정리하는 공간">
+<meta name="description" content="Seminar notes and AI documents on science, mathematics, and artificial intelligence · 과학, 수학, 인공지능에 대한 세미나와 AI 문서">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="assets/landing.css?v=1">
+<link rel="stylesheet" href="assets/landing.css?v=3">
+<script src="assets/i18n.js?v=2"></script>
 </head>
 <body>
 
 <nav class="nav" id="nav">
   <a class="logo" href="./">Galois<b>.</b></a>
   <div class="links">
-    <a href="#featured" class="hide-sm">Featured</a>
-    <a href="#themes">Themes</a>
-    <a href="#talks">Talks</a>
+    <a href="#seminar">Seminar</a>
+    <a href="#ai">AI</a>
   </div>
-  <button id="themeToggle" title="밝게/어둡게" aria-label="테마 전환">◐</button>
+  <div class="toggles">
+    <button class="tgl lang" data-toggle="lang">EN</button>
+    <button class="tgl" data-toggle="theme"></button>
+  </div>
 </nav>
 
 <header class="hero">
@@ -38,51 +41,44 @@
   </svg>
   <div class="hero-inner">
     <div>
-      <span class="chip"><i></i>Seminars · Notes · Ideas</span>
+      <span class="chip"><i></i><span data-i18n="hero.chip">Seminar · AI · Notes</span></span>
       <h1>Questions that<br><em>changed</em> the world</h1>
     </div>
     <div>
-      <p class="lede">과학과 수학, 그리고 인공지능.<br>세상을 이해해 온 질문들을 따라가며<br>발표 자료로 정리하는 공간입니다.</p>
+      <p class="lede" data-i18n="hero.lede"></p>
       <div class="btns">
-        <a class="btn primary" href="#talks">발표 자료 보기 <span>→</span></a>
-        <a class="btn ghost" id="latestBtn" href="#featured">최근 자료</a>
+        <a class="btn primary" href="#seminar">Seminar <span>→</span></a>
+        <a class="btn ghost" href="#ai">AI · Signal Processing</a>
       </div>
     </div>
   </div>
   <div class="scroll">SCROLL ↓</div>
 </header>
 
-<section id="featured">
+<section id="seminar">
   <div class="sec-head reveal">
-    <div><div class="eyebrow">Featured Talk</div><h2>Latest Seminar</h2></div>
-    <p>가장 최근에 정리한 발표 자료입니다. 본문과 수식, 다이어그램, 인터랙티브 시각화를 함께 볼 수 있습니다.</p>
+    <div><div class="eyebrow">Part 01 · Seminar</div><h2>Questions that<br>Changed the World</h2></div>
+    <p data-i18n="sem.desc"></p>
   </div>
   <div class="featured reveal" id="featuredBox"></div>
+  <ol class="themes reveal" id="themeList" style="margin-top:clamp(40px,6vw,80px)"></ol>
 </section>
 
 <div class="themes-wrap">
-<section id="themes">
+<section id="ai">
   <div class="sec-head reveal">
-    <div><div class="eyebrow">Themes</div><h2>From Numbers<br>to Intelligence</h2></div>
-    <p>수의 발견에서 오일러 공식, 그리고 인공지능까지. 발표 자료에서 다루는 주요 주제입니다.</p>
+    <div><div class="eyebrow">Part 02 · AI</div><h2>Inside<br>Voice AI</h2></div>
+    <p data-i18n="ai.desc"></p>
   </div>
-  <ol class="themes reveal" id="themeList"></ol>
+  <div class="reveal" id="aiList"></div>
 </section>
 </div>
-
-<section id="talks">
-  <div class="sec-head reveal">
-    <div><div class="eyebrow">All Talks</div><h2>Presentations</h2></div>
-    <p>지금까지 정리한 모든 발표 자료입니다.</p>
-  </div>
-  <div class="talk-grid reveal" id="talkGrid"></div>
-</section>
 
 <section class="cta">
   <div class="eyebrow">Keep Asking</div>
   <h2>Every discovery began<br>with a <em>question</em>.</h2>
-  <p>인공지능이 답을 만드는 시대, 더 좋은 질문을 하는 사람이 되기 위해.</p>
-  <div class="btns"><a class="btn primary" id="ctaBtn" href="#talks">세미나 노트 읽기 <span>→</span></a></div>
+  <p data-i18n="cta.p"></p>
+  <div class="btns"><a class="btn primary" id="ctaBtn" href="#seminar"><span data-i18n="cta.btn"></span> <span>→</span></a></div>
 </section>
 
 <footer>
@@ -96,14 +92,7 @@
   const $ = (id) => document.getElementById(id);
   $("year").textContent = new Date().getFullYear();
 
-  // theme
-  try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
-  $("themeToggle").addEventListener("click", () => {
-    const root = document.documentElement;
-    const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-    root.dataset.theme = dark ? "light" : "dark";
-    try { localStorage.setItem("theme", root.dataset.theme); } catch {}
-  });
+  const T = I18N.t, pick = I18N.pick;
 
   // nav turns solid after the hero
   const nav = $("nav"), hero = document.querySelector(".hero");
@@ -134,50 +123,58 @@
   document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
-  const fmtDate = (s) => new Date(s).toLocaleDateString("ko-KR", { year: "numeric", month: "long", day: "numeric" });
-  const isTheme = (c) => !/^(Part|Prologue|Epilogue)\b|구성|제목|원고|배분/.test(c);
+  const fmtDate = I18N.date;
 
-  fetch("talks.json", { cache: "no-cache" }).then((r) => r.json()).then((talks) => {
-    if (!talks.length) { $("featuredBox").append(el("p", null, "아직 등록된 자료가 없습니다.")); return; }
-    const latest = talks[0], href = (t) => `talks/${encodeURIComponent(t.slug)}/`;
-    $("latestBtn").href = href(latest); $("ctaBtn").href = href(latest);
+  fetch("talks.json", { cache: "no-cache" }).then((r) => r.json()).then((docs) => {
+    const href = (t) => t.path || `talks/${encodeURIComponent(t.slug)}/`;
+    const seminars = docs.filter((t) => (t.part || "seminar") === "seminar");
+    const ai = docs.filter((t) => t.part === "ai");
 
-    // featured
-    const card = el("a", "feature-card"); card.href = href(latest);
-    const top = el("div");
-    top.append(el("div", "eyebrow", fmtDate(latest.imported)), el("h3", null, latest.title));
-    const themes = (latest.chapters || []).filter(isTheme);
-    top.append(el("p", null, latest.subtitle || themes.map((c) => c.split(/\s+[—-]\s+/)[0]).join(" · ")));
-    const go = el("div", "go"); go.append("자료 보기 ", el("span", null, "→"));
-    card.append(top, go);
-    const stats = el("div", "stats");
-    for (const [n, label, unit] of [[(latest.chapters || []).length, "챕터", ""], [latest.sections, "섹션", ""], [latest.formulas, "수식", "+"], [latest.images, "이미지", ""]]) {
-      const s = el("div", "stat"); const b = el("b", null, n ?? "–"); if (unit) b.append(el("small", null, unit));
-      s.append(b, el("span", null, label)); stats.append(s);
+    // Part 01 · Seminar
+    if (seminars.length) {
+      const latest = seminars[0];
+      $("ctaBtn").href = href(latest);
+      const card = el("a", "feature-card"); card.href = href(latest);
+      const top = el("div");
+      top.append(el("div", "eyebrow", fmtDate(latest.imported)), el("h3", null, pick(latest, "title")));
+      top.append(el("p", null, pick(latest, "subtitle") || ""));
+      const go = el("div", "go"); go.append(T("card.open") + " ", el("span", null, "→"));
+      card.append(top, go);
+      const stats = el("div", "stats");
+      for (const [n, label, unit] of [[(latest.chapters || []).length, T("stat.chapters"), ""], [latest.sections, T("stat.sections"), ""], [latest.formulas, T("stat.formulas"), "+"], [latest.images, T("stat.images"), ""]]) {
+        const s = el("div", "stat"); const b = el("b", null, n ?? "–"); if (unit) b.append(el("small", null, unit));
+        s.append(b, el("span", null, label)); stats.append(s);
+      }
+      $("featuredBox").append(card, stats);
+      chapterList($("themeList"), seminars);
+    } else $("featuredBox").append(el("p", null, T("empty.seminar")));
+
+    // Part 02 · AI
+    for (const t of ai) {
+      const block = el("div", "ai-doc");
+      const card = el("a", "feature-card"); card.href = href(t);
+      const top = el("div");
+      top.append(el("div", "eyebrow", t.en || "AI"), el("h3", null, pick(t, "title")), el("p", null, pick(t, "subtitle") || ""));
+      const go = el("div", "go"); go.append(T("card.chapters", (t.chapters || []).length) + " ", el("span", null, "→"));
+      card.append(top, go);
+      const ol = el("ol", "themes");
+      chapterList(ol, [t]);
+      const more = el("li"); const soon = el("div", "soon-row", T("soon.chapter")); more.append(soon); ol.append(more);
+      block.append(card, ol); $("aiList").append(block);
     }
-    $("featuredBox").append(card, stats);
+    if (!ai.length) $("aiList").append(el("p", null, T("empty.ai")));
 
-    // themes (numbered)
-    const all = [];
-    for (const t of talks) for (const c of (t.chapters || []).filter(isTheme)) all.push({ c, t });
-    all.forEach(({ c, t }, i) => {
-      const li = el("li"), a = el("a"); a.href = href(t);
-      const [main, sub] = c.split(/\s+[—-]\s+/);
-      const title = el("span", "t", main); if (sub) title.append(el("small", null, sub));
-      a.append(el("span", "no", String(i + 1).padStart(2, "0") + "."), title, el("span", "arrow", "→"));
-      li.append(a); $("themeList").append(li);
-    });
-
-    // all talks
-    for (const t of talks) {
-      const a = el("a", "talk-card"); a.href = href(t);
-      a.append(el("div", "date", fmtDate(t.imported)), el("h3", null, t.title), el("p", null, t.subtitle || `챕터 ${(t.chapters || []).length}개 · 섹션 ${t.sections}개`));
-      const tags = el("div", "tags");
-      (t.chapters || []).filter(isTheme).slice(0, 4).forEach((c) => tags.append(el("span", null, c.split(/\s+[—-]\s+|,\s+/)[0])));
-      a.append(tags); $("talkGrid").append(a);
+    function chapterList(ol, list) {
+      let i = 0;
+      for (const t of list) (pick(t, "chapters") || []).forEach((c, k) => {
+        const li = el("li"), a = el("a");
+        a.href = href(t) + (t.chapterIds && t.chapterIds[k] ? "#" + t.chapterIds[k] : "");
+        const [main, sub] = c.split(/\s+[—-]\s+/);
+        const title = el("span", "t", main); if (sub) title.append(el("small", null, sub));
+        a.append(el("span", "no", String(++i).padStart(2, "0") + "."), title, el("span", "arrow", "→"));
+        li.append(a); ol.append(li);
+      });
     }
-    const soon = el("div", "talk-card soon"); soon.append(el("div", null, "다음 발표 자료를 준비하고 있습니다"));
-    $("talkGrid").append(soon);
   });
 })();
 </script>

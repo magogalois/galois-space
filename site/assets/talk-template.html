@@ -8,23 +8,26 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="../../assets/talk.css?v=5">
+<link rel="stylesheet" href="../../assets/talk.css?v=16">
+<script src="../../assets/i18n.js?v=2"></script>
 <script src="../../vendor/markdown-it.min.js"></script>
 <script src="../../vendor/katex.min.js"></script>
 <script src="../../vendor/chart.umd.js"></script>
-<script src="../../assets/dil.js?v=2"></script>
+<script src="../../assets/dil.js?v=9"></script>
+<script src="../../assets/widgets.js?v=13"></script>
 </head>
 <body>
 <header class="topbar">
   <a class="home" href="../../">Galois Space</a><span class="sep">/</span><span class="crumb" id="crumb"></span>
   <button class="toc-toggle" id="tocToggle">목차</button>
-  <button id="themeToggle" title="밝게/어둡게">◐</button>
+  <button class="tgl lang" data-toggle="lang">EN</button>
+  <button class="tgl" data-toggle="theme"></button>
 </header>
 <div class="layout">
   <nav class="toc" id="toc"><h4>목차</h4></nav>
   <main id="main">
     <section class="hero">
-      <div class="kicker">Seminar</div>
+      <div class="kicker" id="kicker">Seminar</div>
       <h1 id="title"></h1>
       <div class="meta" id="meta"></div>
     </section>
@@ -32,6 +35,6 @@
   </main>
 </div>
 <div class="zoom" id="zoom"><div><img alt=""><a target="_blank" rel="noopener"></a></div></div>
-<script src="../../assets/talk.js?v=3"></script>
+<script src="../../assets/talk.js?v=5"></script>
 </body>
 </html>

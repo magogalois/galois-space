@@ -4,13 +4,16 @@
 (function () {
   "use strict";
 
+  const EN = () => window.I18N && window.I18N.lang === "en";
+  const L = (ko, en) => (EN() ? en : ko);
+  const SANDBOX = () => L("ChatGPT 대화 안에서만 받을 수 있는 파일입니다", "This file is only available inside the original ChatGPT conversation");
   const md = window.markdownit({ html: false, linkify: true, breaks: false });
   const SVG_NS = "http://www.w3.org/2000/svg";
   const SVG_TAGS = new Set(["svg", "g", "path", "circle", "rect", "line", "polyline", "polygon", "ellipse",
     "text", "tspan", "defs", "marker", "linearGradient", "radialGradient", "stop", "clipPath", "use", "pattern", "mask"]);
   const KEEP_CASE = new Set(["viewBox", "preserveAspectRatio", "markerWidth", "markerHeight", "refX", "refY",
     "markerUnits", "gradientUnits", "patternUnits", "textLength", "lengthAdjust", "startOffset", "pathLength"]);
-  const BLOCK_START = /^[ \t]{0,3}(?:<(?:card|box|row|grid|AsyncImage|AsyncImageGroup|Chart|LearningViz|WritingBlock|svg|math|title|text|caption|button|slider|divider|icon|badge|radio-group|checkbox|spacer|label)\b|\{[@#])/;
+  const BLOCK_START = /^[ \t]{0,3}(?:<(?:[A-Z][A-Za-z0-9]+|card|box|row|grid|AsyncImage|AsyncImageGroup|Chart|LearningViz|WritingBlock|svg|math|title|text|caption|button|slider|divider|icon|badge|radio-group|checkbox|spacer|label|figure-image|callout)\b|\{[@#])/;
   const ICONS = { file: "📄", "file-code": "📄", download: "⬇", "arrow-down": "↓", "arrow-right": "→", check: "✓" };
   const SIZE = { xs: ".75rem", sm: ".875rem", md: "1rem", lg: "1.2rem", xl: "1.45rem", "2xl": "1.85rem", "3xl": "2.3rem" };
   const RADIUS = { none: "0", sm: "6px", md: "10px", lg: "14px", xl: "20px", full: "999px" };
@@ -33,7 +36,7 @@
       .replace(/<Entity\s+value="([^"]*)"[^>]*\/>/g, (_, v) => `**${v}**`);
     let html = inline ? md.renderInline(text) : md.render(text);
     html = html.replace(/\uE000(\d+)\uE001/g, (_, i) => stash[+i]);
-    return html.replace(/href="sandbox:[^"]*"/g, 'href="#" class="sandbox-link" title="ChatGPT 대화 안에서만 받을 수 있는 파일입니다"');
+    return html.replace(/href="sandbox:[^"]*"/g, 'href="#" class="sandbox-link" title="' + SANDBOX() + '"');
   }
 
   /* ---------------- parser ---------------- */
@@ -314,7 +317,8 @@
     let el;
     switch (tag) {
       case "card": el = div("dil-card"); break;
-      case "box": el = div("dil-box"); break;
+      case "callout": el = div("dil-callout"); break;
+      case "box": el = div("dil-box"); if (A.class === "kp") el.classList.add("dil-kp"); break;
       case "row": el = div("dil-row"); break;
       case "grid": el = div("dil-grid"); el.style.setProperty("--cols", A.columns || 2); break;
       case "grid-item": el = div("dil-cell"); break;
@@ -334,7 +338,7 @@
       case "button": {
         el = document.createElement("button"); el.className = "dil-button";
         const code = n.attrs.onClick && n.attrs.onClick.v;
-        if (code && code.includes("sandbox:")) { el.disabled = true; el.title = "ChatGPT 대화 안에서만 받을 수 있는 파일입니다"; }
+        if (code && code.includes("sandbox:")) { el.disabled = true; el.title = SANDBOX(); }
         else if (typeof A.onClick === "function") el.addEventListener("click", () => A.onClick());
         break;
       }
@@ -355,16 +359,27 @@
       case "checkbox": {
         el = document.createElement("label"); el.className = "dil-choice";
         const inp = document.createElement("input"); inp.type = "checkbox"; inp.checked = !!A.checked;
-        inp.addEventListener("change", () => A.onChange && A.onChange(inp.checked));
+        inp.addEventListener("change", (e) => A.onChange && A.onChange(e.target.checked));
         el.appendChild(inp); renderNodes(n.children, scope, el, ctx); return el;
       }
-      case "AsyncImage": return images(ctx.images[n.start], A, false);
-      case "AsyncImageGroup": return images(ctx.images[n.start], A, true);
+      case "figure-image": {
+        el = document.createElement("figure"); el.className = "dil-figure";
+        if (A.maxWidth) el.style.maxWidth = A.maxWidth;
+        const img = document.createElement("img"); img.src = A.src; img.alt = A.caption || ""; img.loading = "lazy";
+        img.addEventListener("click", () => window.dispatchEvent(new CustomEvent("dil:zoom", { detail: { src: img.src } })));
+        el.appendChild(img);
+        if (A.caption) { const c = document.createElement("figcaption"); c.textContent = A.caption; el.appendChild(c); }
+        return el;
+      }
+      case "AsyncImage": return images(ctx.images[A.ref] || ctx.images[n.start], A, false);
+      case "AsyncImageGroup": return images(ctx.images[A.ref] || ctx.images[n.start], A, true);
       case "Chart": return chart(A.content);
       case "LearningViz": return learningViz(A, (n.children[0] && n.children[0].v) || "");
       case "WritingBlock": el = div("dil-writing"); el.innerHTML = mdRender(n.children[0] ? n.children[0].v : "", false); return el;
       case "Entity": el = document.createElement("strong"); el.textContent = A.value; return el;
-      default: el = div("dil-box");
+      default:
+        if (window.DILComponents && window.DILComponents[tag]) return window.DILComponents[tag](A);
+        el = div("dil-box");
     }
     applyBox(el, A);
     renderNodes(n.children, scope, el, ctx);
@@ -376,7 +391,7 @@
     const inp = document.createElement("input");
     Object.assign(inp, { type: "range", min: A.min ?? 0, max: A.max ?? 100, step: A.step ?? 1 });
     inp.value = A.value;
-    inp.addEventListener("input", () => A.onChange && A.onChange(Number(inp.value)));
+    inp.addEventListener("input", (e) => A.onChange && A.onChange(Number(e.target.value)));
     wrap.appendChild(inp);
     if (Array.isArray(A.marks)) {
       const marks = document.createElement("div"); marks.className = "dil-marks";
@@ -444,7 +459,7 @@
     const src = type === "EULER_FORMULA" ? `
 {@body const [t,setT]=DIL.useState(60)}
 <card gap={3}>
-  <caption>EULER FORMULA · 단위원 위의 회전</caption>
+  <caption>EULER FORMULA · ${L("단위원 위의 회전", "rotation on the unit circle")}</caption>
   <math block={true} value="${(body.trim() || "e^{i\\theta}=\\cos\\theta+i\\sin\\theta").replace(/\\/g, "\\\\").replace(/"/g, "")}"/>
   <svg viewBox="0 0 320 260">
     <circle cx="160" cy="130" r="100" fill="none" stroke="currentColor" opacity=".3"/>
@@ -459,14 +474,14 @@
 {@body const [b,setB]=DIL.useState(${(A.initial_values && A.initial_values.base) || 2})}
 {@body const [x,setX]=DIL.useState(${(A.initial_values && A.initial_values.input) || 1})}
 <card gap={3}>
-  <caption>LOGARITHM · 지수함수의 역함수</caption>
-  <row><label>밑 b = {b}</label></row>
+  <caption>LOGARITHM · ${L("지수함수의 역함수", "the inverse of the exponential")}</caption>
+  <row><label>${L("밑", "base")} b = {b}</label></row>
   <slider min={1.2} max={10} step={0.1} value={b} onChange={setB}/>
   <row><label>x = {x}</label></row>
   <slider min={-3} max={4} step={0.1} value={x} onChange={setX}/>
   <grid columns={2}>
-    <grid-item><box border padding={3} radius="md"><caption>지수</caption><title size="lg">{b}<sup>{x}</sup> = {Math.pow(b,x).toFixed(3)}</title></box></grid-item>
-    <grid-item><box border padding={3} radius="md"><caption>로그</caption><title size="lg">log<sub>{b}</sub> {Math.pow(b,x).toFixed(3)} = {x}</title></box></grid-item>
+    <grid-item><box border padding={3} radius="md"><caption>${L("지수", "Exponential")}</caption><title size="lg">{b}<sup>{x}</sup> = {Math.pow(b,x).toFixed(3)}</title></box></grid-item>
+    <grid-item><box border padding={3} radius="md"><caption>${L("로그", "Logarithm")}</caption><title size="lg">log<sub>{b}</sub> {Math.pow(b,x).toFixed(3)} = {x}</title></box></grid-item>
   </grid>
 </card>` : null;
     const host = document.createElement("div");
@@ -548,5 +563,11 @@
     }
   }
 
-  window.DILRender = { renderMessage, mdRender };
+  // render \(…\) math inside an element whose HTML was set directly
+  function typeset(el) {
+    el.innerHTML = el.innerHTML.replace(/\\\(([\s\S]+?)\\\)/g, (_, m) =>
+      tex(m.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">"), false));
+  }
+
+  window.DILRender = { renderMessage, mdRender, typeset };
 })();
